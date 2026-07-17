@@ -1,0 +1,10 @@
+# Personal Claude Code overrides. Not shared.
+.claude/settings.local.json
+
+# Local Claude memory, personal, not committed.
+CLAUDE.local.md
+
+# Plan artifacts, if Claude Code writes them locally.
+.claude/plans/
+
+# Add project build output, dependencies, and environment files below.

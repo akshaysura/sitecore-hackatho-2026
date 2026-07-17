@@ -1,0 +1,10 @@
+{
+  "mode": "standard",
+  "_modes": {
+    "minimal":  "Prompts and file paths only. No response text, no file content. Smallest footprint, best for client repos.",
+    "standard": "Prompts, file paths, and response text. No file content (it's already in git). Recommended default.",
+    "full":     "Everything including file content. Useful when you want to see exactly what Claude wrote even if the file is later edited or deleted."
+  },
+  "_truncate_chars": 20000,
+  "_note": "Underscore-prefixed keys are documentation only and are ignored by the hooks. To change behaviour, edit `mode` above."
+}

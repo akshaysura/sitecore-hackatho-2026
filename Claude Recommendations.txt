@@ -1,0 +1,1 @@
+1. Reasoning effort to ultracode using /effort in claude code
