@@ -1,0 +1,75 @@
+/* ============================================================
+   COLORS — Sitecore Hackathon
+   Base palette + semantic aliases.
+   The brand runs on one hot red against black & white, with a
+   deep oxblood red for badge / dark-surface moments.
+   ============================================================ */
+:root {
+  /* --- Brand reds --- */
+  --red-500: #E5372A;      /* Hackathon Red — primary brand color (from wordmark glyph) */
+  --red-600: #C82A1F;      /* hover / pressed */
+  --red-700: #A81F16;      /* deep interactive */
+  --red-400: #EE5A4F;      /* lighter tint, accents on dark */
+  --red-100: #FBE3E1;      /* wash / subtle red surface */
+  --red-050: #FDF1F0;      /* faintest red tint */
+
+  /* Deep oxblood — badge fills, dark hero panels */
+  --oxblood-900: #4B0C0A;
+  --oxblood-800: #6E0F0C;
+  --oxblood-700: #8A1512;
+
+  /* Sitecore parent-brand red, for reference / co-branding */
+  --sitecore-red: #EB001A;
+
+  /* --- Neutrals --- */
+  --black: #1A1A1A;        /* brand "black" — wordmark ink */
+  --gray-900: #232323;
+  --gray-800: #333333;
+  --gray-700: #4D4D4D;
+  --gray-600: #666666;     /* "Category Name" caption gray */
+  --gray-500: #808080;
+  --gray-400: #A6A6A6;
+  --gray-300: #CCCCCC;
+  --gray-200: #E6E6E6;
+  --gray-100: #F2F2F2;
+  --gray-050: #F8F8F8;
+  --white: #FFFFFF;
+
+  /* --- Semantic status --- */
+  --success: #2E7D32;
+  --warning: #E08600;
+  --info: #1565C0;
+  --danger: var(--red-600);
+
+  /* ============================================================
+     SEMANTIC ALIASES
+     ============================================================ */
+  --brand: var(--red-500);
+  --brand-hover: var(--red-600);
+  --brand-active: var(--red-700);
+
+  --text-strong: var(--black);
+  --text-body: var(--gray-800);
+  --text-muted: var(--gray-600);
+  --text-inverse: var(--white);
+  --text-brand: var(--red-500);
+  --text-on-brand: var(--white);
+
+  --surface-page: var(--white);
+  --surface-card: var(--white);
+  --surface-subtle: var(--gray-050);
+  --surface-sunken: var(--gray-100);
+  --surface-brand: var(--red-500);
+  --surface-brand-wash: var(--red-050);
+  --surface-dark: var(--oxblood-800);
+  --surface-ink: var(--black);
+
+  --border-subtle: var(--gray-200);
+  --border-default: var(--gray-300);
+  --border-strong: var(--gray-400);
+  --border-brand: var(--red-500);
+
+  --focus-ring: var(--red-500);
+  --link: var(--red-600);
+  --link-hover: var(--red-700);
+}

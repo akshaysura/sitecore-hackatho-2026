@@ -8,3 +8,20 @@ CLAUDE.local.md
 .claude/plans/
 
 # Add project build output, dependencies, and environment files below.
+design
+
+# Dependencies
+node_modules/
+
+# Next.js build output and static export
+.next/
+out/
+
+# TypeScript
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example

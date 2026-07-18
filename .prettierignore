@@ -1,0 +1,21 @@
+# Dependencies, build output, and generated files
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+package-lock.json
+
+# Vendored design system, kept verbatim as the single source of truth
+design/
+styles/design-system/
+.oxlintrc.json
+
+# Repo governance and tooling, not app source and not ours to reformat
+docs/
+config/
+internal-scripts/
+.claude/
+ai-history/
+CLAUDE.md
+README.md

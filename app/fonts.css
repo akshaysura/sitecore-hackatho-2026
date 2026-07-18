@@ -1,0 +1,24 @@
+/* App-layer font wiring. Imported after the design system's styles.css so it
+   wins the cascade. next/font self-hosts Lato and JetBrains Mono and exposes
+   them as --font-lato and --font-jetbrains-mono. The design system's
+   tokens/typography.css names 'Lato' and 'JetBrains Mono' as the first family,
+   but Next strips its remote @import so those never load. Redefine the tokens
+   to point at the self-hosted families, keeping the same system fallbacks the
+   design system already specifies. The vendored CSS is not edited. */
+:root {
+  --font-brand:
+    var(--font-lato), -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+    Arial, sans-serif;
+  --font-body:
+    var(--font-lato), -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+    Arial, sans-serif;
+  --font-mono:
+    var(--font-jetbrains-mono), ui-monospace, "SF Mono", Menlo, Consolas,
+    monospace;
+}
+
+/* The design system defines --font-body but never applies it to an element, so
+   apply it to the document body here. */
+body {
+  font-family: var(--font-body);
+}

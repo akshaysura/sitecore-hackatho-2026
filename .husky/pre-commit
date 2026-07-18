@@ -1,0 +1,7 @@
+# Run the linters on staged files. --no-stash is required here: lint-staged
+# 16's backup step fails to capture `git stash create` output under the git
+# version on this machine (2.36.1.windows) and aborts every commit with
+# "Needed a single revision" before any linter runs. Skipping the backup lets
+# the real gate run. Tradeoff: unstaged changes are not stashed during the run.
+# See PROGRESS.md and LEARNINGS.md. A newer git may let the backup be restored.
+npx lint-staged --no-stash
