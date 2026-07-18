@@ -1,5 +1,6 @@
 # Dependencies, build output, and generated files
 node_modules/
+scratch/
 .next/
 out/
 next-env.d.ts

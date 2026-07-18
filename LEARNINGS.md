@@ -178,3 +178,254 @@ a real public path (for example /assets/logo-wordmark.png), or the design system
 must be regenerated with public-root paths. The Button/Badge demo does not use
 assets, so the build and render are unaffected.
 Status: proposed.
+
+### 2026-07-17 Prize data belongs in prose, not JSON; the migration spec contradicted itself
+
+The migration instructions said to read the prize from that year's data (a JSON
+field on the year), while CLAUDE.md's content split says per-year prose lives in
+the TSX page. Both cannot hold. A prize field also cannot model the real data: the
+prize is not a uniform USD-per-member value. Some years add sponsor prizes (for
+example a SUGCON EU registration worth EUR 350 per member in 2019, and Hedgehog
+and Razl sponsor prizes across several years), and the standard copy says
+alternate arrangements are made where Amazon cards are unavailable. A
+perMemberUsd field would be true for some years and false for others.
+Resolution, decided by the developer: prizes are prose. Winners pages become one
+thin TSX per year filled into a shared WinnersPage layout, symmetric with year
+pages filling YearPage. data/winners/{year}.json is awards only, a flat list of
+{ category, teamSlug, repoUrl }, nothing else. Prize and FAQ prose extract to
+scratch/{year} alongside the year prose, and 2014's ranking prose lives there too
+under Option B.
+Takeaway: the migration prompt and the winners data model were both wrong to put
+prize data in JSON, and are superseded. A human should check CLAUDE.md's design
+system component section and content-split section for the same inconsistency
+(anything that implies structured data where the split calls for prose).
+Status: proposed, needs human check of CLAUDE.md.
+
+### 2026-07-17 A parser keyed on an optional attribute silently drops valid records
+
+When extracting from years of inconsistent hand-maintained markup, a parser that
+requires an OPTIONAL attribute to recognise a record will drop every record that
+happens to lack it, and the output looks plausible rather than broken, so the
+loss is invisible. This bit the migration more than once. The judges parser
+required a social link, so it returned 4 of 13 judges for 2017 and 0 of 3 for
+2014 (their names were plain text or carried a company instead of a link). The
+same shape of bug would have hidden a real 2023 logo behind a fallback, or a
+winner whose repo link was a video instead of GitHub. Each time the count came
+back plausible (a smaller, believable number), not zero, which is why it slipped.
+Takeaway: never key record recognition on an optional field (social link, image,
+company, repo). Key on the record's structural position (the list item, the team
+card, the section), then treat the optional field as nullable enrichment. And
+verify every extraction count against the raw HTML, not against the rendered page
+or a prior survey. Every count in this migration was reconciled that way after
+this was found. Worth a line in CLAUDE.md's data or migration guidance.
+Status: proposed.
+
+### 2026-07-17 Some dashes in migrated content are WordPress artifacts, not authored punctuation
+
+WordPress runs wptexturize on output, which converts a hyphen surrounded by
+spaces (" - ") into an en dash (" – "). So an en dash in migrated content is
+often not what the author typed; it is a rendering transformation. Three team
+names carried this exact shape (The A-team defenders of GOTO, The A-team
+Defenders of GOTO, Team Palinka Another Shot, each with a space-flanked en dash).
+Restoring the hyphen undoes the WordPress transformation rather than editing a
+name. The proof is that an unedited copy of the same text exists outside
+WordPress: the GitHub repo names (2019-The-A-team-defenders-of-GOTO,
+2021-Team-Palinka-Another-Shot) are hyphenated and never passed through
+wptexturize.
+Takeaway: where an em or en dash in migrated copy has the wptexturize shape and
+an unedited copy of the text exists elsewhere (a repo name, a URL slug, a commit
+message), that copy is the ground truth for the punctuation. Restore it rather
+than inventing a colon or comma, which would be a different error. Only treat a
+dash as authored (needing a real sentence rewrite) when no unedited copy
+contradicts it.
+Status: proposed.
+
+### 2026-07-17 The dash rewrite has three distinct edit streams, not two: dash rewrite, mechanical copyedit, reconstruction
+
+Rewriting em and en dashes in migrated copy turns up defects that look similar in
+the text but must be handled as three separate, separately-logged streams.
+
+1. Dash rewrite: restructuring a sentence to remove an em or en dash.
+2. Mechanical copyedit: a fix with exactly one correct target and no judgment
+   (miniumal to minimal, a doubled "will be", a broken parenthesis, an impossible
+   2013 date on a January 2014 event). One correct string exists.
+3. Reconstruction: a defect whose repair has more than one plausible target, so
+   choosing one is inferring intent, not fixing a typo (a dropped word in "the
+   fact that value full creativity" could be we value, to value, they value).
+   Choose only when one repair is clearly right and log it as a reconstruction;
+   where there is any real ambiguity, flag it for a human instead of choosing.
+   Separate from all three are genuine source contradictions in data (2014 crediting
+   two different judge line-ups, Team Orange named winner at 70 points over
+   Heisenberg's 77, an "at least three members" line against the max of three).
+   Those are preserved verbatim under Rule 2, never reconciled or picked, because
+   from outside the source you cannot tell a typo from a fact. What makes the
+   streams auditable is the raw dump: every refined file keeps a verbatim
+   year-page.raw.md alongside it, and the log names which stream each change belongs
+   to. A change that is not in the raw file and not labelled in the log is the thing
+   to avoid.
+   Status: proposed.
+
+### 2026-07-17 The archive is not uniform across years, and a sparse field is absent, not null
+
+A fourth content correction, after the three edit streams. The migration first
+treated one kind of content as if it existed in equal measure every year: I
+proposed dropping the per-team module write-ups as non-core, on the assumption
+they were roughly "30 a year for 13 years." Investigation against the cached raw
+HTML showed the opposite. Module write-ups are abundant only 2015 to 2017 (the
+2015 year page carries 22, later years carry them on stray submission pages),
+winner-only for 2018 to 2019, and gone from 2022 on, where the winners pages are
+link directories with no prose. The right model is: the archive is uneven, each
+field is populated only where the source actually recorded it, and where the
+source has nothing the field is simply absent. Two consequences for the data.
+First, do not invent parity: do not synthesize descriptions for teams the source
+never wrote up, and do not backfill later years to match earlier ones. Second,
+the honest representation of "no value" is an absent key, not null. An earlier
+pass made the fields required and backfilled null onto all 817 teams; that was
+wrong twice over, it forced a value where there was none and it entrenched an
+over-generalization. The fields are optional and sparse: description?: string and
+videoUrl?: string, present only where real, no null, no backfill, and the UI
+renders the plain card when a field is absent (the common case). This also
+reversed a drop: the keep-list called the write-ups non-core and I dropped them;
+the developer overrode that, because the keep-list was written before the
+write-ups were understood as the most important historical content on the site. A
+keep-list has no authority over content it was written in ignorance of.
+Status: proposed.
+
+### 2026-07-17 List-to-prose is a fourth edit stream, the highest-risk one, and join counts must be spot-checked, not trusted
+
+Restoring the module write-ups added a fourth labelled edit stream to the three
+already logged (dash rewrite, mechanical copyedit, reconstruction). List-to-prose
+is turning a dash-delimited inline list into an Oxford-comma sentence, for example
+"Like: - Unlock - Power Operations - Publish Panel - Power Information" becoming
+"a few utilities like Unlock, Power Operations, Publish Panel, and Power
+Information." It looks like a dash swap but it is restructuring, and it is the one
+edit where a word can silently drop or reorder without the diff looking wrong.
+Treat it like a reconstruction: label every instance as its own class and verify
+each against the verbatim raw dump, item for item, order included. It is rare (one
+instance across the whole 2015 to 2019 restore, Horizontal Indians 2015) which is
+exactly why it is easy to under-check.
+
+Second, do not trust a clean join count on sight. A stray submission page that
+reports 26 of 26 or 44 of 44 joined is also the exact shape a selector mis-join
+produces, where the parser silently matched the wrong element for every row. The
+guard is a content spot-check: pull three joined teams and confirm the description
+and the video link actually belong to that team by checking them against the raw
+source lead, not just that a row exists. Both 2016 (26 of 26) and 2017 (44 of 44)
+came back fully clean, and both were only trustworthy after the spot-check, not
+because the count was round.
+Status: proposed.
+
+### 2026-07-17 videoUrl was reversed then restored across two turns: the stable answer is optional and sparse
+
+A schema field whipsawed across two turns and the log should show why, so it does
+not happen again. Turn one: I added description and videoUrl to Team and, arguing
+the video links were mostly dead, was told to remove videoUrl. Turn two: I over-
+corrected the other way, made both fields required (string | null) and backfilled
+null onto all 817 teams via a conform script. Both extremes were wrong. The dead-
+link premise was also wrong on inspection: the extract found 75 real videos, 44 of
+them 2017 YouTube links that largely still resolve plus a GitHub-hosted mp4; the
+dead ones (Screencast, goo.gl) were on the winners pages, not in this set. The
+stable resolution: both fields optional (description?: string, videoUrl?: string),
+present only where a real value exists, never null, never backfilled. A team that
+was never written up or never had a video simply has no such key. The general
+lesson repeats an earlier one: do not resolve a scoping question by generalizing a
+field onto every record. Absence is a first-class, honest state; encode it as an
+absent key, not a null placeholder.
+Status: proposed.
+
+### 2026-07-17 SCHEMA DECISION for the CLAUDE.md owner: Team.description and Team.videoUrl are optional, sparse, never backfilled
+
+Flagged plainly for promotion into the project rules by a human. Two fields exist
+on the Team model to carry the restored per-team module write-ups:
+
+- description?: string what the team built, in prose
+- videoUrl?: string the team's submission video
+
+Both are optional and sparse. They appear on a team only where the source actually
+recorded that content, and they are absent (no key) otherwise, never null and never
+backfilled onto teams that lack them. Coverage is uneven by design: 99 descriptions
+and 75 videos across the whole archive, concentrated in 2015 to 2019, none from 2022
+on. URL handling inside a description: a trailing bare link or a link that repeats
+videoUrl is dropped from the prose (the raw dump keeps it); a URL that is
+grammatically part of a sentence is preserved, because the rendered site, unlike the
+raw dump, is the only place a reader would follow it. This belongs in CLAUDE.md's
+data-rules and content-split sections next to the existing team-data guidance.
+Status: proposed.
+
+### 2026-07-17 Year-page prose convention: drop official-rules boilerplate, and the flags the page build inherits
+
+Recorded for whoever builds the year and winners pages (Prompt 3). The refined
+scratch prose (scratch/{year}/year-page.md and winners-page.md) is the source for
+those pages, and it follows a settled convention worth stating once.
+
+- What the refined year prose keeps: intro, ideas/categories, entry submission
+  requirements and deliverables, prizes. What it drops to data: the team roster,
+  judges, computed stats (team/developer/country counts), and photo/video/submission
+  links.
+- The eligibility line ("Must be 21 years or older at time of entry") is a contest
+  rule, and dropping it is only allowed when it is not lost. It may be dropped from
+  the year page ONLY for a year that has its own official-rules content in the repo
+  carrying the same term (2014 to 2017; scratch/rules/official-rules-{year}.raw.md).
+  For 2018 onward there is no official-rules page, so the year page is the term's
+  only home and the line stays in the prose, verbatim. Do not drop an eligibility
+  term on a uniformity argument without confirming a surviving copy first. This was
+  a real near-miss: the line was dropped from 2018, 2019, 2020, 2021, 2022, 2025,
+  2026, and 2025/2026 had to be restored because nothing else carried it.
+- A rule line is never silently grammar-fixed. The source's "Must 21 years or
+  older" is missing "be"; where the line is kept it stays verbatim with the slip,
+  and where it is dropped it is dropped whole, never reworded. Same discipline for
+  any date, number, or name.
+- Sponsor blocks (2017 and 2018, Hedgehog/Razl/Feydra) are verbatim third-party
+  quotes and stay exactly as written even though they carry "leverage" and
+  "seamlessly"; an edited quote is not a quote. Render them as quotes, not body
+  copy.
+- Two flags are preserved verbatim in the prose and await a human decision, not a
+  code fix: the 2024 dual signup deadline (two printed dates, both kept), and the
+  2022 "value full creativity" dropped word. Neither should be auto-resolved.
+  Status: proposed.
+
+### 2026-07-17 Content removal needs a named-backup check: the eligibility drop was the module-description failure again
+
+The eligibility-line drop is the same failure mode as the per-team module
+descriptions, and it is worth naming as a general rule because it has now bitten
+twice. In both cases a uniformity argument ("most years do not have this, so drop
+it" / "the keep-list calls this non-core, so drop it") deleted unique content, and
+in both cases the migration still looked green: linters passed, dashes were zero,
+the build was clean. Nothing mechanical catches a silent deletion of real content,
+because a deletion leaves no error, only an absence.
+
+What caught it was a per-year losslessness check against a concrete, named backup
+location. The refined 2018 to 2022, 2025, 2026 year pages had dropped "Must 21
+years or older at time of entry", a contest eligibility term, and for those years
+there is no official-rules page in the repo, so the year page was the term's only
+home. It was restored verbatim, typo and all. 2014 to 2017 kept the drop because
+the term demonstrably survives in scratch/rules/official-rules-{year}.raw.md (2014
+uses the unsuffixed official-rules.raw.md, which its own text dates to 2014).
+
+The rule for any content REMOVAL, as opposed to a rewrite: before removing text,
+confirm the removed text still exists elsewhere in the repo and name the file
+where it lives. If you cannot name a surviving location, it is not cleanup, it is
+deletion, and it must not happen in a migration whose whole job is to preserve the
+record. A rewrite changes form and keeps the content; a removal must prove the
+content survives somewhere else first.
+Status: proposed.
+
+### 2026-07-17 Identical source text must get identical treatment; resolve to the rule's standard, not to whichever version was seen first
+
+Two reviewed years, 2021 and 2022, diverged on the same source sentence,
+"Notwithstanding the fact that value full creativity in your submission", which
+drops a word. 2021's earlier pass reconstructed it to "we value" and argued the
+choice was safe; 2022's later pass kept it verbatim and flagged it. The divergence
+was not in the content, which is identical, but in inconsistent reviewer approval
+across turns: each version was signed off in its own turn without comparing the two.
+
+The reconstruction rule resolves it cleanly. The dropped word has more than one
+plausible target ("we value", "to value", "they value", "values"), so it is a
+flag, not a choice, and reconstructing it is inventing intent. Both years were made
+to read the verbatim source and carry the same flag. The general lesson: when the
+same source text appears in more than one place, it must be handled the same way,
+and the tiebreak is the rule's standard (here, verbatim-and-flag for an ambiguous
+repair), never "whichever refinement happened to be reviewed first". A per-turn
+approval does not make two adjacent years that contradict each other correct; the
+inconsistency is a defect even when each half was individually approved.
+Status: proposed.

@@ -1,0 +1,25 @@
+{
+  "year": 2021,
+  "awards": [
+    {
+      "category": "The best enhancement to the Sitecore Admin (XP) for Content Editors & Marketers",
+      "teamSlug": "team-palinka-another-shot",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2021-Team-Palinka-Another-Shot"
+    },
+    {
+      "category": "The best enhancement to SXA",
+      "teamSlug": "alpha-centauri",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2021-Alpha-Centauri"
+    },
+    {
+      "category": "Best use of SPE to help Content authors and Marketers",
+      "teamSlug": "blamstack",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2021-BLAMstack"
+    },
+    {
+      "category": "Best use of Headless using JSS or .NET",
+      "teamSlug": "anonymous-sitecoreholics",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2021-Anonymous-Sitecoreholics"
+    }
+  ]
+}

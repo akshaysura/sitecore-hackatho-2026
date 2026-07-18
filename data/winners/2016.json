@@ -1,0 +1,15 @@
+{
+  "year": 2016,
+  "awards": [
+    {
+      "category": "Best Third Party Integration Module",
+      "teamSlug": "uniques",
+      "repoUrl": null
+    },
+    {
+      "category": "Best Habitat Feature Module",
+      "teamSlug": "red-staffy",
+      "repoUrl": null
+    }
+  ]
+}

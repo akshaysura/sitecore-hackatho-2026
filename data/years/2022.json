@@ -1,0 +1,1353 @@
+{
+  "year": 2022,
+  "edition": 9,
+  "signupDeadline": "2022-02-18T18:00:00-05:00",
+  "startsAt": "2022-03-04T20:00:00-05:00",
+  "endsAt": "2022-03-05T20:00:00-05:00",
+  "themeAnnouncedAt": "2022-03-04T19:00:00-05:00",
+  "registrationFormId": null,
+  "links": {
+    "photos": "https://photos.app.goo.gl/ivTLfHJuhzGytuTv7",
+    "submissionVideos": null
+  },
+  "judges": [],
+  "teams": [
+    {
+      "slug": "innovators",
+      "name": "Innovators",
+      "countries": ["UAE", "India"],
+      "members": [
+        {
+          "name": "Renugadevi K",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/renugak/"
+        },
+        {
+          "name": "Mohanapriya S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/mohanapriya-selvaraj-9a2a3062/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "smash-hack",
+      "name": "Smash Hack",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Chirag G",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/chirag-goel-06b804148/"
+        },
+        {
+          "name": "Ajit K",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/ajit-kumar-2785b8195/"
+        },
+        {
+          "name": "Ashmeet S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/ashmeet-sahni-a8636618a/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "silent-yellers",
+      "name": "Silent Yellers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Rohan B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/rohan-bhateja-01b78a160/"
+        },
+        {
+          "name": "Deepankar S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/deepankar-singh-1aab39213/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecorian",
+      "name": "Sitecorian",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Balaji K",
+          "twitter": "https://twitter.com/balaone_",
+          "linkedin": "https://www.linkedin.com/in/balajikandasamy/"
+        },
+        {
+          "name": "Madhu A",
+          "twitter": "https://twitter.com/madhumithaa",
+          "linkedin": "https://www.linkedin.com/in/manbalagan/"
+        },
+        {
+          "name": "Venu V",
+          "twitter": "https://twitter.com/VenuVustipalli",
+          "linkedin": "https://www.linkedin.com/in/venu-vustipalli/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "expendables",
+      "name": "Expendables",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Varun S",
+          "twitter": "https://twitter.com/varunvns",
+          "linkedin": "https://www.linkedin.com/in/varunvns/"
+        },
+        {
+          "name": "Jatin P",
+          "twitter": "https://twitter.com/jatin_praj",
+          "linkedin": "https://www.linkedin.com/in/jatin-prajapati-89575791/"
+        },
+        {
+          "name": "Yamini P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/yamini-punyavathi-15514213a/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "inspire",
+      "name": "InSpire",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Mohit R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/mohit-rajpal-a3342399"
+        },
+        {
+          "name": "Pradeep K",
+          "twitter": "https://twitter.com/PradeepGupta7",
+          "linkedin": "https://www.linkedin.com/in/pradeep-gupta-sitecore"
+        },
+        {
+          "name": "Raman G",
+          "twitter": "https://twitter.com/RamanGupta44",
+          "linkedin": "https://www.linkedin.com/in/raman-gupta"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "eerpuvisai",
+      "name": "Eerpuvisai",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Sengodan G",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/gunasekaransengodan"
+        },
+        {
+          "name": "Ponnusamy S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/seethalakshmi-ponnusamy-210262a1"
+        },
+        {
+          "name": "Chandhirasekaran J",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/jeeva-chandhirasekaran-5884531b2"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "vaibhav",
+      "name": "Vaibhav",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Vaibhav W",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/vaibhavwarhadpande/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "we-are-groot",
+      "name": "We are groot",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Balaji B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/balajisitecore/"
+        },
+        {
+          "name": "Nishant S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/nishant-singh-5a0254119/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "spirit",
+      "name": "Spirit",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Anisha S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Oviya",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Sree K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-horizon-2022",
+      "name": "Team Horizon 2022",
+      "countries": ["UK"],
+      "members": [
+        {
+          "name": "Julius A",
+          "twitter": "https://twitter.com/360AgileWeb",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "addactian",
+      "name": "Addactian",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Ketan G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Keyur G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Mitesh P",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "r-bacon-sulting",
+      "name": "R Bacon Sulting",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Rob R",
+          "twitter": "https://twitter.com/reilleyweb",
+          "linkedin": "https://www.linkedin.com/in/rob-reilley/"
+        },
+        {
+          "name": "Jason P",
+          "twitter": "https://twitter.com/jpiemeisl",
+          "linkedin": "https://www.linkedin.com/in/jpiemeisl/"
+        },
+        {
+          "name": "Calvin R",
+          "twitter": "https://twitter.com/broreese97",
+          "linkedin": "https://www.linkedin.com/in/calvin-reese-326779120/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "web3",
+      "name": "Web3",
+      "countries": ["Denmark"],
+      "members": [
+        {
+          "name": "Jesper B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Per B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/pbering"
+        },
+        {
+          "name": "Steven S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/stevenhaszsingh"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "maria",
+      "name": "Maria",
+      "countries": ["Greece"],
+      "members": [
+        {
+          "name": "Maria T",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "send-pizza-and-coffee",
+      "name": "Send Pizza and Coffee",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Daniel P",
+          "twitter": "https://twitter.com/danny8k",
+          "linkedin": "https://www.linkedin.com/in/danny8k/"
+        },
+        {
+          "name": "Roberto A",
+          "twitter": "https://twitter.com/RoberthoArmas",
+          "linkedin": "https://www.linkedin.com/in/roberto-armas-bb50578a/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sas",
+      "name": "SAS",
+      "countries": ["India", "UAE"],
+      "members": [
+        {
+          "name": "Surendra K",
+          "twitter": null,
+          "linkedin": "https://in.linkedin.com/in/surendra-sharma-0137819a"
+        },
+        {
+          "name": "Arun K",
+          "twitter": null,
+          "linkedin": "https://in.linkedin.com/in/arun-singh-b5b45534"
+        },
+        {
+          "name": "Sharjeel B",
+          "twitter": null,
+          "linkedin": "https://in.linkedin.com/in/techie-sharjeel"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "ava-devs",
+      "name": "Ava Devs",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Mayra O",
+          "twitter": "https://twitter.com/mayo94os",
+          "linkedin": "https://www.linkedin.com/in/mayo94os/"
+        },
+        {
+          "name": "Yamilet C",
+          "twitter": "https://twitter.com/yamulema",
+          "linkedin": "https://www.linkedin.com/in/yamilet-contreras-castro-aa8162151/"
+        },
+        {
+          "name": "Mariela P",
+          "twitter": "https://twitter.com/marielapancho1",
+          "linkedin": "https://www.linkedin.com/in/mariela-mariela-b83366133/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-helper",
+      "name": "Sitecore Helper",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Ankit J",
+          "twitter": "https://twitter.com/ankitjoshi2409",
+          "linkedin": "https://www.linkedin.com/in/ankitjoshi2409/"
+        },
+        {
+          "name": "Sandeep B",
+          "twitter": "https://twitter.com/zweil21",
+          "linkedin": "https://www.linkedin.com/in/sandeep2110/"
+        },
+        {
+          "name": "Himanshu A",
+          "twitter": "https://twitter.com/himanshu_blr",
+          "linkedin": "https://www.linkedin.com/in/himanshu-agarwal-73820b7a/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-ke-khiladi",
+      "name": "Sitecore Ke Khiladi",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Ankit K",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/ankit-srivastava-5789494a/"
+        },
+        {
+          "name": "Debasis M",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/debasis93ishere/"
+        },
+        {
+          "name": "Sai V",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/sai-varun-kuppa-030b82b8/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "cynics",
+      "name": "Cynics",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Sudhanraja S",
+          "twitter": "https://twitter.com/Sudhanraja16?t=15QY_NrQmhiPDbB-6lPNZQ&s=09",
+          "linkedin": "https://www.linkedin.com/in/sudhanraja-22a386225"
+        },
+        {
+          "name": "Jeetendra P",
+          "twitter": "https://twitter.com/Jeetendra1161?t=-uc3r17yvgfkEzOcnh2JKg&s=08",
+          "linkedin": "https://www.linkedin.com/in/jeetendra-prasad-249124215"
+        },
+        {
+          "name": "Anamika K",
+          "twitter": "https://twitter.com/Anamika70120805?t=z9SY7bUZvTXlkZcFTUNNSw&s=08",
+          "linkedin": "https://www.linkedin.com/in/anamika-k-v-5593b8229"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "lady-verndalians",
+      "name": "Lady Verndalians",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Sandy F",
+          "twitter": "https://twitter.com/sandyfoley",
+          "linkedin": "https://www.linkedin.com/in/sandyfoley/"
+        },
+        {
+          "name": "Hetal D",
+          "twitter": "https://twitter.com/hetaljdave",
+          "linkedin": "https://www.linkedin.com/in/hdave/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-legends",
+      "name": "Sitecore Legends",
+      "countries": ["Jordan"],
+      "members": [
+        {
+          "name": "Mohammad A",
+          "twitter": "https://twitter.com/jaffal",
+          "linkedin": "https://www.linkedin.com/in/mjaffal/"
+        },
+        {
+          "name": "Ibrahim S",
+          "twitter": "https://twitter.com/engibraheem95",
+          "linkedin": "https://www.linkedin.com/in/ibraheem-shaheen/"
+        },
+        {
+          "name": "Rawan A",
+          "twitter": "https://twitter.com/RawanAlazazi",
+          "linkedin": "https://www.linkedin.com/in/rawan-alazazi/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "e-square-v",
+      "name": "E-Square V",
+      "countries": ["Netherlands", "France"],
+      "members": [
+        {
+          "name": "Ezhilarasan R",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Elakkuvan R",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Vimalprakash M",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "go-horse",
+      "name": "Go Horse",
+      "countries": ["Brazil", "Netherlands", "Estonia"],
+      "members": [
+        {
+          "name": "Rodrigo P",
+          "twitter": "https://twitter.com/SitecoreSinger",
+          "linkedin": "https://www.linkedin.com/in/rodrigopeplau/"
+        },
+        {
+          "name": "Jose N",
+          "twitter": "https://twitter.com/josenetofl",
+          "linkedin": "https://www.linkedin.com/in/jose-neto-13b452a/"
+        },
+        {
+          "name": "Roberto de A",
+          "twitter": "https://twitter.com/roberutokdo",
+          "linkedin": "https://www.linkedin.com/in/roberto-de-almeida-3aa43916/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "300",
+      "name": "300",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Paul V",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/pa%C3%BAl-vega-b8320460/"
+        },
+        {
+          "name": "Roy S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/roy-sarango/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "placeholder",
+      "name": "Placeholder",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Mario G",
+          "twitter": "https://twitter.com/chumeo",
+          "linkedin": "https://www.linkedin.com/in/mario-guillen-507575120/"
+        },
+        {
+          "name": "Sebastian B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/marcedroid"
+        },
+        {
+          "name": "Andres A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/andres-ayala-b2a9b38b"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "the-pathfinders",
+      "name": "The Pathfinders",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Amir S",
+          "twitter": "https://twitter.com/MasterToWeb",
+          "linkedin": "https://www.linkedin.com/in/amirsetoudeh/"
+        },
+        {
+          "name": "Tyler M",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Colton M",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "imran",
+      "name": "Imran",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Imran H",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/imran0117/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-warriors",
+      "name": "Sitecore Warriors",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Nehemiah J",
+          "twitter": "https://twitter.com/NehemJeyakumar",
+          "linkedin": "https://www.linkedin.com/in/nehemiahj/"
+        },
+        {
+          "name": "Ganesh K",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/ganesh-kumar-9a8a2a7/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-mapleton-hill",
+      "name": "Team Mapleton Hill",
+      "countries": ["USA", "Mexico"],
+      "members": [
+        {
+          "name": "Ehren D",
+          "twitter": "https://twitter.com/edames",
+          "linkedin": null
+        },
+        {
+          "name": "Angelica M",
+          "twitter": "https://twitter.com/angie_miranda1",
+          "linkedin": "https://www.linkedin.com/in/angelica-j-miranda/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "ai",
+      "name": "A.I.",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Ramiro B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/ramiro-b-b4141212/"
+        },
+        {
+          "name": "Marcelo V",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/marcelovallejo/"
+        },
+        {
+          "name": "Fernando T",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/fernando-torres-yanez/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "compostable-dxp",
+      "name": "Compostable DXP",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Alessandro F",
+          "twitter": "https://twitter.com/AleFaniuolo",
+          "linkedin": "https://www.linkedin.com/in/alessandro-faniuolo-77861811/"
+        },
+        {
+          "name": "Corey C",
+          "twitter": "https://twitter.com/cjcaplette",
+          "linkedin": "https://www.linkedin.com/in/corey-caplette/"
+        },
+        {
+          "name": "Matthew R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/matthewgrichardson/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "code-challengers",
+      "name": "Code Challengers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Nithin C",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Rohit R",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Debasish B",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "formula-one",
+      "name": "Formula One",
+      "countries": ["UAE"],
+      "members": [
+        {
+          "name": "Arvind G",
+          "twitter": "https://twitter.com/arvindgehlot",
+          "linkedin": "https://www.linkedin.com/in/arvind-gehlot-5b0a614"
+        },
+        {
+          "name": "Pratik S",
+          "twitter": "https://twitter.com/psatikunvar7",
+          "linkedin": "https://www.linkedin.com/in/pratik-satikunvar"
+        },
+        {
+          "name": "Sandip J",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "hardcoresitecore",
+      "name": "HardcoreSitecore",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "James G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Patrick D",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Matt S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "the-three-musketeers",
+      "name": "The Three Musketeers",
+      "countries": ["Jordan"],
+      "members": [
+        {
+          "name": "Majdy S",
+          "twitter": "https://twitter.com/majdyshaltaf",
+          "linkedin": "https://www.linkedin.com/in/majdyshaltaf"
+        },
+        {
+          "name": "Raed A",
+          "twitter": "https://twitter.com/RaedAbuGharbei1",
+          "linkedin": "https://www.linkedin.com/in/raed-abu-gharbeiah-074a0b6b/"
+        },
+        {
+          "name": "Yazeed A",
+          "twitter": "https://twitter.com/Y_G_Aljamal",
+          "linkedin": "https://www.linkedin.com/in/yazeed-aljamal"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "nametoolongexception",
+      "name": "NameTooLongException",
+      "countries": ["UK", "Netherlands", "Luxembourg"],
+      "members": [
+        {
+          "name": "Peter C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/peter-clisby-sitecore"
+        },
+        {
+          "name": "Guido V",
+          "twitter": "https://twitter.com/GuidovTricht",
+          "linkedin": "https://www.linkedin.com/in/guido-van-tricht"
+        },
+        {
+          "name": "Ramkumar N",
+          "twitter": "https://twitter.com/Y_G_Aljamal",
+          "linkedin": "https://www.linkedin.com/in/yazeed-aljamal"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "turing",
+      "name": "Turing",
+      "countries": ["Jordan", "UK"],
+      "members": [
+        {
+          "name": "Mohammed S",
+          "twitter": "https://twitter.com/m7mdSyam",
+          "linkedin": "https://www.linkedin.com/in/mohammedsyam/"
+        },
+        {
+          "name": "Hamzeh A",
+          "twitter": "https://twitter.com/HamzahAledous",
+          "linkedin": "https://www.linkedin.com/in/3doos/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecoreshade",
+      "name": "SitecoreShade",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Arul P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/arul-pushpam-murugan/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "vaibhav-2",
+      "name": "Vaibhav",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Sandeepkumar G",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/gupta-sandeepkumar/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "hackathon-one-loves",
+      "name": "Hackathon one loves",
+      "countries": ["Belarus"],
+      "members": [
+        {
+          "name": "Siarhei B",
+          "twitter": "https://twitter.com/x3mxray",
+          "linkedin": "https://www.linkedin.com/in/x3mxray"
+        },
+        {
+          "name": "Andrei P",
+          "twitter": "https://twitter.com/APaliakou",
+          "linkedin": "https://www.linkedin.com/in/andrei-paliakou-42a29995"
+        },
+        {
+          "name": "Artsem P",
+          "twitter": "https://twitter.com/apr_dev",
+          "linkedin": "https://www.linkedin.com/in/prashkovich"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-devrel",
+      "name": "Sitecore DevRel",
+      "countries": ["Australia", "Ireland", "USA"],
+      "members": [
+        {
+          "name": "Rob E",
+          "twitter": "https://twitter.com/RobEarlam",
+          "linkedin": "https://www.linkedin.com/in/rob-earlam/"
+        },
+        {
+          "name": "Andrew O",
+          "twitter": "https://twitter.com/aowensitecore",
+          "linkedin": "https://www.linkedin.com/in/aoweneu/"
+        },
+        {
+          "name": "Dylan Y",
+          "twitter": "https://twitter.com/dylanyoung_dev",
+          "linkedin": "https://www.linkedin.com/in/dylanyoung/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "threesc",
+      "name": "Three.SC",
+      "countries": ["UAE", "Jordan"],
+      "members": [
+        {
+          "name": "Ahmad H",
+          "twitter": "https://twitter.com/_aharb_",
+          "linkedin": "https://www.linkedin.com/in/harb89/"
+        },
+        {
+          "name": "Abdulrahman A",
+          "twitter": "https://twitter.com/abdu_awwad",
+          "linkedin": "https://www.linkedin.com/in/abdulrahman-ahmad-5851a535"
+        },
+        {
+          "name": "Hassan A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/halsheikh/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "hack-o-holics",
+      "name": "Hack O’ Holics",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Abhinaya A",
+          "twitter": "https://twitter.com/AbhinayaAnand?t=_nwKrjYtktT0ExrctBZ_Cg&s=08",
+          "linkedin": "https://www.linkedin.com/in/abhinaya-anand-8b9463207"
+        },
+        {
+          "name": "Arivumathi M R",
+          "twitter": "https://twitter.com/Arivumathi1530?t=NqZNwEZuEWlLOU3999U_8g&s=08",
+          "linkedin": "https://www.linkedin.com/in/arivumathi-m-r-314998227"
+        },
+        {
+          "name": "Surya S",
+          "twitter": "https://twitter.com/Surya_S53?t=Hgr7X5ip8gU54SukEi4vuA&s=09",
+          "linkedin": "https://www.linkedin.com/in/surya-s-1b7915230"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-amigos",
+      "name": "Team amigos",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Kevin jouse K",
+          "twitter": "https://twitter.com/JouseKennedy?t=75eie_WRCJrOdw4StGOH5Q&s=09",
+          "linkedin": "https://www.linkedin.com/in/kevin-jouse-kennedy-j-b26917230"
+        },
+        {
+          "name": "Safvan C. K",
+          "twitter": "https://twitter.com/SafvanC42799592?t=Dfju1Vkge0ZGkYbg68XRCA&s=08",
+          "linkedin": "https://www.linkedin.com/in/safvan-kollayikode-07b390225"
+        },
+        {
+          "name": "Devika K",
+          "twitter": "https://twitter.com/DevikaDenny?t=orlXvfl3nYU48wfq8WXISA&s=08",
+          "linkedin": "https://www.linkedin.com/in/devika-k-denny-732600226"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "masked-up-coders",
+      "name": "Masked Up Coders",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Thamarai S",
+          "twitter": "https://twitter.com/EvilGenius321?t=4hFv7zwmLsJcL9igwEBI6Q&s=09",
+          "linkedin": null
+        },
+        {
+          "name": "Arun K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Chandru",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "triangle-troops",
+      "name": "Triangle Troops",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Aravind M",
+          "twitter": "https://twitter.com/Aravind34420538?t=LnvOlAgWhORJEWKhrXjAaQ&s=08",
+          "linkedin": "https://www.linkedin.com/in/aravind-arjun-3187891a9"
+        },
+        {
+          "name": "Nivetha S",
+          "twitter": "https://twitter.com/Nivetha06659412?t=oO43Rv35NVFEimwLJ0SDdg&s=08",
+          "linkedin": "https://www.linkedin.com/in/nivetha-s-shanmugam-955882223"
+        },
+        {
+          "name": "Siddharth V",
+          "twitter": "https://mobile.twitter.com/Sid22669",
+          "linkedin": "https://www.linkedin.com/in/siddharth-v-b64b30197"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "rubix",
+      "name": "RUBIX",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "SHRUTHI G",
+          "twitter": "https://twitter.com/shruthi_guru?t=fIk_RiECmPHWg4x76C2nXg&s=08",
+          "linkedin": "https://www.linkedin.com/in/shruthi-guru-65321a200"
+        },
+        {
+          "name": "SARAVANAN P",
+          "twitter": "https://twitter.com/Saravanan_163?t=GY5HumN0n47IMYZE12Q23Q&s=08",
+          "linkedin": "https://www.linkedin.com/in/saravanan-p-a8492a230"
+        },
+        {
+          "name": "KEERTHANA G",
+          "twitter": "https://twitter.com/keertha04154705?t=UPD_vbPzXcKI4yDsYnwkfQ&s=08",
+          "linkedin": "https://www.linkedin.com/in/keerthana-g-91192b230"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "hugs-for-my-bugs",
+      "name": "Hugs for my Bugs",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Aishwarya K",
+          "twitter": "https://twitter.com/_k_aishwarya",
+          "linkedin": "https://www.linkedin.com/in/aishwarya-kanishkaran"
+        },
+        {
+          "name": "Anjana R",
+          "twitter": "https://twitter.com/anjana_r_",
+          "linkedin": "http://www.linkedin.com/in/anjanaramachandranr"
+        },
+        {
+          "name": "Karthik G",
+          "twitter": "https://twitter.com/karthikgopal___",
+          "linkedin": "https://www.linkedin.com/in/karthik-gopal-0b6449193"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-avengers",
+      "name": "Sitecore Avengers",
+      "countries": ["Pakistan", "Jordan", "UAE"],
+      "members": [
+        {
+          "name": "Muhammad M",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/muhammad-mahboob-alam-8021b1135"
+        },
+        {
+          "name": "Amro M",
+          "twitter": "https://twitter.com/ammustafa",
+          "linkedin": "https://www.linkedin.com/in/amro-mustafa/"
+        },
+        {
+          "name": "Abdulrhman O",
+          "twitter": "https://twitter.com/bo3oof_92",
+          "linkedin": "https://www.linkedin.com/in/abdulrahman-omar-73b2b69b/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "w3wp",
+      "name": "W3WP",
+      "countries": ["UAE", "Palestine", "Jordan"],
+      "members": [
+        {
+          "name": "Tariq R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/tariq-rajabi-8b95a9100/"
+        },
+        {
+          "name": "Sinnan M",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/sinnan-imrash-15843a67/"
+        },
+        {
+          "name": "Suhieb E",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-symbiotes",
+      "name": "Sitecore Symbiotes",
+      "countries": ["Jordan"],
+      "members": [
+        {
+          "name": "Haneen D",
+          "twitter": "https://twitter.com/haninddaoud",
+          "linkedin": "https://www.linkedin.com/in/haneen-daoud-01b53498/"
+        },
+        {
+          "name": "Malak O",
+          "twitter": "https://twitter.com/Malak085440362",
+          "linkedin": "https://www.linkedin.com/in/malak-odeh-855799181/"
+        },
+        {
+          "name": "Saeedur K",
+          "twitter": "https://twitter.com/Saeedur17",
+          "linkedin": "http://linkedin.com/in/saeedurkazmi"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "404-namenotfound",
+      "name": "404 NameNotFound",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Jorge C",
+          "twitter": null,
+          "linkedin": "https://ec.linkedin.com/in/jorge-cardenas-monar"
+        },
+        {
+          "name": "Byron D",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/byron-dominguez/"
+        },
+        {
+          "name": "Cesar Y",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/cesar-yanez-valencia-2003a93a/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "accelerators",
+      "name": "Accelerators",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Gayathri S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/gayathri-sriram-286b4019/"
+        },
+        {
+          "name": "Vaishnavi G",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/vaishnavi-ganeshbabu-40b564213/"
+        },
+        {
+          "name": "Vinoth K",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/vinoth-kumar-44a44a94/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sirius",
+      "name": "Sirius",
+      "countries": ["UAE"],
+      "members": [
+        {
+          "name": "Shatakshi S",
+          "twitter": null,
+          "linkedin": "http://www.linkedin.com/in/shatakshi-shankar-73659610b"
+        },
+        {
+          "name": "Siddharth S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/siddharth-singh-3ab4628a"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "shards",
+      "name": "Shards",
+      "countries": ["UK"],
+      "members": [
+        {
+          "name": "Mike E",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "les-miserables",
+      "name": "Les Miserables",
+      "countries": ["France", "Argentina", "Iran"],
+      "members": [
+        {
+          "name": "Masoud A",
+          "twitter": "https://twitter.com/Masoud_ai",
+          "linkedin": "https://www.linkedin.com/in/masoud-ahmadi-7b39a176/"
+        },
+        {
+          "name": "Miguel M",
+          "twitter": "https://twitter.com/MiguelMinoldo",
+          "linkedin": "https://www.linkedin.com/in/miguelminoldo/"
+        },
+        {
+          "name": "Ehsan A",
+          "twitter": "https://twitter.com/Ehsan_a",
+          "linkedin": "https://www.linkedin.com/in/ehsan-aslani/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-mavericks",
+      "name": "Sitecore Mavericks",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Mohanraj R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/mohanraj-rajasekaran-04b51523/"
+        },
+        {
+          "name": "Shrinivasan M",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/shrinivasan-mohanakrishnan-6198a680/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecoder",
+      "name": "Sitecoder",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Diwakar M",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/diwakar-mishra-2b5a77174"
+        },
+        {
+          "name": "Meenu",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/meenu-verma-670a73181"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sam-aliens",
+      "name": "SaM Aliens",
+      "countries": ["Belarus"],
+      "members": [
+        {
+          "name": "Vadzim P",
+          "twitter": "https://twitter.com/VadzimPapko",
+          "linkedin": "https://www.linkedin.com/in/vadzim-papko-b08a6875/"
+        },
+        {
+          "name": "Raman K",
+          "twitter": "https://twitter.com/khalupau",
+          "linkedin": "https://www.linkedin.com/in/khalupau/"
+        },
+        {
+          "name": "Vadim B",
+          "twitter": "https://twitter.com/VadimBirkos",
+          "linkedin": "https://www.linkedin.com/in/vadim-birkos/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "ererenderingdering",
+      "name": "Ererenderingdering",
+      "countries": ["Ukraine"],
+      "members": [
+        {
+          "name": "Anton T",
+          "twitter": "https://twitter.com/ativn",
+          "linkedin": "https://www.linkedin.com/in/anton-tishchenko-b45b2923/"
+        },
+        {
+          "name": "Oleksandr K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Stanislav C",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "bumble-bees",
+      "name": "Bumble bees",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Komahan C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/komahan/"
+        },
+        {
+          "name": "Dinesh J",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/ddineshjain/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "theeagles",
+      "name": "theEagles",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Naim A",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Sasha K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Szymon D",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    }
+  ]
+}

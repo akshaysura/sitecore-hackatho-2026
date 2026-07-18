@@ -1,0 +1,72 @@
+{
+  "currentYear": 2026,
+  "phase": "post",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "2026",
+      "href": "/sitecore-hackathon-2026/"
+    },
+    {
+      "label": "2025",
+      "href": "/sitecore-hackathon-2025/"
+    },
+    {
+      "label": "2024",
+      "href": "/sitecore-hackathon-2024/"
+    },
+    {
+      "label": "2023",
+      "href": "/sitecore-hackathon-2023/"
+    },
+    {
+      "label": "2022",
+      "href": "/sitecore-hackathon-2022/"
+    },
+    {
+      "label": "2021",
+      "href": "/sitecore-hackathon-2021/"
+    },
+    {
+      "label": "2020",
+      "href": "/sitecore-hackathon-2020/"
+    },
+    {
+      "label": "2019",
+      "href": "/sitecore-hackathon-2019/"
+    },
+    {
+      "label": "2018",
+      "href": "/sitecore-hackathon-2018/"
+    },
+    {
+      "label": "2017",
+      "href": "/sitecore-hackathon-2017/"
+    },
+    {
+      "label": "2016",
+      "href": "/sitecore-hackathon-2016/"
+    },
+    {
+      "label": "2015",
+      "href": "/sitecore-hackathon-2015/"
+    },
+    {
+      "label": "2014",
+      "href": "/first-ever-sitecore-hackathon/"
+    }
+  ],
+  "social": [
+    {
+      "platform": "linkedin",
+      "href": "https://www.linkedin.com/in/akshaysura/"
+    },
+    {
+      "platform": "github",
+      "href": "https://github.com/Sitecore-Hackathon"
+    }
+  ]
+}

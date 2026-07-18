@@ -1,0 +1,30 @@
+{
+  "year": 2019,
+  "awards": [
+    {
+      "category": "xConnect Module",
+      "teamSlug": "gohorse",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2019-GoHorse"
+    },
+    {
+      "category": "Sitecore Experience Accelerator",
+      "teamSlug": "team-noesis",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2019-Team-Noesis"
+    },
+    {
+      "category": "Sitecore PowerShell Extensions",
+      "teamSlug": "the-a-team-defenders-of-goto",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2019-The-A-team-defenders-of-GOTO"
+    },
+    {
+      "category": "JavaScript Services Module",
+      "teamSlug": "sitecorps",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2019-Sitecorps"
+    },
+    {
+      "category": "Admin UI Module",
+      "teamSlug": "palinka",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2019-Palinka"
+    }
+  ]
+}

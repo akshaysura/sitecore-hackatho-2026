@@ -1,0 +1,20 @@
+{
+  "year": 2015,
+  "awards": [
+    {
+      "category": "Best Development Experience Module",
+      "teamSlug": "uniques",
+      "repoUrl": null
+    },
+    {
+      "category": "Best Sitecore Integration Module",
+      "teamSlug": "bazinga",
+      "repoUrl": null
+    },
+    {
+      "category": "Best Business User Experience Module",
+      "teamSlug": "admin-b",
+      "repoUrl": "https://github.com/Velir/2015-admin-b"
+    }
+  ]
+}

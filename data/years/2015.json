@@ -1,0 +1,927 @@
+{
+  "year": 2015,
+  "edition": 2,
+  "signupDeadline": "2015-01-20T18:00:00-05:00",
+  "startsAt": "2015-01-23T20:00:00-05:00",
+  "endsAt": "2015-01-24T20:00:00-05:00",
+  "themeAnnouncedAt": "2015-01-23T19:00:00-05:00",
+  "registrationFormId": null,
+  "links": {
+    "photos": null,
+    "submissionVideos": null
+  },
+  "judges": [
+    {
+      "name": "Anders Laub",
+      "linkedin": "https://www.linkedin.com/in/anderslaub",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Michael Reynolds",
+      "linkedin": "https://www.linkedin.com/in/michaelianreynolds",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Robbert Hock",
+      "linkedin": "https://www.linkedin.com/in/robberthock",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Lars F. Nielsen",
+      "linkedin": "https://www.linkedin.com/in/larsfloenielsen",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Mark van Aalst",
+      "linkedin": "https://www.linkedin.com/in/markvanaalst",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Pieter Brinkman",
+      "linkedin": "https://www.linkedin.com/in/pbrink",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Anthony Hook",
+      "linkedin": "https://uk.linkedin.com/in/hookanthony",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Lars Petersen",
+      "linkedin": "http://www.linkedin.com/pub/lars-birkholm-petersen/1/b18/168",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Ron Person",
+      "linkedin": "https://www.linkedin.com/in/ronperson",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Christopher Nash",
+      "linkedin": "https://www.linkedin.com/pub/christopher-nash/6/497/88b",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Kieran Marron",
+      "linkedin": "https://www.linkedin.com/in/kieranties",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Stephen Pope",
+      "linkedin": "https://www.linkedin.com/pub/stephen-pope/2/208/165",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Jonathan David",
+      "linkedin": "https://www.linkedin.com/in/jonpdavid",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Trevor Reeves",
+      "linkedin": "https://www.linkedin.com/pub/trevor-reeves/13/585/8b8",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Martin Hyldahl",
+      "linkedin": "http://www.linkedin.com/in/hyldahl",
+      "role": null,
+      "company": null,
+      "photo": null
+    }
+  ],
+  "teams": [
+    {
+      "slug": "team-dracula",
+      "name": "Team Dracula",
+      "countries": [],
+      "members": [
+        {
+          "name": "Lucian V",
+          "twitter": "https://twitter.com/lvamesu",
+          "linkedin": "https://www.linkedin.com/pub/lucian-vamesu/51/310/9b0"
+        },
+        {
+          "name": "Adrian S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Alecs T",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Enhanced Datasources Module. The purpose of this module is to improve the editorial experience when working with datasources but also to offer developers an option that will make their work easier when dealing with Sitecore datasources. There have been many situations in which as developers we had to duplicate functionality/sitecore items that could have been refactored into using the same structure if the datasource dialog for creating new datasource items was more permissive"
+    },
+    {
+      "slug": "pythons",
+      "name": "Pythons",
+      "countries": [],
+      "members": [
+        {
+          "name": "Sathish B",
+          "twitter": "https://twitter.com/heysathish",
+          "linkedin": "https://www.linkedin.com/in/heysathish"
+        },
+        {
+          "name": "Ray A",
+          "twitter": "https://twitter.com/ashby_ray",
+          "linkedin": "http://www.linkedin.com/in/rayashby"
+        }
+      ],
+      "logo": null,
+      "description": "Mini database comparison tool. This module is intended to assist developers in comparing Sitecore databases. This could be used to compare item in the master versus web. Or, it could be useful in comparing across instances; for example: QA to Dev. The tool will compare starting at an item as selected from a source and a target database. This item an optionally its children will be compared and an output box will show the differences found. If no differences are found that result will be shown."
+    },
+    {
+      "slug": "the-mullet-mafia",
+      "name": "The Mullet Mafia",
+      "countries": [],
+      "members": [
+        {
+          "name": "Sean F",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Debu B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Kenta H",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Tree Visualization with D3. This package is a working proof of concept which includes SVG data visualization functionality using D3.js, a JavaScript library for manipulating data-driven documents. It allows for a greater enhanced view of items and its relationships within a tree in a tidy arrangement."
+    },
+    {
+      "slug": "dream-corps-reloaded",
+      "name": "Dream Corps Reloaded",
+      "countries": [],
+      "members": [
+        {
+          "name": "Matt S",
+          "twitter": "https://twitter.com/allanonk4",
+          "linkedin": "http://www.linkedin.com/pub/matthew-schultz/0/1b6/a6/"
+        },
+        {
+          "name": "Sanjeev G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Duane B",
+          "twitter": "https://twitter.com/DuaneBoudreau",
+          "linkedin": "http://ca.linkedin.com/in/duaneboudreau/"
+        }
+      ],
+      "logo": null,
+      "description": "Rich Text Comments, similar to sticky notes in word review. The concept for the Rich Text Comments module is to provide business users with an ms word-like comments mode. The ultimate goal of the feature would be to allow one or more comments on any region of a rich text field and show date, user and the comment made. This would allow reviewers to provide much more granular feedback in-line rather than just a single comment at the work flow level or moving content outside of Sitecore to explain edits to be made."
+    },
+    {
+      "slug": "three-man-crew",
+      "name": "Three Man Crew",
+      "countries": [],
+      "members": [
+        {
+          "name": "Göran Halvarsson",
+          "twitter": "https://twitter.com/gorhal",
+          "linkedin": "https://www.linkedin.com/in/gorhal"
+        },
+        {
+          "name": "Dražen Janjiček",
+          "twitter": "https://twitter.com/djanjicek",
+          "linkedin": "https://www.linkedin.com/in/djanjicek"
+        },
+        {
+          "name": "Nona Durham",
+          "twitter": "https://twitter.com/NDurham12",
+          "linkedin": "https://www.linkedin.com/in/nonadurham"
+        }
+      ],
+      "logo": null,
+      "description": "Content By Mail. The ContentbyMail module will enable content authors to submit new content into the Sitecore CMS Platform using their email account."
+    },
+    {
+      "slug": "hypersitecore",
+      "name": "HyperSitecore",
+      "countries": [],
+      "members": [
+        {
+          "name": "Robert S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Tomek S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Piotr J",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "uniques",
+      "name": "Uniques",
+      "countries": [],
+      "members": [
+        {
+          "name": "Kevin B",
+          "twitter": "https://twitter.com/aquasonic",
+          "linkedin": "https://www.linkedin.com/in/kevinbrechbuehl"
+        },
+        {
+          "name": "Pascal M",
+          "twitter": "https://twitter.com/rootix",
+          "linkedin": "https://www.linkedin.com/pub/pascal-mathys/82/661/4a8"
+        },
+        {
+          "name": "Tobias S",
+          "twitter": "https://twitter.com/studert",
+          "linkedin": "https://www.linkedin.com/in/tobiasstuder"
+        }
+      ],
+      "logo": null,
+      "description": "Packman. The target audience of this module are Sitecore developers who want to keep track of Item and Template changes while working on new features. It enables you to automatically track those changes and add additional Items manually to the process. At the end of your work, you can generate an Item Package which contains all those changes without having to go into the Package Designer and remember which Items you touched. All of this without leaving the Content Editor!"
+    },
+    {
+      "slug": "three-pints-of-ale",
+      "name": "Three Pints Of Ale",
+      "countries": [],
+      "members": [
+        {
+          "name": "Michael E",
+          "twitter": "https://twitter.com/mikeedwards83",
+          "linkedin": "https://www.linkedin.com/pub/michael-edwards/13/981/561"
+        },
+        {
+          "name": "Simon P",
+          "twitter": "https://twitter.com/CodeMiners",
+          "linkedin": "https://www.linkedin.com/in/simonproctor"
+        },
+        {
+          "name": "Nathanael M",
+          "twitter": "https://twitter.com/cardinal252",
+          "linkedin": "https://www.linkedin.com/in/nathanaelmann"
+        }
+      ],
+      "logo": null,
+      "description": "Prism. Easily integrate data from additional external sources including RSS, Youtube and others with a view to giving full save functionality. The api allows the integration of data through Sitecore at a data provider level, giving the developer a lot of control. The providers are setup so we can extended them later for services such as SliderShare, Vimeo, Twitter, etc."
+    },
+    {
+      "slug": "travellers",
+      "name": "Travellers",
+      "countries": [],
+      "members": [
+        {
+          "name": "Blake M",
+          "twitter": "https://twitter.com/thebdot",
+          "linkedin": "https://www.linkedin.com/pub/blake-medulan/0/247/b1a"
+        },
+        {
+          "name": "Jonas B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/jonasbollou"
+        },
+        {
+          "name": "Simardeep S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/simardeep"
+        }
+      ],
+      "logo": null,
+      "description": "IBeacon. iBeacon is Apple’s implementation of Bluetooth low-energy (BLE) wireless technology to create a different way of providing location-based information and services to iPhones and other iOS devices. iBeacon arrived in iOS7, which means it works with iPhone 4s or later, iPad (third generation and onwards) iPad mini and iPod touch (fifth generation or later). It’s worth noting the same BLE technology is also compatible with Android 4.3. and above. While Apple is cracking down on iBeacons on Android devices, the BLE standard appears on both Apple IOS and Android devices."
+    },
+    {
+      "slug": "time-to-deliver",
+      "name": "Time To Deliver",
+      "countries": [],
+      "members": [
+        {
+          "name": "David W",
+          "twitter": "https://twitter.com/DavidWalker",
+          "linkedin": "https://www.linkedin.com/in/davidwalker"
+        },
+        {
+          "name": "Ted D",
+          "twitter": "https://twitter.com/tdufrane2008",
+          "linkedin": "https://www.linkedin.com/in/teddufrane"
+        },
+        {
+          "name": "Tony W",
+          "twitter": "https://twitter.com/tonycwang",
+          "linkedin": "https://www.linkedin.com/in/tonycwang"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "breaking-sitecore",
+      "name": "Breaking Sitecore",
+      "countries": [],
+      "members": [
+        {
+          "name": "Mister W",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jesse P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Gus F",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "assertisnotnullorempty-teamname-team-name-cant-be-null",
+      "name": "Assert.IsNotNullOrEmpty(teamName, “Team name cant be null”)",
+      "countries": [],
+      "members": [
+        {
+          "name": "Michael R",
+          "twitter": "https://twitter.com/Sobek1985",
+          "linkedin": null
+        },
+        {
+          "name": "Jonathan R",
+          "twitter": "https://twitter.com/ISlayTitans",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Reset to Standard Values. This sitecore app allows you to select a standard values item, and reset specific fields to standard value on all items based on that particular template. The module will also expand any token that exist within the chosen field. You can also do this from a sitecore item rather than a template standard value too. This will just reset the fields on this item and expand tokens. The module is build on Sitecore SPEAK and uses EntityService fas an API for the app. Sampleitems and temple included to demo feature."
+    },
+    {
+      "slug": "the-notorious-cms",
+      "name": "The Notorious C.M.S.",
+      "countries": [],
+      "members": [
+        {
+          "name": "David P",
+          "twitter": "https://twitter.com/PetersonDave",
+          "linkedin": null
+        },
+        {
+          "name": "Ozell M",
+          "twitter": "https://twitter.com/omcbri1",
+          "linkedin": null
+        },
+        {
+          "name": "Wendy D",
+          "twitter": "https://twitter.com/wendyderstine",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "the-belgian-sitecore-makers",
+      "name": "The Belgian Sitecore Makers",
+      "countries": [],
+      "members": [
+        {
+          "name": "Johann B",
+          "twitter": "https://twitter.com/bazijjoba",
+          "linkedin": null
+        },
+        {
+          "name": "Koen H",
+          "twitter": "https://twitter.com/koenheye",
+          "linkedin": null
+        },
+        {
+          "name": "Filip H",
+          "twitter": "https://twitter.com/Filip_Huysmans",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "techguilds",
+      "name": "TechGuilds",
+      "countries": [],
+      "members": [
+        {
+          "name": "Dennis A",
+          "twitter": "https://twitter.com/sonosamuel",
+          "linkedin": null
+        },
+        {
+          "name": "Chris W",
+          "twitter": "https://twitter.com/SitecoreGuild",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "bazinga",
+      "name": "Bazinga!",
+      "countries": [],
+      "members": [
+        {
+          "name": "Ehab E",
+          "twitter": "https://twitter.com/ehabelgindy",
+          "linkedin": null
+        },
+        {
+          "name": "David D",
+          "twitter": "https://twitter.com/david_di_palma",
+          "linkedin": null
+        },
+        {
+          "name": "Jon S",
+          "twitter": "https://twitter.com/jonstoneman",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Azure Media Services. The Azure Media Services for Sitecore module brings the encoding and adaptive streaming capabilities of Azure to the Sitecore platform. Video content is managed entirely from the familiar Sitecore interface while in the background Azure media encoding transforms your video assets into formats suitable for viewing on desktop and mobile devices. Azure Media Services for Sitecore generates both ‘HLS’ and ‘Smooth Streaming’ video formats. These adaptive streaming technologies provide the optimal experience on all modern mobile platforms, dynamically reducing or increasing the video bitrate according to the device’s connection quality. Users on the move may switch from WiFi, to 4G, to a low strength 3G signal without any interruption to their viewing experience, yet also receive the highest quality video possible when bandwidth allows."
+    },
+    {
+      "slug": "wls",
+      "name": "WLS",
+      "countries": [],
+      "members": [
+        {
+          "name": "Vlad I",
+          "twitter": "https://twitter.com/SitecoreClimber",
+          "linkedin": null
+        },
+        {
+          "name": "Adrian C",
+          "twitter": "https://twitter.com/AdrianCosma",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore Global Editor. This module is helping editors to create global shortcuts on multisite environments. For example if editors have Sliders, Teasers or Campaigns for a site is really difficult to access them from Page Editor because this kind of items sometimes doesn’t have layouts assigned and can’t be access from Page Editor. Also Site Settings are difficult to configure from Page Editor."
+    },
+    {
+      "slug": "team-barracuda",
+      "name": "Team Barracuda",
+      "countries": [],
+      "members": [
+        {
+          "name": "Gert G",
+          "twitter": "https://twitter.com/Gatagordo",
+          "linkedin": null
+        },
+        {
+          "name": "Kris V",
+          "twitter": "https://twitter.com/KVerheire",
+          "linkedin": null
+        },
+        {
+          "name": "Bart V",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "true-clarity",
+      "name": "True Clarity",
+      "countries": [],
+      "members": [
+        {
+          "name": "Chris H",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/chowson"
+        },
+        {
+          "name": "Dave L",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/pub/david-leigh/56/3a5/a80"
+        },
+        {
+          "name": "Nick H",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/pub/nick-hills/54/998/936"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-experienced",
+      "name": "Sitecore Experienced",
+      "countries": [],
+      "members": [
+        {
+          "name": "Jamie S",
+          "twitter": "https://twitter.com/jstump29",
+          "linkedin": null
+        },
+        {
+          "name": "Mark S",
+          "twitter": "https://twitter.com/mservais",
+          "linkedin": null
+        },
+        {
+          "name": "Tavi S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Integrated Dynamic Placeholders. Dynamic Placeholders are a very desired feature set for the Sitecore community as evidenced by these links: Sitecore Developer UserVoice and Stack Overflow. Many variations of Dynamic Placeholders for both WebForms and MVC frameworks exist in various formats throughout the web, but there is not yet a single Sitecore module that allows this functionality to be added without custom coding. Furthermore, a common struggle that many developers face while implementing a custom Dynamic Placeholder solution is within the management of the Placeholder Settings items within Sitecore. Because the Placeholder Key field of a Placeholder Settings item can only contain one Key value, and the Key value must match exactly, many existing custom solutions require a one-to-one creation of Placeholder Settings items and the number of Dynamic Placeholders (of the same type) that will be used on any given page. This one-to-one relationship creates maintenance overhead over time. The Integrated Dynamic Placeholders package team Sitecore! Experienced has developed will allow both MVC and WebForms support natively, as well as programmatically connect a single Placeholder Setting Item to all instances of the named Dynamic Placeholder that appear on any page, regardless of quantity. This is why we did this….we have struggled with it in the past. We worked around it. Others have worked around it we wanted to give everyone an easier way…."
+    },
+    {
+      "slug": "arnoldichthys-spilopterus",
+      "name": "Arnoldichthys spilopterus",
+      "countries": [],
+      "members": [
+        {
+          "name": "Csaba V",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/profile/view?id=211270685"
+        },
+        {
+          "name": "Krisztián B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/profile/view?id=281391919"
+        },
+        {
+          "name": "Mihály Á",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/profile/view?id=275486584"
+        }
+      ],
+      "logo": null,
+      "description": "Xport Module. A tool which support query and export items based on a sitecore query and several filter criteria. Our clients often ask us to create several types of exports from Sitecore which are always need extra development. We would like to avoid implementing different export tools if we can implement one tool which supports sitecore queries and several filter criteria. Also, the build in Xpath builder does not have feature which allows to us to export the results of the queries."
+    },
+    {
+      "slug": "bubble-n-squeak",
+      "name": "Bubble n Squeak",
+      "countries": [],
+      "members": [
+        {
+          "name": "Tim C",
+          "twitter": "https://twitter.com/timothyclifford",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "horizontal-indians",
+      "name": "Horizontal Indians",
+      "countries": [],
+      "members": [
+        {
+          "name": "Kiran P",
+          "twitter": "https://twitter.com/kiranpatils",
+          "linkedin": null
+        },
+        {
+          "name": "Varun S",
+          "twitter": "https://twitter.com/varunvns",
+          "linkedin": null
+        },
+        {
+          "name": "Nilesh T",
+          "twitter": "https://twitter.com/thakkarnilesh",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore Power User Toolkit (SPUT). This module aims to make Business user’s day to day tasks easy. By providing a few utilities like Unlock, Power Operations, Publish Panel, and Power Information."
+    },
+    {
+      "slug": "xwhelorian-snake-eaters",
+      "name": "xWhelorian snake-eaters",
+      "countries": [],
+      "members": [
+        {
+          "name": "Örvar K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Lasse P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Thomas S",
+          "twitter": "https://twitter.com/Thomas_Stern",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Gamification Module. The idea behind this project is to encourage/motivate editors to improve their content and utilize some of the advance features in Sitecore, by earning badges through achievements. The entire framework should allow for easy creations of new achievements and using the gamification framework to maintain states for users and all their achievements. This POC ships with an example Achievement the “How many time have you clicked publish achievement”. Each achievement has a Bronze, Silver and Gold-Gold that editors can achieve. The solution could be extended to creating leaderboards, by using the sitecore/api/GetAllAchievements api or the GetAchievementsForAllUsersService. In order to use the module, the user should be logged into the Sitecore domain when calling APIs. Furthermore, Publish Item should be used, as Incremental Publish does not use the item:publish command For an end user to obtain a score for an achievement, the correct commands should be used. In this POC, the end user should do a publish, which will increment score on the publish achievement by one."
+    },
+    {
+      "slug": "xgreepers",
+      "name": "xGreepers",
+      "countries": [],
+      "members": [
+        {
+          "name": "Uli W",
+          "twitter": "https://twitter.com/uliweltersbach",
+          "linkedin": null
+        },
+        {
+          "name": "Emil K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Brian F",
+          "twitter": "https://twitter.com/teltploek",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Zapier Connector. The Sitecore Zapier Connector integrates Sitecore engagement plan actions with the Zapier platform, allowing you to connect Sitecore to more than 300 apps, such as Twitter, Facebook Pages, LinkedIn, Instagram, Mailchimp and PayPal just to name a few. Zapier resembles the platform If this, then that with the exception that Zapier offers an open API, which IFTTT currently doesn’t. What will become apparent in the following is the fact that although the configuration process on Zapier might seem lengthy and tedious in the context of this Sitecore Hackathon, it dwindles in comparison to the coding effort required to create an integration to e.g. Trustpilot from scratch in a production grade solution, not to mention the myriad of other services that are at your fingertips once the initial scaffolding has been set up in Sitecore and Zapier."
+    },
+    {
+      "slug": "xfyrnocks",
+      "name": "xFyrnocks",
+      "countries": [],
+      "members": [
+        {
+          "name": "Michael S",
+          "twitter": "https://twitter.com/dotnetcoderdk",
+          "linkedin": null
+        },
+        {
+          "name": "Troels A",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Christian-James H",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Feedback Module. The goal of the user Feedback module is to enable the users to provide feedback to the Authors (Business users) as to which any given page was helpful or not, and to provide a small comment as to why the page was not helpful. This provides the authors with an opportunity to find pages which the users did not find helpful and to, based on the comments, edit the content to make the page more usable and helpful."
+    },
+    {
+      "slug": "the-lightmakers",
+      "name": "The Lightmakers",
+      "countries": [],
+      "members": [
+        {
+          "name": "Richard S",
+          "twitter": "https://twitter.com/rich_seal",
+          "linkedin": "http://www.linkedin.com/in/richardseal"
+        },
+        {
+          "name": "Ben L",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/pub/benjamin-libell/22/bb4/bb"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "lightmakerteama",
+      "name": "Lightmaker.Team.A",
+      "countries": [],
+      "members": [
+        {
+          "name": "Robert W",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Bobby G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Justin L",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "macon-mafia",
+      "name": "Macon Mafia",
+      "countries": [],
+      "members": [
+        {
+          "name": "Lauren H",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Tricia V",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jake P",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Full Contact API. To allow Sitecore administrators to view enhanced information about users by utilizing the FullContact API, therefore enriching CRM data and the ability to create highly personalized marketing campaigns. Find out more about FullContact here: https://www.fullcontact.com/developer/docs/"
+    },
+    {
+      "slug": "admin-b",
+      "name": "admin/b",
+      "countries": [],
+      "members": [
+        {
+          "name": "Alex J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Corey C",
+          "twitter": "https://twitter.com/cjcaplette",
+          "linkedin": null
+        },
+        {
+          "name": "Dan S",
+          "twitter": "https://twitter.com/DanSolovay",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore Achievement Tracker. The Sitecore Achievement Tracker incorporates gamification into the Sitecore editor experience. Sitecore 8 offers a wide variety of new features for both Content Editors and Marketers and the Achievement Tracker incentivizes new and experienced Sitecore users to explore various aspects of the system. The tracker has been built in an extensible fashion, allowing module users to cater achievements to their specific needs."
+    },
+    {
+      "slug": "cereal-killers",
+      "name": "Cereal Killers",
+      "countries": [],
+      "members": [
+        {
+          "name": "Chris S",
+          "twitter": "https://twitter.com/wallapuctus",
+          "linkedin": null
+        },
+        {
+          "name": "Mike D",
+          "twitter": "https://twitter.com/distaula",
+          "linkedin": null
+        },
+        {
+          "name": "Joseph C",
+          "twitter": "https://twitter.com/soyburgers",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Media Embed Module. Summary: Cereal Killers has created a module that allows for embedding media from external service into the Rich Text Editor. Presently the only service we have wired up is Flickr, but we have plans to extend this module for YouTube embedding as well."
+    },
+    {
+      "slug": "balloons",
+      "name": "Balloons+",
+      "countries": [],
+      "members": [
+        {
+          "name": "Andrey Z",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/pub/andrey-zhuravsky/3/84a/408"
+        },
+        {
+          "name": "Daniil R",
+          "twitter": null,
+          "linkedin": "http://www.linkedin.com/pub/daniil-rashchupkin/38/9b7/a94"
+        },
+        {
+          "name": "Alexey V",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/alexeivershalovich"
+        }
+      ],
+      "logo": null,
+      "description": "Box Integration Module. Gartner Names Box a Leader in the Magic Quadrant for Enterprise File Synchronization and Sharing http://content.box.com/gartner-mq Companies rely on Box because it’s secure, works on any device and scales to meet the needs of small businesses and Fortune 500 companies. Box Integration module provides instant access to Box content as well as enables seamless experience viewing office documents on your website."
+    },
+    {
+      "slug": "name",
+      "name": "$name",
+      "countries": [],
+      "members": [
+        {
+          "name": "Jacob F",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Martin D",
+          "twitter": "https://twitter.com/TwentyGotoTen",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "coresite",
+      "name": "CoreSite",
+      "countries": [],
+      "members": [
+        {
+          "name": "Anil T",
+          "twitter": "https://twitter.com/thotaa",
+          "linkedin": null
+        },
+        {
+          "name": "Rakesh B",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "all-hackers-win",
+      "name": "All Hackers Win",
+      "countries": [],
+      "members": [
+        {
+          "name": "Bence J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Imre N",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Tamás T",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Test Data Generator Tool. This is module is support developers to create test data from a selected template. This module is a solution to test your sitecore application with many item. Occuring daily problem is that to create dummy items lost a lot of time. This module can help you to accelerate your daily job, and you can have more time to deal with your implementation."
+    },
+    {
+      "slug": "allwinnerds",
+      "name": "ALLWINnerds",
+      "countries": [],
+      "members": [
+        {
+          "name": "Istvan N",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Tamas S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Peter K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    }
+  ]
+}

@@ -1,0 +1,1062 @@
+{
+  "year": 2025,
+  "edition": 12,
+  "signupDeadline": "2025-02-21T18:00:00-05:00",
+  "startsAt": "2025-03-07T20:00:00-05:00",
+  "endsAt": "2025-03-08T20:00:00-05:00",
+  "themeAnnouncedAt": "2025-03-07T19:00:00-05:00",
+  "registrationFormId": null,
+  "links": {
+    "photos": "https://photos.app.goo.gl/Y4HPYcZmxTb3XBEW7",
+    "submissionVideos": null
+  },
+  "judges": [],
+  "teams": [
+    {
+      "slug": "sitecorian",
+      "name": "Sitecorian",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Balaji K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Madhu A",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "there-can-be-only",
+      "name": "There can be only …",
+      "countries": ["Sweden"],
+      "members": [
+        {
+          "name": "Goran H",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "katie-kodes",
+      "name": "Katie Kodes",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Katie K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-geeks",
+      "name": "Sitecore Geeks",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Yamini P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Vishal K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jaya J",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/sitecore-geeks.jpg"
+    },
+    {
+      "slug": "sitecorelemon",
+      "name": "Sitecorelemon",
+      "countries": ["Australia"],
+      "members": [
+        {
+          "name": "Navaneethakrishnan S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "scindia",
+      "name": "SCIndia",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Keerthika S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-strikers",
+      "name": "Sitecore Strikers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Shrikant S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Santosh K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Divya S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/sitecore-strikers.png"
+    },
+    {
+      "slug": "sitecore-404-found",
+      "name": "Sitecore 404 Found",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Rajat J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ketan S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Satya Nand R",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/sitecore-404-found.png"
+    },
+    {
+      "slug": "sitecore-sorcerers",
+      "name": "Sitecore Sorcerers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Tanya A",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Rajat",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/sitecore-sorcerers.png"
+    },
+    {
+      "slug": "tech-titans",
+      "name": "Tech Titans",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Neeraj Y",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Manish K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Pragya S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/tech-titans.png"
+    },
+    {
+      "slug": "threewheels",
+      "name": "threewheels",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Tarun D",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Divyansh",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Daulat",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/threewheels.png"
+    },
+    {
+      "slug": "null-terminators",
+      "name": "Null Terminators",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Shreyansh N",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Nikita V",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/null-terminators.png"
+    },
+    {
+      "slug": "sitecoregiants",
+      "name": "SitecoreGiants",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Rushikesh S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ranjeet D",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Sahil S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "srs",
+      "name": "SRS",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Surendra Kumar S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "the-sitecore-redemption",
+      "name": "The Sitecore Redemption",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Amir S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/the-sitecore-redemption.png"
+    },
+    {
+      "slug": "xm-boys",
+      "name": "XM Boys",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Roberto A",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Paul B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Renan G",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/xm-boys.png"
+    },
+    {
+      "slug": "the-highlanders",
+      "name": "The Highlanders",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Freddy R",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ramiro B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Oscar C",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/the-highlanders.png"
+    },
+    {
+      "slug": "404-bugs-not-found",
+      "name": "404 Bugs Not Found",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Sebastian A",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Cristhian C",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jorge C",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/404-bugs-not-found.png"
+    },
+    {
+      "slug": "team-ak",
+      "name": "Team AK",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Kesavamoorthi K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Avinash V",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/team-ak.webp"
+    },
+    {
+      "slug": "sitecore-warriors",
+      "name": "Sitecore Warriors",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Nehemiah J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Manoharan B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ganesh K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "apollo13",
+      "name": "Apollo13",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Arvind G",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/apollo13.png"
+    },
+    {
+      "slug": "team-asmblii",
+      "name": "Team asmblii",
+      "countries": ["Denmark"],
+      "members": [
+        {
+          "name": "Per B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jesper B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Sebastian W",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/team-asmblii.png"
+    },
+    {
+      "slug": "go-horse",
+      "name": "Go Horse",
+      "countries": ["Brazil"],
+      "members": [
+        {
+          "name": "Rodrigo P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jose N",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Eduardo T",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/go-horse.jpg"
+    },
+    {
+      "slug": "kodes",
+      "name": "Kodes",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Katie K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "ded",
+      "name": "DED",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Dylan Y",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Erica S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Dan S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/ded.png"
+    },
+    {
+      "slug": "plan-fenix",
+      "name": "Plan Fénix",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Christian B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jorge R",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Joaquín G",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/plan-fenix.png"
+    },
+    {
+      "slug": "resilient-core",
+      "name": "Resilient Core",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Sandeepkumar G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Rasika S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/resilient-core.jpg"
+    },
+    {
+      "slug": "core-crushers",
+      "name": "Core Crushers",
+      "countries": ["Jordan"],
+      "members": [
+        {
+          "name": "Mohammed S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "pizza-energy-coders",
+      "name": "Pizza Energy Coders",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Gabriel B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jonathan L",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Mariela P",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/pizza-energy-coders.png"
+    },
+    {
+      "slug": "r-bacon-consulting",
+      "name": "R Bacon Consulting",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Rob R",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Dakota S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/r-bacon-consulting.png"
+    },
+    {
+      "slug": "sitecore-knights",
+      "name": "Sitecore Knights",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Iñaki M",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Erick P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Cesar Y",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/sitecore-knights.png"
+    },
+    {
+      "slug": "no-experience-necessary",
+      "name": "No Experience Necessary",
+      "countries": ["UK", "Colombia"],
+      "members": [
+        {
+          "name": "Peter C",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Kelly G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Joe C",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-horizon",
+      "name": "Team Horizon",
+      "countries": ["UK", "USA"],
+      "members": [
+        {
+          "name": "Julius A",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Rashmy P",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/team-horizon.png"
+    },
+    {
+      "slug": "inspire",
+      "name": "Inspire",
+      "countries": ["USA", "India"],
+      "members": [
+        {
+          "name": "Raman G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Manoj C",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Pradeep G",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "ctrl-alt-defeat",
+      "name": "Ctrl + Alt + Defeat",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Priyanka G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ravi J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ashutosh J",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "stack-overflowed",
+      "name": "Stack Overflowed",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Akash S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Debtanu B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Varalakshmi M",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "ererenderingdering",
+      "name": "Ererenderingdering",
+      "countries": ["Ukraine"],
+      "members": [
+        {
+          "name": "Anton T",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Bogdan D",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Artem K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sc-time-machine",
+      "name": "SC Time Machine",
+      "countries": ["Ukraine"],
+      "members": [
+        {
+          "name": "Stanislav C",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "nan",
+      "name": "NaN",
+      "countries": ["UAE", "Poland"],
+      "members": [
+        {
+          "name": "Sergey B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Andrei K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ihar Z",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/nan.jpg"
+    },
+    {
+      "slug": "sitecorepunk-2077",
+      "name": "Sitecorepunk 2077",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Gabriel S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/sitecorepunk-2077.png"
+    },
+    {
+      "slug": "codesheroes",
+      "name": "CodeSheroes",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Meenakshi G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Garima T",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Nidhi P",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/codesheroes.png"
+    },
+    {
+      "slug": "hackstreet-boys",
+      "name": "Hackstreet Boys",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Chirag K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Varun S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jatin P",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/hackstreet-boys.png"
+    },
+    {
+      "slug": "aignite-hub",
+      "name": "AIgnite Hub",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Girish J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Alpesh J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Vraj K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/aignite-hub.jpg"
+    },
+    {
+      "slug": "bytebuild",
+      "name": "ByteBuild",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Ravi V",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Nirmal P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Harsh M",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/bytebuild.png"
+    },
+    {
+      "slug": "corecrafters",
+      "name": "CoreCrafters",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Praveen S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Dev K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ajay G",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/corecrafters.jpg"
+    },
+    {
+      "slug": "coreshift",
+      "name": "Coreshift",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Akshay B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Daivagna N",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Krushna P",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/coreshift.png"
+    },
+    {
+      "slug": "unicorn-debuggers",
+      "name": "Unicorn Debuggers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Nikhil V",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Yash D",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Faisal K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/unicorn-debuggers.png"
+    },
+    {
+      "slug": "weekend-warriors",
+      "name": "Weekend Warriors",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Kiran S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Devanshi K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Kiran S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "idx-trackers",
+      "name": "IDX Trackers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Darshak S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "K S B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Ankur S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/idx-trackers.png"
+    },
+    {
+      "slug": "advance",
+      "name": "Advance",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Ashish P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Deep S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Varad D",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/advance.jpg"
+    },
+    {
+      "slug": "team-xplorers",
+      "name": "Team XPlorers",
+      "countries": ["USA", "UK"],
+      "members": [
+        {
+          "name": "Naveed A",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Amit K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/team-xplorers.png"
+    },
+    {
+      "slug": "cloud-surfers",
+      "name": "Cloud Surfers",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "James G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Naga S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Szymon D",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": "/teams/2025/cloud-surfers.png"
+    }
+  ]
+}

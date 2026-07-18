@@ -1,0 +1,25 @@
+{
+  "year": 2018,
+  "awards": [
+    {
+      "category": "xConnect Module",
+      "teamSlug": "las-vegans",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2018-Las-Vegans"
+    },
+    {
+      "category": "Sitecore Experience Accelerator",
+      "teamSlug": "santas-little-helper",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2018-Santas-Little-Helper"
+    },
+    {
+      "category": "Commerce Module",
+      "teamSlug": "mashed-potatoes",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2018-Mashed-Potatoes"
+    },
+    {
+      "category": "JavaScript Services Module",
+      "teamSlug": "powerful-ways",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2018-Powerful-Ways"
+    }
+  ]
+}

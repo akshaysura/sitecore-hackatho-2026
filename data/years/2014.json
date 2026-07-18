@@ -1,0 +1,281 @@
+{
+  "year": 2014,
+  "edition": 1,
+  "signupDeadline": "2014-01-21T18:00:00-05:00",
+  "startsAt": null,
+  "endsAt": null,
+  "themeAnnouncedAt": null,
+  "registrationFormId": null,
+  "links": {
+    "photos": null,
+    "submissionVideos": null
+  },
+  "judges": [
+    {
+      "name": "Pieter Brinkman",
+      "linkedin": null,
+      "role": null,
+      "company": "Sitecore",
+      "photo": null
+    },
+    {
+      "name": "CMS Product Team",
+      "linkedin": null,
+      "role": null,
+      "company": "Sitecore",
+      "photo": null
+    },
+    {
+      "name": "Katherine Lee",
+      "linkedin": null,
+      "role": null,
+      "company": "NTT Data",
+      "photo": null
+    }
+  ],
+  "teams": [
+    {
+      "slug": "001100110101000001010100-3pt",
+      "name": "001100110101000001010100(3PT)",
+      "countries": [],
+      "members": [
+        {
+          "name": "Dennis A",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Chris W",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Andrew H",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "heisenberg",
+      "name": "Heisenberg",
+      "countries": [],
+      "members": [
+        {
+          "name": "Valerie C",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Keith B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Tauqir M",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-orange",
+      "name": "Team Orange",
+      "countries": [],
+      "members": [
+        {
+          "name": "Robin H",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Drazen J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Johann B",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "the-dream-corps",
+      "name": "The Dream Corps",
+      "countries": [],
+      "members": [
+        {
+          "name": "Matthew S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Dexter Y",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Mayank R",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "uniques",
+      "name": "Uniques",
+      "countries": [],
+      "members": [
+        {
+          "name": "Tobias S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Pascal M",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Kevin B",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "grifter-ink",
+      "name": "Grifter Ink",
+      "countries": [],
+      "members": [
+        {
+          "name": "Jamie S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Steve N",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Mark S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-general-direction",
+      "name": "Team General Direction",
+      "countries": [],
+      "members": [
+        {
+          "name": "Uli W",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Emil K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Michael C",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-awesome",
+      "name": "Team Awesome",
+      "countries": [],
+      "members": [
+        {
+          "name": "Anders L",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Alin P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Mads Y",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "admin-b",
+      "name": "admin/b",
+      "countries": [],
+      "members": [
+        {
+          "name": "Martin F",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Dan S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Aaron F",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "folk-rock",
+      "name": "Folk Rock",
+      "countries": [],
+      "members": [
+        {
+          "name": "Sohel S",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Choshun S",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "power-duo",
+      "name": "Power Duo",
+      "countries": [],
+      "members": [
+        {
+          "name": "David W",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Scott M",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    }
+  ]
+}

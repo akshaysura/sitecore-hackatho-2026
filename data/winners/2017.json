@@ -1,0 +1,25 @@
+{
+  "year": 2017,
+  "awards": [
+    {
+      "category": "Azure PaaS Module",
+      "teamSlug": "sapeaztec",
+      "repoUrl": null
+    },
+    {
+      "category": "Sitecore Experience Accelerator",
+      "teamSlug": "no-weekend-4-us",
+      "repoUrl": null
+    },
+    {
+      "category": "Habitat Module",
+      "teamSlug": "o161",
+      "repoUrl": null
+    },
+    {
+      "category": "Data Exchange Framework",
+      "teamSlug": "go-horse",
+      "repoUrl": null
+    }
+  ]
+}

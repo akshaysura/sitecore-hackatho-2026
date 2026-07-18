@@ -1,0 +1,20 @@
+{
+  "year": 2023,
+  "awards": [
+    {
+      "category": "Best enhancement to SXA Headless",
+      "teamSlug": "ererenderingdering",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2023-Ererenderingdering"
+    },
+    {
+      "category": "Best Enhancement to XM Cloud",
+      "teamSlug": "notimplementedexception",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2023-Team-NotImplementedException"
+    },
+    {
+      "category": "Best Migration Module to move from XP (traditional) to XM Cloud/Content Hub One/Headless CMS",
+      "teamSlug": "soar-with-sitecore",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2023-Soar-with-Sitecore"
+    }
+  ]
+}

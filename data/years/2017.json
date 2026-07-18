@@ -1,0 +1,2256 @@
+{
+  "year": 2017,
+  "edition": 4,
+  "signupDeadline": "2017-02-17T18:00:00-05:00",
+  "startsAt": "2017-03-03T20:00:00-05:00",
+  "endsAt": "2017-03-04T20:00:00-05:00",
+  "themeAnnouncedAt": "2017-03-03T19:00:00-05:00",
+  "registrationFormId": null,
+  "links": {
+    "photos": null,
+    "submissionVideos": "/sitecore-hackathon-2017-submission-videos/"
+  },
+  "judges": [
+    {
+      "name": "Michael Reynolds",
+      "linkedin": "https://www.linkedin.com/in/michaelianreynolds",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Kamruz Jaman",
+      "linkedin": "https://www.linkedin.com/in/kamruzjaman",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Anders Laub",
+      "linkedin": "https://www.linkedin.com/in/anderslaub/",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Richard Hauer",
+      "linkedin": "https://www.linkedin.com/in/richardhauer/",
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Adam Conn",
+      "linkedin": null,
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Christof Claessens",
+      "linkedin": null,
+      "role": null,
+      "company": "Microsoft",
+      "photo": null
+    },
+    {
+      "name": "Ciaran McAuliffe",
+      "linkedin": null,
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "John Field",
+      "linkedin": null,
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Katrien De Graeve",
+      "linkedin": null,
+      "role": null,
+      "company": "Microsoft",
+      "photo": null
+    },
+    {
+      "name": "Kern Herskind Nightingale",
+      "linkedin": null,
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Mark van Aalst",
+      "linkedin": null,
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Tamas Varga",
+      "linkedin": null,
+      "role": null,
+      "company": null,
+      "photo": null
+    },
+    {
+      "name": "Thomas Eldblom",
+      "linkedin": null,
+      "role": null,
+      "company": null,
+      "photo": null
+    }
+  ],
+  "teams": [
+    {
+      "slug": "whisky-tango-sitecore",
+      "name": "Whisky Tango Sitecore",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Jon U",
+          "twitter": "https://twitter.com/sitecorejon",
+          "linkedin": "https://www.linkedin.com/in/jonupchurch"
+        },
+        {
+          "name": "Corey S",
+          "twitter": "https://twitter.com/sitecorey",
+          "linkedin": "https://www.linkedin.com/in/smithdev"
+        },
+        {
+          "name": "George C",
+          "twitter": "https://twitter.com/sitecoregeorge",
+          "linkedin": "https://www.linkedin.com/in/georgechang"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "admin-b",
+      "name": "admin/b",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Dan S",
+          "twitter": "https://twitter.com/dansolovay",
+          "linkedin": "https://www.linkedin.com/in/dansolovay"
+        },
+        {
+          "name": "Ed S",
+          "twitter": "https://twitter.com/edgesmash",
+          "linkedin": "https://www.linkedin.com/in/edschwehm"
+        },
+        {
+          "name": "Nicole D",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/nicole-durand-bb7064a/"
+        }
+      ],
+      "logo": null,
+      "description": "Data Visualization Package for Sitecore Experience Accelerator The Data Visualization Package (DataVizPak) for Sitecore Experience Accelerator (SXA) incorporates powerful datadriven visualizations into the standard SXA toolbox. SXA offers a wide range of components for content authors to speed up production of websites. DataVizPak extends the available components with powerful data visualizations that content editors can use to add a new dimension of content to their websites.",
+      "videoUrl": "https://youtu.be/CODJB6waEBk"
+    },
+    {
+      "slug": "santas-little-helper",
+      "name": "Santa’s Little Helper",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Santiago M",
+          "twitter": "https://twitter.com/santiagomorla",
+          "linkedin": "https://www.linkedin.com/in/santiagomorla"
+        },
+        {
+          "name": "Juan A",
+          "twitter": "https://twitter.com/iglooJuan",
+          "linkedin": "https://www.linkedin.com/in/juanandresarias"
+        }
+      ],
+      "logo": null,
+      "description": "Social Instagram Feature for Sitecore Experience Accelerator Sitecore Experience Accelerator provides plenty of cool features like Carousel, Map, Navigation, Forms, Events, Cookie Notifications, etc. One of the coolest features it comes out-of-the box is Social. You can add a Twitter timeline, AddThis plugin or Social Media buttons but we noticed SXA doesn’t come with an Instagram feed component which is, nowadays, a common widget used by a large amount of companies. That’s why we decided to create this missing and important feature.",
+      "videoUrl": "https://youtu.be/j9mj46khG20"
+    },
+    {
+      "slug": "the-injectables",
+      "name": "The Injectables",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Hetal D",
+          "twitter": "https://twitter.com/sitecorehacker",
+          "linkedin": "https://www.linkedin.com/hdave"
+        },
+        {
+          "name": "Pete N",
+          "twitter": "https://twitter.com/sitecorehacker",
+          "linkedin": "https://www.linkedin.com/in/petenavarra/"
+        },
+        {
+          "name": "Zack K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "elephant-in-the-room",
+      "name": "Elephant in the room",
+      "countries": ["Netherlands", "Serbia"],
+      "members": [
+        {
+          "name": "Una V",
+          "twitter": "https://twitter.com/unaverhoeven",
+          "linkedin": "https://www.linkedin.com/in/unaverhoeven"
+        },
+        {
+          "name": "Wouter P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/wpaap"
+        },
+        {
+          "name": "Dražen J",
+          "twitter": "https://twitter.com/djanjicek",
+          "linkedin": "https://rs.linkedin.com/in/djanjicek"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "bonfire",
+      "name": "Bonfire",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Chris A",
+          "twitter": "https://twitter.com/ChristopherAuer",
+          "linkedin": "https://www.linkedin.com/in/chris-auer-25801935"
+        },
+        {
+          "name": "Corey M",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/coreymcclelland"
+        },
+        {
+          "name": "Scott C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/honopu"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "red-staffy",
+      "name": "Red Staffy",
+      "countries": ["Australia"],
+      "members": [
+        {
+          "name": "Azadeh K",
+          "twitter": "https://twitter.com/azadehkhojandi",
+          "linkedin": "https://au.linkedin.com/in/azadeh-khojandi-ba441b3"
+        },
+        {
+          "name": "Budiawan M",
+          "twitter": "https://twitter.com/budi4w4n",
+          "linkedin": "https://au.linkedin.com/in/budiawanmuliawan"
+        },
+        {
+          "name": "Zhen Y",
+          "twitter": "https://twitter.com/WalleYuan",
+          "linkedin": "https://au.linkedin.com/in/walleyuan"
+        }
+      ],
+      "logo": null,
+      "description": "Habitat Chat Bot We all heard about chat bots and probably we tried them out too. Believe it or not using chat bots is the new way of improving customer experience. Chat bots engage our customers to use our website or service more than before. It provides multichannel communication and thus it broads our target audience.",
+      "videoUrl": "https://youtu.be/mPR0pk-usBY"
+    },
+    {
+      "slug": "beaverandmapleleaf",
+      "name": "BeaverAndMapleLeaf",
+      "countries": ["Canada"],
+      "members": [
+        {
+          "name": "Mathieu B",
+          "twitter": "https://twitter.com/mathieubenoitqc",
+          "linkedin": "https://ca.linkedin.com/in/mathieubenoitqc"
+        },
+        {
+          "name": "Ahmed C",
+          "twitter": "https://twitter.com/chaouka",
+          "linkedin": "https://www.linkedin.com/in/ahmed-chaabouni-42527a1a"
+        },
+        {
+          "name": "Marc-Antoine Z",
+          "twitter": "https://twitter.com/mzizka",
+          "linkedin": "https://www.linkedin.com/in/mzizka"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "lady-verndalians",
+      "name": "Lady Verndalians",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Sandy F",
+          "twitter": "https://twitter.com/sandyfoley",
+          "linkedin": "https://www.linkedin.com/in/sandyfoley"
+        },
+        {
+          "name": "Liz S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/liz-spranzani-509b973"
+        },
+        {
+          "name": "Deepthi K",
+          "twitter": "https://twitter.com/DipSindol",
+          "linkedin": "https://www.linkedin.com/in/deepthikatta"
+        }
+      ],
+      "logo": null,
+      "description": "Cognitive Image Taggery The purpose of this module is to use Microsoft Cognitive Services to analyze an image and identify keywords of items in the image. These categories can be used by content authors to quickly search through user uploaded media to identify user generated content they want to use on various areas of their site. It will make it easier them to quickly categorize these without having to click every image to see what is on it, especially on sites where there are a lot of uploaded images.",
+      "videoUrl": "https://youtu.be/ZtoTbnfgtAc"
+    },
+    {
+      "slug": "game-of-sitecore",
+      "name": "Game of Sitecore",
+      "countries": ["Belgium"],
+      "members": [
+        {
+          "name": "Ivan L",
+          "twitter": "https://twitter.com/ivanlieckens",
+          "linkedin": "https://www.linkedin.com/in/ivanlieckens"
+        },
+        {
+          "name": "Bart L",
+          "twitter": "https://twitter.com/leemans_bart",
+          "linkedin": "https://www.linkedin.com/in/leemansbart"
+        },
+        {
+          "name": "Mark C",
+          "twitter": "https://twitter.com/cassidydotdk",
+          "linkedin": "https://ch.linkedin.com/in/corepoint"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "o160",
+      "name": "O160",
+      "countries": ["Belarus"],
+      "members": [
+        {
+          "name": "Daniil R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/daniil-rashchupkin-a949b738"
+        },
+        {
+          "name": "Vlad Z",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/vlad-ziziko-0a2463102/en"
+        },
+        {
+          "name": "Sergey B",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Azure IoT Connector Azure IoT connector provides flexible way to receive user interactions from offline user actions such as interactions with real products in showrooms and aggregate this data in Sitecore xDB.",
+      "videoUrl": "https://youtu.be/5KCOFeFFBVw"
+    },
+    {
+      "slug": "coders-center-no1",
+      "name": "Coders Center no.1",
+      "countries": ["Poland"],
+      "members": [
+        {
+          "name": "Łukasz S",
+          "twitter": "https://twitter.com/LukasSkowronski",
+          "linkedin": "https://linkedin.com/in/skowronskilukasz"
+        },
+        {
+          "name": "Radosław K",
+          "twitter": "https://twitter.com/Radek_Kozlowski",
+          "linkedin": "https://www.linkedin.com/in/rados%C5%82aw-koz%C5%82owski-74861aa6"
+        },
+        {
+          "name": "Robert S",
+          "twitter": "https://twitter.com/RobsonAutomator",
+          "linkedin": "https://pl.linkedin.com/in/robert-senktas"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "uniques",
+      "name": "Uniques",
+      "countries": ["Switzerland"],
+      "members": [
+        {
+          "name": "Kevin B",
+          "twitter": "https://twitter.com/aquasonic",
+          "linkedin": "https://www.linkedin.com/in/kevinbrechbuehl"
+        },
+        {
+          "name": "Pascal M",
+          "twitter": "https://twitter.com/rootix",
+          "linkedin": "https://www.linkedin.com/in/pascal-mathys-4a866182"
+        },
+        {
+          "name": "Tobias S",
+          "twitter": "https://twitter.com/studert",
+          "linkedin": "https://www.linkedin.com/in/tobiasstuder"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecoeur",
+      "name": "Sitecoeur",
+      "countries": ["Canada"],
+      "members": [
+        {
+          "name": "Mohamed K",
+          "twitter": null,
+          "linkedin": "https://ca.linkedin.com/in/medkrimi"
+        },
+        {
+          "name": "Paul U",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/pa-urban"
+        },
+        {
+          "name": "Pierre C",
+          "twitter": null,
+          "linkedin": "https://ca.linkedin.com/in/pierre-cl%C3%A9ment-b2872655"
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore Module Rate & Reviews The Sitecore Rate Module helps Sitecore customers to add a system to let visitors give their appreciation about differents Sitecore content Page (Product page, Content, FAQ, etc.).",
+      "videoUrl": "https://youtu.be/ofT6xLjluIo"
+    },
+    {
+      "slug": "o161",
+      "name": "O161",
+      "countries": ["Belarus"],
+      "members": [
+        {
+          "name": "Edgar Z",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/edgar-zagday-72a3474b"
+        },
+        {
+          "name": "Andrey K",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Vadim H",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Smart Media Module The Smart Media module extends standard media items in Sitecore, organizes them to make item management and content creation easier",
+      "videoUrl": "https://youtu.be/A2AhwZpf2F8"
+    },
+    {
+      "slug": "pickle-factory",
+      "name": "Pickle Factory",
+      "countries": ["USA", "UK"],
+      "members": [
+        {
+          "name": "Mayur H",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/mayur-hamirani"
+        },
+        {
+          "name": "Seth C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/sethrchapin"
+        },
+        {
+          "name": "Dheeraj P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/dheeraj-palagiri-232b5241"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-420",
+      "name": "team 420",
+      "countries": ["Ukraine"],
+      "members": [
+        {
+          "name": "Andrey B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/andreybobrov/"
+        },
+        {
+          "name": "Yaroslav K",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/yaroslav-krinitskiy-736b15111/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "vision",
+      "name": "Vision",
+      "countries": ["Jordan"],
+      "members": [
+        {
+          "name": "Baraa M",
+          "twitter": "https://twitter.com/Bara_Masri",
+          "linkedin": "https://jo.linkedin.com/in/bara-masri"
+        },
+        {
+          "name": "Haneen D",
+          "twitter": "https://twitter.com/haninddaoud",
+          "linkedin": "https://jo.linkedin.com/in/haneen-daoud-01b53498"
+        },
+        {
+          "name": "Duaa Abu G",
+          "twitter": "https://twitter.com/dmgharbieh",
+          "linkedin": "https://www.linkedin.com/in/duaa-abu-gharbieh-8b513822"
+        }
+      ],
+      "logo": null,
+      "description": "MEDIA LIBRARY TO AZURE CDN MODULE This Module allows you to quickly and easily synchronize all media library items to azure blob or CDN endpoint on Sitecore publish action, which increase performance at your application and give you faster storage and deployment.",
+      "videoUrl": "https://www.youtube.com/watch?v=jCUEzcTQa3o&feature=youtu.be"
+    },
+    {
+      "slug": "beyond",
+      "name": "Beyond",
+      "countries": ["Jordan"],
+      "members": [
+        {
+          "name": "Mohammed S",
+          "twitter": "https://twitter.com/m7mdSyam",
+          "linkedin": "https://jo.linkedin.com/in/mohammedsyam"
+        },
+        {
+          "name": "Murad S",
+          "twitter": "https://twitter.com/shavakva",
+          "linkedin": "https://jo.linkedin.com/in/muradshawakfa"
+        },
+        {
+          "name": "Tamer M",
+          "twitter": "https://twitter.com/tamer_mehyar",
+          "linkedin": "https://jo.linkedin.com/in/tamer-mehyar-62126320"
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore Trello Integration using Data exchange framework Our Module provides a way to integrate between Sitecore and Trello using the Data exchange framework to pull Trello Cards, in order for Content Editors to be able to follow up on tasks even from within Sitecore. Our Module makes it easy for Content Editors to check and update tasks assigned to them on Trello without having to leave Sitecore, allowing them to be more productive saving their company time and money.",
+      "videoUrl": "https://www.youtube.com/watch?v=TuJ8cQnuTIY&feature=youtu.be"
+    },
+    {
+      "slug": "code-titans",
+      "name": "Code Titans",
+      "countries": ["Jordan"],
+      "members": [
+        {
+          "name": "Ahmed A",
+          "twitter": "https://twitter.com/AhmedAburabi",
+          "linkedin": "https://www.linkedin.com/in/ahmed-aburabi-58762869"
+        },
+        {
+          "name": "Abdulrahman A",
+          "twitter": "https://twitter.com/abdu_awwad",
+          "linkedin": "https://www.linkedin.com/in/abdulrahman-ahmad-5851a535/"
+        },
+        {
+          "name": "Sinnan I",
+          "twitter": "https://twitter.com/SinnanImrash",
+          "linkedin": "https://www.linkedin.com/in/sinnan-imrash-15843a67"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "galkataz",
+      "name": "Galkataz",
+      "countries": ["Sri Lanka"],
+      "members": [
+        {
+          "name": "Pasan S",
+          "twitter": "https://twitter.com/pasansamarakoon",
+          "linkedin": "https://lk.linkedin.com/in/pasan-samarakoon"
+        },
+        {
+          "name": "Iresha G",
+          "twitter": "https://twitter.com/ipgodahenage",
+          "linkedin": "https://lk.linkedin.com/in/ip-godahenage-a2705525"
+        },
+        {
+          "name": "Chirantha P",
+          "twitter": null,
+          "linkedin": "https://lk.linkedin.com/in/chirantha"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "itworx",
+      "name": "ITWorx",
+      "countries": ["Egypt"],
+      "members": [
+        {
+          "name": "Mohamed H",
+          "twitter": null,
+          "linkedin": "https://eg.linkedin.com/in/mhemaida"
+        },
+        {
+          "name": "Yomna F",
+          "twitter": null,
+          "linkedin": "https://eg.linkedin.com/in/yomnafouad"
+        },
+        {
+          "name": "Sherif M",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/sherifmostafa1/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "o162",
+      "name": "O162",
+      "countries": ["Belarus"],
+      "members": [
+        {
+          "name": "Alexey S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/alexey-smolyanko-9a189442"
+        },
+        {
+          "name": "Andrei A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/андрей-оконников-46085750"
+        },
+        {
+          "name": "Andrei P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/andrei-paliakou-42a29995"
+        }
+      ],
+      "logo": null,
+      "description": "Recommendations API Module The module is aimed to leverage shopping experience for users by utilizing Microsoft Recommendation API that provides personalized product recommendations for a customer based on previous interactions.",
+      "videoUrl": "https://youtu.be/f_52qzRqxWA"
+    },
+    {
+      "slug": "codco",
+      "name": "CODCO",
+      "countries": ["Sri Lanka"],
+      "members": [
+        {
+          "name": "Shehan P",
+          "twitter": "https://twitter.com/aj_shehan",
+          "linkedin": "https://www.linkedin.com/in/shehan-pathmaperuma-99025021"
+        },
+        {
+          "name": "Chaturanga R",
+          "twitter": "https://twitter.com/scfootsteps",
+          "linkedin": "https://www.linkedin.com/in/chaturanga"
+        },
+        {
+          "name": "Nuwan K",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/nuwankarunaratne"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "no-weekend-4-us",
+      "name": "No Weekend 4 us",
+      "countries": ["Belgium"],
+      "members": [
+        {
+          "name": "Gert G",
+          "twitter": "https://twitter.com/Gatagordo",
+          "linkedin": "https://be.linkedin.com/in/ggullentops"
+        },
+        {
+          "name": "Kris V",
+          "twitter": "https://twitter.com/KVerheire",
+          "linkedin": "https://www.linkedin.com/in/krisverheire"
+        },
+        {
+          "name": "Simran S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/simran-singh-73b92586/en"
+        }
+      ],
+      "logo": null,
+      "description": "Blog Module A blog module that provides a personalized blog feed based on the user’s behavior. Our module is created for the Sitecore Hackathon 2017 in the category ‘Sitecore Experience Accelerator’.",
+      "videoUrl": "https://www.youtube.com/watch?v=041fdAM0fNA"
+    },
+    {
+      "slug": "sitecore-storm",
+      "name": "Sitecore Storm",
+      "countries": ["New Zealand"],
+      "members": [
+        {
+          "name": "Ryan B",
+          "twitter": "https://twitter.com/ryanbaileynz",
+          "linkedin": null
+        },
+        {
+          "name": "Bruce D",
+          "twitter": "https://twitter.com/nzsitecore",
+          "linkedin": null
+        },
+        {
+          "name": "Abid S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/abid-shabih-34782931"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "the-eventqueue",
+      "name": "The EventQueue",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Dan S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/danslattery"
+        },
+        {
+          "name": "Mitch C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/mitch-clemens-56bab1110"
+        },
+        {
+          "name": "Brad D",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/brad-duerling-574ab198"
+        }
+      ],
+      "logo": null,
+      "description": "Gigya Comment Connector. Many clients use Gigya as a Social Login, Comments/Reviews, Gammification, and Analytics Provider. This means that a lot of valuable content can sometimes be sitting in Gigya’s data center not being fully utilized. Our idea stems from a use case we recently ran into during development. Our brand team wanted be able to sort our search results on user generated ratings. The big problem with this was that our rating data is stored in our Gigya environment. One of our developers ended up writing a computed index field that called out to a Gigya API to pull in the rating information. This caused our index build time to skyrocket. Our goal was to provide an alternative solution that would bring that data into our search results while also giving User Generated Content (UGC) content to our marketing teams. We decided to focus on just the Comments/Reviews section due to time limits. By doing this, Content Authors would have a breath of fresh Content at their fingertips and we could remove costly external API calls from our computed index fields.",
+      "videoUrl": "https://youtu.be/RUNmpbOL2W4"
+    },
+    {
+      "slug": "sitecore-triumvirate",
+      "name": "Sitecore Triumvirate",
+      "countries": ["Germany"],
+      "members": [
+        {
+          "name": "Marina G",
+          "twitter": "https://twitter.com/MGluzberg",
+          "linkedin": "https://de.linkedin.com/in/marina-gluzberg-a5707840"
+        },
+        {
+          "name": "Sascha H",
+          "twitter": "https://twitter.com/HeyerSascha",
+          "linkedin": "https://de.linkedin.com/in/saschaheyer"
+        },
+        {
+          "name": "Christian H",
+          "twitter": null,
+          "linkedin": "https://de.linkedin.com/in/christian-hahn-209727131"
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore Experience Accelerator Drag-and-drop Form Composer Build a better user experience for editors who building forms with Sitecore and Sitecore Experience Accelerator",
+      "videoUrl": "https://youtu.be/VS9DVUodXUQ"
+    },
+    {
+      "slug": "envici",
+      "name": "Envici",
+      "countries": ["Spain"],
+      "members": [
+        {
+          "name": "Vicent G",
+          "twitter": "https://twitter.com/Vicent_Galiana",
+          "linkedin": "https://www.linkedin.com/in/vicent-galiana-llinares-37a6a633/"
+        },
+        {
+          "name": "Benjamin M",
+          "twitter": "https://twitter.com/BMoles77",
+          "linkedin": "https://www.linkedin.com/in/benjamin-moles-segovia-a36a0434/"
+        },
+        {
+          "name": "Miguel L",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/miguel-llorca-sell%C3%A9s-9b419771/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "we-do-it-for-the-cookies",
+      "name": "We do it for the Cookies",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Dylan Y",
+          "twitter": "https://twitter.com/sitecore_master",
+          "linkedin": "https://www.linkedin.com/in/dylanyoung"
+        },
+        {
+          "name": "Leo B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Rob M",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "superman",
+      "name": "Superman",
+      "countries": ["Germany"],
+      "members": [
+        {
+          "name": "Ecaterina C",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Yevgeniy F",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Christopher von B",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Slack error reporting module This module is designed for any user of multichannel messenger Slack that want to receive at real time the sensible events from the running Sitecore application instance.",
+      "videoUrl": "https://www.youtube.com/watch?v=kWYIOYRf20Q"
+    },
+    {
+      "slug": "works-on-my-machine",
+      "name": "Works On My Machine",
+      "countries": ["Brazil"],
+      "members": [
+        {
+          "name": "Floriano O",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/floriano76/"
+        },
+        {
+          "name": "Hedipo M",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/hedipo/"
+        },
+        {
+          "name": "William P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/williamfunchal/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "fork",
+      "name": "fork",
+      "countries": ["Serbia"],
+      "members": [
+        {
+          "name": "Uros B",
+          "twitter": "https://twitter.com/ooroshD1",
+          "linkedin": "https://rs.linkedin.com/in/urosbiberdzic"
+        },
+        {
+          "name": "Miroslav T",
+          "twitter": null,
+          "linkedin": "https://rs.linkedin.com/in/miroslav-trailovic-b4a48b26"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "hey-bro-got-a-kidney",
+      "name": "Hey bro, got a kidney?",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Jason W",
+          "twitter": "https://twitter.com/longhorntaco",
+          "linkedin": null
+        },
+        {
+          "name": "Rich S",
+          "twitter": "https://twitter.com/rich_seal",
+          "linkedin": null
+        },
+        {
+          "name": "Jeff L",
+          "twitter": "https://twitter.com/jflh",
+          "linkedin": "https://www.linkedin.com/in/jflheureux/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "go-horse",
+      "name": "Go Horse",
+      "countries": ["Brazil"],
+      "members": [
+        {
+          "name": "Rodrigo P",
+          "twitter": "https://twitter.com/RPeplau",
+          "linkedin": "https://www.linkedin.com/in/rodrigopeplau"
+        },
+        {
+          "name": "João Amancio N",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/amanciojoao87"
+        },
+        {
+          "name": "Anderson F",
+          "twitter": "https://twitter.com/afortaleza",
+          "linkedin": "https://www.linkedin.com/in/anderson-fortaleza-99727027"
+        }
+      ],
+      "logo": null,
+      "description": "WikiDX WikiDX is a sitecore module that allows you to import content from any MediaWiki powered website right into your sitecore item. One can think of Wikipedia as an obvious source but there are many other MediaWiki websites. Here’s a list of websites using MediaWiki that can serve as source for your sitecore items.",
+      "videoUrl": "https://youtu.be/lmU3TcSY4Tg"
+    },
+    {
+      "slug": "sitecore-wizard",
+      "name": "Sitecore Wizard",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Badal K",
+          "twitter": "https://twitter.com/badalkk",
+          "linkedin": "https://www.linkedin.com/in/badalkotecha"
+        },
+        {
+          "name": "Aackose M",
+          "twitter": "https://twitter.com/aackose",
+          "linkedin": "https://www.linkedin.com/in/aackose"
+        },
+        {
+          "name": "Prasanth K",
+          "twitter": "https://twitter.com/PKarat",
+          "linkedin": "https://www.linkedin.com/in/prasanth-karat-63994a1a"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "exdst",
+      "name": "exdst",
+      "countries": ["Ukraine"],
+      "members": [
+        {
+          "name": "Vladimir N",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Anton T",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Bogdan D",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Google Structured Data for Habitat The module extends Habitat and allows to use structured data according to Google guidelines",
+      "videoUrl": "https://youtu.be/Lfdp_RiXFuo"
+    },
+    {
+      "slug": "orange",
+      "name": "Orange",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Kevin C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/kevcao"
+        },
+        {
+          "name": "Boris B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/borisbrodsky"
+        },
+        {
+          "name": "Ben A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/benadamski"
+        }
+      ],
+      "logo": null,
+      "description": "Azure Index Explorer Module Have you used Azure Search with Sitecore 8.2 but felt there was something missing? Team Orange has created a new module, the Azure Index Explorer. The Azure Index Explorer module can be utilized by both developers and business users to help understand what is contained within the Azure Search Indexes. For developers this module is used to troubleshoot issues with items in the index in a similar fashion to how Luke is used to inspect Lucene indexes",
+      "videoUrl": "https://youtu.be/K7kAgEjwOO4"
+    },
+    {
+      "slug": "ol-stalion",
+      "name": "OL Stalion",
+      "countries": ["Pakistan"],
+      "members": [
+        {
+          "name": "Syed A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/ahsanjaffri"
+        },
+        {
+          "name": "Waqar H",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/mwhaider"
+        },
+        {
+          "name": "Tahir A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/itahirali"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "bb9",
+      "name": "BB9",
+      "countries": ["Hungary"],
+      "members": [
+        {
+          "name": "Tamas T",
+          "twitter": "https://twitter.com/TRNKTMS",
+          "linkedin": "https://www.linkedin.com/in/tam%C3%A1s-t%C3%A1rnok-21038b70"
+        },
+        {
+          "name": "Bence J",
+          "twitter": "https://twitter.com/BenJoe72",
+          "linkedin": null
+        },
+        {
+          "name": "Zsolt K",
+          "twitter": "https://twitter.com/zsolt_keller",
+          "linkedin": "https://www.linkedin.com/in/zsolt-keller-45008210b"
+        }
+      ],
+      "logo": null,
+      "description": "Live List for Habitat A list module that can render almost anything, but we didn’t stop there and added another functionality. To make this list update in real time for the viewer.",
+      "videoUrl": "https://youtu.be/AZje4ROX4dc"
+    },
+    {
+      "slug": "sitecore-giants",
+      "name": "Sitecore Giants",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Amit S",
+          "twitter": "https://twitter.com/Amit_Avin",
+          "linkedin": null
+        },
+        {
+          "name": "Praful J",
+          "twitter": "https://twitter.com/JangidPraful",
+          "linkedin": null
+        },
+        {
+          "name": "Abhinay J",
+          "twitter": "https://twitter.com/ajainabhi",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "justice-league-of-sitecore",
+      "name": "Justice League of Sitecore",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Eric S",
+          "twitter": "https://twitter.com/sitecoreeric",
+          "linkedin": "https://www.linkedin.com/in/eric-stafford-a0615632/"
+        },
+        {
+          "name": "Bill C",
+          "twitter": "https://twitter.com/bill_cacy",
+          "linkedin": "https://www.linkedin.com/in/william-cacy-7724b149/"
+        },
+        {
+          "name": "Scott S",
+          "twitter": "https://twitter.com/sestocker",
+          "linkedin": "https://www.linkedin.com/in/scottstocker"
+        }
+      ],
+      "logo": null,
+      "description": "Smart Delete Deletions go through a workflow process Allows for better governance of content deletion by controlling when deletion is executed via the workflow process and logging content deletion to a separate Sitecore log Easy to use for content authors and approvers",
+      "videoUrl": "https://youtu.be/rXoiXg-VNd8"
+    },
+    {
+      "slug": "mommies",
+      "name": "MOMmies",
+      "countries": ["Canada"],
+      "members": [
+        {
+          "name": "Adam B",
+          "twitter": "https://twitter.com/TheRealBorsi",
+          "linkedin": "https://www.linkedin.com/in/adamborsi/"
+        },
+        {
+          "name": "Brad F",
+          "twitter": null,
+          "linkedin": "https://ca.linkedin.com/in/brad-fettes-7a9b5613"
+        },
+        {
+          "name": "Thomas H",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/thomashoad/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-nishtech",
+      "name": "Team NishTech",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Himadri C",
+          "twitter": "https://twitter.com/himadric",
+          "linkedin": null
+        },
+        {
+          "name": "Josh K",
+          "twitter": "https://twitter.com/jketchum89",
+          "linkedin": null
+        },
+        {
+          "name": "Dominic D",
+          "twitter": "https://twitter.com/DoreIsTheMan",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "ELEVEN: A Sitecore Habitat Extension The ELEVEN is an Experience Edit extension based on Microsoft Cognitive Speech API. The module enable the content author to speak to the mic in the computer and capture the text in Rich text box. The extension can also be configured for other text field.",
+      "videoUrl": "https://youtu.be/FbgedAPIS_A"
+    },
+    {
+      "slug": "not-deeply-tested",
+      "name": "Not Deeply Tested",
+      "countries": ["UK"],
+      "members": [
+        {
+          "name": "Martin D",
+          "twitter": "https://twitter.com/TwentyGotoTen",
+          "linkedin": null
+        },
+        {
+          "name": "Ian G",
+          "twitter": "https://twitter.com/IanJohnGraham",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sapeaztec",
+      "name": "SapeAztec",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Nitish S",
+          "twitter": "https://twitter.com/jietnitish",
+          "linkedin": null
+        },
+        {
+          "name": "Rakesh B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Saim A",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Azure CDN Asset Sitecore on Azure Web Apps opens a whole world of potential, it’s up to you to create a module that can help you and others in any way possible.",
+      "videoUrl": "https://www.screencast.com/t/tP606Sxf"
+    },
+    {
+      "slug": "sitecore-lovers",
+      "name": "Sitecore Lovers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Sumit B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/sumit-bajaj-72ba9414/"
+        },
+        {
+          "name": "Ankit B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Dheer Singh R",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "XML System Provider for Data Exchange Framework-1.0 Most of the CMSs exports the data in XML format. Writing custom code to read XML file and creating the respective items in Sitecore is nightmare. After installing the XML System Provider for Data Exchange Framework-1.0, you should be able to import the data from XML file.",
+      "videoUrl": "https://www.screencast.com/t/r8K4AJei3"
+    },
+    {
+      "slug": "ntt-worldwide",
+      "name": "NTT Worldwide",
+      "countries": ["USA", "India"],
+      "members": [
+        {
+          "name": "Ed K",
+          "twitter": "https://twitter.com/ekapus",
+          "linkedin": "https://www.linkedin.com/in/edkapuscinski"
+        },
+        {
+          "name": "Yogesh S",
+          "twitter": "https://twitter.com/yyogesh1990",
+          "linkedin": "https://www.linkedin.com/in/yyogesh1990"
+        },
+        {
+          "name": "Kapil K",
+          "twitter": "https://twitter.com/kapilkamtikar",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Habitat Content Migrator Feature The Habitat Content Migrator Feature is a Sitecore Habitat tool used when creating a “second generation” Sitecore site where there is content from a previous generation Sitecore site that needs to be migrated into a new implementation. It allows content authors to create mappings between one data template and another, and to migrate content from the one to the other using those mappings to move and modify content as needed based on the field types. It also allows versions of the content to be created in additional language variants, since content sometimes needs to be migrated from one to another (for example, an old solution may simply use “en” as its language, but a new one may employ “en-US”).",
+      "videoUrl": "https://www.youtube.com/watch?v=_Gg8cCY714Y"
+    },
+    {
+      "slug": "sitecorians",
+      "name": "Sitecorians",
+      "countries": ["Australia"],
+      "members": [
+        {
+          "name": "Fenil J",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/fenil-jacob-14906b15/"
+        },
+        {
+          "name": "Dilip R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/dilip-madhava-raj-82aa3158"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "prft-india",
+      "name": "PRFT India",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Vaibhav W",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/vaibhavwarhadpande/"
+        },
+        {
+          "name": "Uttam D",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/uttam-debnath-68490893/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "dlbi-unicorns",
+      "name": "DLBi Unicorns",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Vinayak C",
+          "twitter": null,
+          "linkedin": "https://in.linkedin.com/in/vinayak-chauhan-9218058"
+        },
+        {
+          "name": "Nimit P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/patelnimit"
+        },
+        {
+          "name": "Amit R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/rajaniamit/"
+        }
+      ],
+      "logo": null,
+      "description": "PDF Merger The idea of this utility is to help content authors upload multiple PDF files and merge into a single PDF file which will be stored directly into the media library.",
+      "videoUrl": "https://www.youtube.com/watch?v=1tPkFdYLonY"
+    },
+    {
+      "slug": "red-hot-chili-coders",
+      "name": "Red Hot Chili Coders",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Cesar Y",
+          "twitter": "https://twitter.com/cyanez87",
+          "linkedin": null
+        },
+        {
+          "name": "Fernando T",
+          "twitter": "https://twitter.com/webmasterft",
+          "linkedin": null
+        },
+        {
+          "name": "Jonathan G",
+          "twitter": "https://twitter.com/jonathan_war88",
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "CHATBOT MODULE Now AI is getting bigger throw the Internet, so having this in mind we simulate Artificial Intelligence to create an interactive search throw a chat window. This is a module named ChatBot. Our module interacts with the client as an administrator person, you can ask it for anything inside the website like products, events, blogs, comments, etc. In summary, this module simulates AI and create a nice environment between the website and the final user.",
+      "videoUrl": "https://youtu.be/XPNsIuRtoOc"
+    },
+    {
+      "slug": "sitecore-habitants",
+      "name": "Sitecore Habitants",
+      "countries": ["Australia"],
+      "members": [
+        {
+          "name": "Andreas W",
+          "twitter": null,
+          "linkedin": "https://au.linkedin.com/in/andreaswijaya"
+        },
+        {
+          "name": "Daphne A",
+          "twitter": null,
+          "linkedin": "https://au.linkedin.com/in/daphne-adeane-3abb268"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-jam",
+      "name": "Sitecore JAM",
+      "countries": ["Australia"],
+      "members": [
+        {
+          "name": "Johnson T",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Marcelo M",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Andy P",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "RSS Feed Reader Module This module is designed to provide a simple way to pull RSS weather information feeds from the Australian Bureau of Meteorology into a Habitat Sitecore solution. Content authors can simply create RSS feed definitions that will automatically pull data into Sitecore items and can easily add a rendering to output the RSS feed items.",
+      "videoUrl": "https://youtu.be/JeTsXqvT-4s"
+    },
+    {
+      "slug": "sitecore-pink-panthers",
+      "name": "Sitecore Pink Panthers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Mahendra S",
+          "twitter": "https://twitter.com/mharsoli",
+          "linkedin": "https://www.linkedin.com/in/mahendra-shekhawat-92229476"
+        },
+        {
+          "name": "Praveen S",
+          "twitter": "https://twitter.com/praveencls",
+          "linkedin": "https://www.linkedin.com/in/praveen-soni-73527365"
+        },
+        {
+          "name": "Gaurav A",
+          "twitter": "https://twitter.com/gaurav_pansari",
+          "linkedin": "https://www.linkedin.com/in/gaurav-agarwal-763a4a25"
+        }
+      ],
+      "logo": null,
+      "description": "Extended General Link, to Add attribute for analytics tracker. This extended general link will markup attribute like, that attribute used by external analytics tracker like google and other services.",
+      "videoUrl": "https://www.youtube.com/watch?v=JYkm_b34jB4&feature=youtu.be"
+    },
+    {
+      "slug": "hacking-and-cracking",
+      "name": "Hacking and Cracking",
+      "countries": ["Macedonia"],
+      "members": [
+        {
+          "name": "Aleksandar T",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/aleksandartrajanovski"
+        },
+        {
+          "name": "Boban S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/spirodt"
+        },
+        {
+          "name": "Kristina H",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-scrum",
+      "name": "Sitecore Scrum",
+      "countries": ["Macedonia", "UK"],
+      "members": [
+        {
+          "name": "Monika A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/monika-arsenovska-094bb9107/"
+        },
+        {
+          "name": "David P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/mynetwork/invite-sent/david-pavloski-4b29b3a5/"
+        },
+        {
+          "name": "Shriroop P",
+          "twitter": "https://twitter.com/_shriroop_",
+          "linkedin": "https://www.linkedin.com/in/shriroop/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "bugbusters",
+      "name": "Bugbusters",
+      "countries": ["Ecuador", "Cuba"],
+      "members": [
+        {
+          "name": "Andrés V",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/avillenas/"
+        },
+        {
+          "name": "Pavel N",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/pavel-ernesto-navarro-guerrero-6a70a2a3/"
+        },
+        {
+          "name": "Marcelo V",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/marcelovallejo/"
+        }
+      ],
+      "logo": null,
+      "description": "SC Shopify Online shopping is a form of electronic commerce which allows consumers to directly buy goods or services from a seller over the Internet using a web browser. Consumers find a product of interest by visiting the website of the retailer directly or by searching among alternative vendors using a shopping search engine, which displays the same product’s availability and pricing at different e-retailers. As of 2016, customers can shop online using a range of different computers and devices, including desktop computers, laptops, tablet computers and smart-phones.",
+      "videoUrl": "https://www.youtube.com/watch?v=F0NQZbcytGg"
+    },
+    {
+      "slug": "bits-please",
+      "name": "Bits Please",
+      "countries": ["Ecuador"],
+      "members": [
+        {
+          "name": "Ricardo H",
+          "twitter": "https://twitter.com/calimat",
+          "linkedin": "https://www.linkedin.com/in/ricardo-herrera-36b53469/"
+        },
+        {
+          "name": "Gustavo M",
+          "twitter": "https://twitter.com/gwmoyanom",
+          "linkedin": "https://www.linkedin.com/in/gwmoyanom/"
+        },
+        {
+          "name": "Sebastian M",
+          "twitter": "http://www.twitter.com/smolinacadena",
+          "linkedin": "http://www.linkedin.com/in/smolinacadena"
+        }
+      ],
+      "logo": null,
+      "description": "SITECORE BPANALYZER Comments and ratings are present in a lot of web applications and web pages nowadays, there is a lot of feedback for the webpages administrators, but there are several inconsistencies between what the ratings show and what the users really want to express in the comments: their feelings.",
+      "videoUrl": "https://www.youtube.com/watch?v=QO5kLVUqw78"
+    },
+    {
+      "slug": "afternoon-delight",
+      "name": "Afternoon Delight",
+      "countries": ["UK"],
+      "members": [
+        {
+          "name": "Matthew N",
+          "twitter": "https://twitter.com/Pho3n1x84",
+          "linkedin": "https://www.linkedin.com/in/matthew-neil-14818839/"
+        },
+        {
+          "name": "Lea B",
+          "twitter": "https://twitter.com/leaski123",
+          "linkedin": "https://www.linkedin.com/in/lea-bialachowski-75b11287/"
+        },
+        {
+          "name": "Jonathan R",
+          "twitter": "http://www.twitter.com/ISlayTitans",
+          "linkedin": "https://www.linkedin.com/in/jonathan-robbins-aa386b24/"
+        }
+      ],
+      "logo": null,
+      "description": "Hotspot Image for Sitecore Experience Accelerator The Hotspot Image module’s aim is to meet a common requirement of clients to providing a high-level of interactivity with imagery to reveal more content.",
+      "videoUrl": "https://youtu.be/BnxN-SP7thQ"
+    },
+    {
+      "slug": "team-quisitive",
+      "name": "Team Quisitive",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Chris R",
+          "twitter": "http://www.twitter.com/rogerstigers",
+          "linkedin": "https://www.linkedin.com/in/rogerstigers/"
+        },
+        {
+          "name": "Mark C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/MarkDCrouch"
+        },
+        {
+          "name": "Brian W",
+          "twitter": "https://twitter.com/bcwilsonttu",
+          "linkedin": "http://www.linkedin.com/in/brian-wilson-design"
+        }
+      ],
+      "logo": null,
+      "description": "Team Quisitive Taco Bot For our project we chose to leverage Azure PaaS, Sitecore 8.2 update 1, Facebook Messenger and Skype for recording the video.",
+      "videoUrl": "https://youtu.be/E0zKcLRmcMY"
+    },
+    {
+      "slug": "dark-horse",
+      "name": "Dark Horse",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Surya G",
+          "twitter": null,
+          "linkedin": "https://in.linkedin.com/in/suryagahlot"
+        },
+        {
+          "name": "Jaya P",
+          "twitter": "https://twitter.com/JpBangalore",
+          "linkedin": null
+        },
+        {
+          "name": "Abhishek J",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Event Habitat Salesforce This cool feature lets the users to Get/Post data (Events) to the Salesforce. Feature is flexible enough to adapt to any CRM in future.",
+      "videoUrl": "https://youtu.be/3IdhynDcjPg"
+    },
+    {
+      "slug": "team-unicolumn",
+      "name": "Team Unicolumn",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Vipin B",
+          "twitter": "https://twitter.com/bankavipin",
+          "linkedin": "https://www.linkedin.com/in/vipinbanka/"
+        },
+        {
+          "name": "Jagmohan R",
+          "twitter": "https://twitter.com/jagmohanrathore",
+          "linkedin": "https://www.linkedin.com/in/jagmohansinghrathore"
+        },
+        {
+          "name": "Kapil T",
+          "twitter": "https://twitter.com/jaipur_kapil",
+          "linkedin": "https://www.linkedin.com/in/kapil-trivedi-3b250537"
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore Google Structured Data Purpose of this module is to create new rendering over the top of existing Habitat rendering to support google structured data.",
+      "videoUrl": "https://youtu.be/DriraIqEDDA"
+    },
+    {
+      "slug": "meme-team",
+      "name": "Meme team",
+      "countries": ["Belgium"],
+      "members": [
+        {
+          "name": "Ali Z",
+          "twitter": null,
+          "linkedin": "https://be.linkedin.com/in/ali-ziani-78a02076"
+        },
+        {
+          "name": "Roxane A",
+          "twitter": null,
+          "linkedin": "https://be.linkedin.com/in/roxane-a-104a2a53"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "error-404",
+      "name": "Error 404",
+      "countries": ["Poland"],
+      "members": [
+        {
+          "name": "Robert D",
+          "twitter": "https://mobile.twitter.com/robert_debowski",
+          "linkedin": "https://www.linkedin.com/in/robert-debowski-a9a69043/"
+        },
+        {
+          "name": "Tomasz J",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/tjuranek"
+        },
+        {
+          "name": "Wojciech U",
+          "twitter": "https://mobile.twitter.com/wojciech_urban",
+          "linkedin": "https://www.linkedin.com/in/wojciech-urban-55350576/"
+        }
+      ],
+      "logo": null,
+      "description": "User Audit Report Each day Sitecore as application is used by many content editor around the world. They work hard to put new content, to manage thousands of sites, components, millions of fields inside. Today we have to ask a question, could we take some reports of their work? Could we check which of those elements on the page are frequently changed? Which of Content Editors is the hardest worker? How to optimize our content and content editing process?",
+      "videoUrl": "https://www.youtube.com/watch?v=6-mH2lvuZnc&feature=youtu.be"
+    },
+    {
+      "slug": "stoned-hackers",
+      "name": "Stoned Hackers",
+      "countries": ["Canada", "India"],
+      "members": [
+        {
+          "name": "Sanjeev G",
+          "twitter": "https://twitter.com/sanbawa",
+          "linkedin": "http://www.linkedin.com/in/sanjeevgupta879"
+        },
+        {
+          "name": "Subramanian R",
+          "twitter": "https://twitter.com/rmsubu",
+          "linkedin": "https://www.linkedin.com/in/subramanian-ramanathan/"
+        },
+        {
+          "name": "Arpit K",
+          "twitter": "https://twitter.com/arpitkatty",
+          "linkedin": "https://www.linkedin.com/in/arpitkatty/"
+        }
+      ],
+      "logo": null,
+      "description": "Distributed Redirects Distributed redirect module allows you to create a set of vanity URLs. Every content item in sitecore will have 10 redirect field where content editor can enter vanity URLs. By this each content item will have up to 10 vanity urls for each content item but this can be increased/decreased based on requirement with minimum code changes.",
+      "videoUrl": "https://youtu.be/p73XYsu6Cu0"
+    },
+    {
+      "slug": "sitecoders",
+      "name": "SiteCoders",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Chandrakanth G",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Monica P",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Aditi G",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "yvj-543",
+      "name": "YVJ-543",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Yasmeen M",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jaswanth B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Sai Varun K",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-house",
+      "name": "Sitecore House",
+      "countries": ["Poland"],
+      "members": [
+        {
+          "name": "Rafał D",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/rafał-dołżyński-b4a2389b"
+        },
+        {
+          "name": "Dawid G",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/dawid-grybowicz-82561ba6"
+        },
+        {
+          "name": "Kamil K",
+          "twitter": "https://twitter.com/kleszczewski1",
+          "linkedin": "https://www.linkedin.com/in/kamil-kleszczewski-13858596"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "firefighters",
+      "name": "Firefighters",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Gabriela M",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "El J",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Neftali R",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "helixcopters",
+      "name": "Helixcopters",
+      "countries": ["Australia"],
+      "members": [
+        {
+          "name": "Reza F",
+          "twitter": "https://www.twitter.com/r_zareianfard",
+          "linkedin": "https://www.linkedin.com/in/zareianfard"
+        },
+        {
+          "name": "Sutanto S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/sutantos"
+        },
+        {
+          "name": "Edouard R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/edouardr"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "team-sitecore-cheerleaders",
+      "name": "Team Sitecore Cheerleaders",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Lewanna R",
+          "twitter": "https://twitter.com/Divamatrix",
+          "linkedin": "https://www.linkedin.com/in/lewannarathbun"
+        },
+        {
+          "name": "Keith M",
+          "twitter": "https://twitter.com/kmacnbama",
+          "linkedin": "http://www.linkedin.com/in/kmacnbama"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "avanators",
+      "name": "Avanators",
+      "countries": ["Australia"],
+      "members": [
+        {
+          "name": "Adam S",
+          "twitter": "https://twitter.com/adamsimsy",
+          "linkedin": null
+        },
+        {
+          "name": "Anastasiya S",
+          "twitter": "https://twitter.com/NastyaSarmiento",
+          "linkedin": null
+        },
+        {
+          "name": "Pushpitha A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/pushpitha-atapattu-65a021a/"
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore HoloLens App Microsoft HoloLens is the first self-contained, holographic computer, enabling users to engage with digital content and interact with holograms in the world around them. Our project has leveraged this technology to build a Sitecore HoloLens App, which enables Sitecore content editors and marketers to use holographic interfaces, gestures and voice recognition to create and publish content to web.",
+      "videoUrl": "https://youtu.be/XXbr-xGUu2I"
+    },
+    {
+      "slug": "game-over",
+      "name": "Game Over",
+      "countries": ["Australia"],
+      "members": [
+        {
+          "name": "Sumit J",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/sumit-jha-73246b9/"
+        },
+        {
+          "name": "Akshansh D",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/akshansh-dwivedi-a9374739/"
+        },
+        {
+          "name": "Lakshay A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/lakshay-alagh-5885802a/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecore-debuggers",
+      "name": "Sitecore Debuggers",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Anindita B",
+          "twitter": "https://twitter.com/aceanindita",
+          "linkedin": "https://www.linkedin.com/in/anindita-bhattacharya-4015bb61/"
+        },
+        {
+          "name": "Roshan S",
+          "twitter": "https://twitter.com/rsrivastawa",
+          "linkedin": "https://www.linkedin.com/in/roshan-kumar-srivastawa-7b7001ba/"
+        },
+        {
+          "name": "Gopikrishna Reddy G",
+          "twitter": "https://twitter.com/gopikreddy",
+          "linkedin": "https://www.linkedin.com/in/gopikrishnagujjula/"
+        }
+      ],
+      "logo": null,
+      "description": "Sitecore Image Lazy Load / Resize Module This module is meant to enable lazy loading of images on your Sitecore site. Any image loaded from a Sitecore Image field or even a Rich text field will be lazy loaded as per the parameters configured in the module configuration file. Additionally, the user can also choose to enable image resizing, again applicable to any image loaded from a Sitecore Image field or Rich text field.",
+      "videoUrl": "https://youtu.be/94JJyuYh3qc"
+    },
+    {
+      "slug": "sitecore-bugs",
+      "name": "Sitecore Bugs",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Debapratim B",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/debapratim-bhattacharya-7b243838/"
+        },
+        {
+          "name": "Shivam R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/shivamrastogi18/"
+        },
+        {
+          "name": "Gaurav A",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/gaurav-kumar-7a245415/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "page-not-found",
+      "name": "Page Not Found",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Ankit J",
+          "twitter": "https://twitter.com/ankitjoshi2409/",
+          "linkedin": null
+        },
+        {
+          "name": "Brijesh G",
+          "twitter": "https://twitter.com/brijeshcusat",
+          "linkedin": "https://www.linkedin.com/in/brijesh-gupta132/"
+        },
+        {
+          "name": "Shabeer T",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/shabeer-thalapurath-62539659"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "verndale-sitecorians",
+      "name": "Verndale sitecorians",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Suhas S",
+          "twitter": "https://twitter.com/suhasshiv/",
+          "linkedin": null
+        },
+        {
+          "name": "Radhakrishna M",
+          "twitter": "https://twitter.com/M10Radhakrishna",
+          "linkedin": null
+        },
+        {
+          "name": "Vivek B",
+          "twitter": "https://twitter.com/Vivekbhat1986",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "digicoders",
+      "name": "DigiCoders",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Maulik D",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/darjimaulik/"
+        },
+        {
+          "name": "Abhishek K",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/abhishek-kherde-37472317/"
+        },
+        {
+          "name": "Ajay R",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/ajay-raipurkar-87728828/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "hi-sitecore",
+      "name": "HI!Sitecore",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Muktesh M",
+          "twitter": "https://twitter.com/mehta_muktesh",
+          "linkedin": "https://www.linkedin.com/in/muktesh-mehta"
+        },
+        {
+          "name": "Nisheesh K",
+          "twitter": "https://twitter.com/nisheesh",
+          "linkedin": "https://www.linkedin.com/in/nisheesh"
+        },
+        {
+          "name": "Khushboo S",
+          "twitter": "https://twitter.com/khush_sorthiya",
+          "linkedin": "https://www.linkedin.com/in/khushboo-sorthiya"
+        }
+      ],
+      "logo": null,
+      "description": "Item Basket Module The main purpose is to improve developers as well as content authors efficiency, by allowing them to make content changes and adding that item to “item basket”. Once s/he is finished with content update, user can open item basket, Publish, Reset Layout Details, Recycle and remove the items from “item basket”.",
+      "videoUrl": "https://youtu.be/RzR-eNP0vPM"
+    },
+    {
+      "slug": "codesamrat",
+      "name": "Codesamrat",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Harikisan W",
+          "twitter": "https://twitter.com/HariPWaghmare",
+          "linkedin": "https://www.linkedin.com/in/harikisan-waghmare/"
+        },
+        {
+          "name": "Adarsh S",
+          "twitter": "https://twitter.com/adarsh0402",
+          "linkedin": "https://www.linkedin.com/in/adarsh0402"
+        },
+        {
+          "name": "Surendra D",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "decoders",
+      "name": "Decoders",
+      "countries": ["India"],
+      "members": [
+        {
+          "name": "Pratik S",
+          "twitter": "https://twitter.com/psatikunvar7",
+          "linkedin": "https://in.linkedin.com/in/pratik-satikunvar-01825751"
+        },
+        {
+          "name": "Damini P",
+          "twitter": null,
+          "linkedin": "http://www.linkedin.com/in/damini-panchal-56766711b"
+        },
+        {
+          "name": "Vrushal T",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/vrushal-talegaonkar-76880a40/"
+        }
+      ],
+      "logo": null,
+      "videoUrl": "https://www.youtube.com/watch?v=_X1961-41T0"
+    },
+    {
+      "slug": "wolverine",
+      "name": "Wolverine",
+      "countries": ["USA", "India"],
+      "members": [
+        {
+          "name": "Ramakrishna K",
+          "twitter": "https://twitter.com/ram282",
+          "linkedin": "https://www.linkedin.com/in/ramakrishna-kudikala-93422812/"
+        },
+        {
+          "name": "Viswanathan G",
+          "twitter": "https://twitter.com/gviswanath18",
+          "linkedin": "https://www.linkedin.com/in/viswanathan-gopalan-1962b528/"
+        },
+        {
+          "name": "Vinod J",
+          "twitter": "https://twitter.com/jaiswal2098",
+          "linkedin": "https://www.linkedin.com/in/vinod-kumar-jaiswal-328a1824/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "sitecoreevidentcodegenerators",
+      "name": "Sitecore.Evident.CodeGenerators",
+      "countries": ["Netherlands"],
+      "members": [
+        {
+          "name": "Vincent van M",
+          "twitter": "http://www.twitter.com/Sitecoregeek",
+          "linkedin": null
+        },
+        {
+          "name": "Andre de Z",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Jeroen van R",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "Evident Sitecore Insights Sitecore insights is a module specifically developed for Sitecore 8.2-2 solutions running on the Azure Webapps (PaaS) model. It allows Sitecore users/administrators to view Azure Application Insight data straight from a Sitecore SPEAK application accessible on the Sitecore Dashboard (Launchpad). Although running 8.2-2 on Microsoft Azure gives you powerful Application Insights diagnostic data from within the Azure Portal you can now expose this to everyone that has access to the Sitecore client. This means no direct access is necessary and you get the nostalgic way of viewing log entries (whether it are info messages or exceptions) directly sorted by date within Sitecore. You don’t have to store your logfiles on the file system! Also you’re able to export the log entry overview to an Excel file. The future goal is to extend this to show more of the advanced metrics available in Application Insights in an attractive SPEAK-like manner within the Sitecore client. Setting it up is easy; you only need to create a API key within the Azure Portal (which is an one-time task). Enjoy your logs & enjoy the power of Sitecore on Azure!",
+      "videoUrl": "https://youtu.be/0zMxldQf2RU"
+    },
+    {
+      "slug": "rogue-one",
+      "name": "Rogue One",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Nona D",
+          "twitter": "https://twitter.com/wdrake98",
+          "linkedin": null
+        },
+        {
+          "name": "Sri D",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "lets-go-deeper",
+      "name": "Let’s go deeper",
+      "countries": ["Denmark", "USA"],
+      "members": [
+        {
+          "name": "Pramila S",
+          "twitter": "https://twitter.com/sonipramila",
+          "linkedin": "https://www.linkedin.com/in/pramila-soni-28bb2828/"
+        },
+        {
+          "name": "Vishal G",
+          "twitter": "https://twitter.com/guptavishu",
+          "linkedin": "https://www.linkedin.com/in/vishalbwr/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "wooli-mammoths",
+      "name": "Wooli Mammoths",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "David M",
+          "twitter": "https://twitter.com/mead_dave",
+          "linkedin": null
+        },
+        {
+          "name": "Naveed A",
+          "twitter": "https://twitter.com/naveed_ahmad",
+          "linkedin": null
+        },
+        {
+          "name": "Konstantin C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/konstantincherkasov/"
+        }
+      ],
+      "logo": null,
+      "description": "Dropbox Provider for Data Exchange Team Wooli Mammoths is proud to present the first-ever Dropbox Provider for Data Exchange for Sitecore. The purpose of this hackathon-ed module, which we hope wins, is to elegantly without over-engineering use the new Data Exchange Framework 1.3 to bring Dropbox-based folder contents such as images and files (primarily images were our focus) into Sitecore Media Library easily.",
+      "videoUrl": "https://www.youtube.com/watch?v=QlRHxosAkxs"
+    },
+    {
+      "slug": "goat-sitcore-devs",
+      "name": "G.O.A.T. Sitcore Devs",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Steve B",
+          "twitter": null,
+          "linkedin": "http://www.linkedin.com/in/stevenbridges"
+        },
+        {
+          "name": "Jonathan B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Michael C",
+          "twitter": null,
+          "linkedin": null
+        }
+      ],
+      "logo": null,
+      "description": "DEF GOAT Amazon Provider The purpose of the DEF GOAT Amazon Provider is to provide an accelerated path to integrating Amazon products in your Sitecore Instance. The module leverages Sitecore Date Exchange framework to pulls products according to your customized search parameters and stores the data you wish as Sitecore items for display on your site.",
+      "videoUrl": "https://www.youtube.com/watch?v=CQbBVksQUp4"
+    },
+    {
+      "slug": "sitecore-xmen",
+      "name": "Sitecore xMen",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Christopher W",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/christopher-westfall-80053913/"
+        },
+        {
+          "name": "Chris B",
+          "twitter": null,
+          "linkedin": null
+        },
+        {
+          "name": "Robert R",
+          "twitter": "https://twitter.com/reilleyweb",
+          "linkedin": "https://www.linkedin.com/in/rob-reilley-85b9256"
+        }
+      ],
+      "logo": null,
+      "description": "RSS Blog Importer Allow importation of blogs into a Sitecore installation",
+      "videoUrl": "https://youtu.be/BCDH9p5KiQg"
+    },
+    {
+      "slug": "lol",
+      "name": "LOL",
+      "countries": ["USA", "Australia"],
+      "members": [
+        {
+          "name": "David W",
+          "twitter": "http://twitter.com/DavidWalker",
+          "linkedin": "http://www.linkedin.com/in/davidwalker"
+        },
+        {
+          "name": "Kelly B",
+          "twitter": "https://twitter.com/kjaneb",
+          "linkedin": "https://www.linkedin.com/in/kelly-b-9773174b/"
+        },
+        {
+          "name": "Paul P",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/paulplakut/"
+        }
+      ],
+      "logo": null
+    },
+    {
+      "slug": "alternative-facts",
+      "name": "Alternative Facts",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "Daniel D",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/daniel-delay-7060924/"
+        },
+        {
+          "name": "Corey C",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/corey-caplette-a6156b26/"
+        },
+        {
+          "name": "Chris S",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/christopher-smith-a21a7034/"
+        }
+      ],
+      "logo": null,
+      "description": "ChatOpswith Sitecore We’ve created a ChatBotdesigned to help Sitecore development and operations teams monitor and interact with their Sitecore Environments. The goal was to develop our MVC (Minimum Viable ChatBot) to demonstrate a number of interesting concepts.",
+      "videoUrl": "https://youtu.be/WOQuh_qF8s4"
+    },
+    {
+      "slug": "standard-values",
+      "name": "__Standard Values",
+      "countries": ["USA"],
+      "members": [
+        {
+          "name": "David L",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/daviddly"
+        },
+        {
+          "name": "Nate H",
+          "twitter": null,
+          "linkedin": "https://www.linkedin.com/in/nathan-hase-88157b34"
+        },
+        {
+          "name": "Patrick B",
+          "twitter": "https://twitter.com/patbarron1 target=",
+          "linkedin": null
+        }
+      ],
+      "logo": null
+    }
+  ]
+}

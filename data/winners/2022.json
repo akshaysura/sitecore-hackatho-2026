@@ -1,0 +1,20 @@
+{
+  "year": 2022,
+  "awards": [
+    {
+      "category": "E-Commerce",
+      "teamSlug": "hardcoresitecore",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2022-HardcoreSitecore"
+    },
+    {
+      "category": "Extend CLI",
+      "teamSlug": "web3",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2022-Web3"
+    },
+    {
+      "category": "Extend MVP Site",
+      "teamSlug": "nametoolongexception",
+      "repoUrl": "https://github.com/Sitecore-Hackathon/2022-NameTooLongException"
+    }
+  ]
+}
