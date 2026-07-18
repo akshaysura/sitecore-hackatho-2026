@@ -59,15 +59,32 @@ because the site is a historical record and the numbers are the story.
 - The theme drops shortly before the clock starts, roughly an hour ahead.
   Never "at kickoff", never "revealed at kickoff".
 - Teams are a maximum of three people.
-- Winners are named per category. There is never one overall winner, no
-  ranking, and no podium. This is deliberate. It rewards breadth of
-  innovation rather than a single best entry.
+- Winners are named per category. Two editions are exceptions and the data
+  records them as prose, not as awards: 2014 published an overall ranked top
+  three with per-judge scores, and 2020 ranked its three winners first,
+  second, and third. Every edition from 2015 to 2026 except 2020 names winners
+  per category with no rank and no overall winner, and that is the rule going
+  forward. Never map a rank onto a category. In 2020 the three website types
+  (Meetup, Marketplace, Hackathon) were build options teams chose from, not
+  award categories; published accounts conflate the two.
 - Known scale: 11 teams in 2014, 36 in 2015, 48 in 2016, moved to a March
   schedule from 2017, peak of 97 teams in 2019, 42 teams from over 15
   countries in 2024, 52 teams from over 13 countries in 2025.
 
 If a number is not in this file or in the JSON data, do not state it. Say the
 data does not cover it.
+
+### The archive is uneven, and uniformity is the enemy
+
+Thirteen editions were maintained by hand over a decade and they are not
+uniform. Every content loss during migration came from one move: a locally
+sound reason to make uneven years look uniform. Thin years were not thin. 2020
+was not per-category. The module write-ups were not droppable. videoUrl was
+not universal. The eligibility line was not boilerplate everywhere. Five times,
+same shape. Null and absence are real values, not gaps to fill. Before removing
+any content, as opposed to rewriting it, name the file where the removed text
+still lives. A deletion leaves no error and passes every mechanical gate, so
+the check has to be deliberate. Sparse is accurate. Tidy is how content dies.
 
 ### Voice
 
@@ -109,8 +126,8 @@ The design system is the styling layer. It ships token CSS and a fixed set of
 React components.
 
 - Import components only from the design system's `index.js`. Never reach into
-  `components/brand/**`, `components/core/**`, `components/forms/**`, or
-  `ui_kits/event-site/**`.
+  `components/design-system/brand/**`, `components/design-system/core/**`, or
+  `components/design-system/forms/**`.
 - No raw hex colors. No raw px values. No `font-family` declarations. Use
   tokens via `var()`. The only fonts are Lato and JetBrains Mono.
 - Components accept only their declared props. Passing an undeclared prop is a
@@ -189,6 +206,14 @@ This is the architecture. Do not blur it.
   badge. Never write the WordPress fallback image path into the data.
 - Dates are ISO 8601 with explicit offsets. The event runs on EST for a global
   audience.
+- Team.description and Team.videoUrl are optional, sparse, and never
+  backfilled. Present only where the source recorded them: 99 descriptions and
+  75 videos across the archive, concentrated in 2015 to 2017, winner-only from
+  2018, absent for 2021 to 2026. A team with no write-up has no description
+  key; a team with no video has no videoUrl key. Absent, never null. Do not
+  manufacture uniformity the source never had. When cleaning description prose,
+  strip a URL only when it is a standalone trailing token or duplicates
+  videoUrl; preserve any URL that is grammatically part of a sentence.
 
 ### Phase
 

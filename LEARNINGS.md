@@ -28,7 +28,7 @@ until it is promoted. See docs/CONSTITUTION.md, rule 7.
 Holding area for candidate rule changes established. Replace this entry with
 the first real learning.
 
-### 2026-07-17 oxlint cannot run the design system's adherence config
+### 2026-07-17 oxlint cannot run the design system's adherence config [PROMOTED to CLAUDE.md 2026-07-18]
 
 The design system ships _adherence.oxlintrc.json, and CLAUDE.md's quality-gates
 section names oxlint as the design-system adherence linter and says both
@@ -49,7 +49,7 @@ Status: promoted to CLAUDE.md 2026-07-17. The developer rewrote the Quality
 gates section: ESLint is the only linter, adherence is derived from
 .oxlintrc.json at config load and raised to error, oxlint is not used.
 
-### 2026-07-17 Design system shipped no importable components, only a bundle
+### 2026-07-17 Design system shipped no importable components, only a bundle [PROMOTED to CLAUDE.md 2026-07-18]
 
 design/_ds/.../ contains the token CSS, styles.css, the adherence config, and a
 _ds_bundle.js. It does NOT contain a components/ source tree or an index.js. The
@@ -119,7 +119,7 @@ regenerates the design system: styles.css still @imports fonts.css, so a future
 cleanup that drops fonts.css must also update the vendored styles.css.
 Status: resolved by CLAUDE.md rule; one upstream note left for regeneration.
 
-### 2026-07-17 Next drops the design system's Google Fonts @import; webfonts do not load (RESOLVED)
+### 2026-07-17 Next drops the design system's Google Fonts @import; webfonts do not load (RESOLVED) [PROMOTED to CLAUDE.md 2026-07-18]
 
 Resolved 2026-07-17: fonts are now loaded with next/font/google at the app
 layer, self-hosted, with the design system's font tokens redefined in
@@ -179,7 +179,7 @@ must be regenerated with public-root paths. The Button/Badge demo does not use
 assets, so the build and render are unaffected.
 Status: proposed.
 
-### 2026-07-17 Prize data belongs in prose, not JSON; the migration spec contradicted itself
+### 2026-07-17 Prize data belongs in prose, not JSON; the migration spec contradicted itself [PROMOTED to CLAUDE.md 2026-07-18]
 
 The migration instructions said to read the prize from that year's data (a JSON
 field on the year), while CLAUDE.md's content split says per-year prose lives in
@@ -265,7 +265,7 @@ the text but must be handled as three separate, separately-logged streams.
    to avoid.
    Status: proposed.
 
-### 2026-07-17 The archive is not uniform across years, and a sparse field is absent, not null
+### 2026-07-17 The archive is not uniform across years, and a sparse field is absent, not null [PROMOTED to CLAUDE.md 2026-07-18]
 
 A fourth content correction, after the three edit streams. The migration first
 treated one kind of content as if it existed in equal measure every year: I
@@ -333,7 +333,7 @@ field onto every record. Absence is a first-class, honest state; encode it as an
 absent key, not a null placeholder.
 Status: proposed.
 
-### 2026-07-17 SCHEMA DECISION for the CLAUDE.md owner: Team.description and Team.videoUrl are optional, sparse, never backfilled
+### 2026-07-17 SCHEMA DECISION for the CLAUDE.md owner: Team.description and Team.videoUrl are optional, sparse, never backfilled [PROMOTED to CLAUDE.md 2026-07-18]
 
 Flagged plainly for promotion into the project rules by a human. Two fields exist
 on the Team model to carry the restored per-team module write-ups:
