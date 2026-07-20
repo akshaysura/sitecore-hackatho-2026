@@ -903,3 +903,96 @@ Notes: gates green. typecheck clean, ESLint 0 errors (3 pre-existing
 scripts/*.mjs unused-directive warnings), Prettier clean, next build clean. The
 year-page prizes prose is reused by the matching Winners{year} pages, so the
 winners pages inherit the "or" wording without a separate edit.
+
+### 2026-07-20 Pre-cutover completeness audit: live site vs raw dumps
+
+Done: last-chance capture-completeness audit before the WordPress site is
+retired. Every prior provenance check compared generated pages to the raw
+dumps; none compared the raw dumps to the live site, so a gap in the original
+scrape would have passed every downstream audit clean. Fetched all live pages
+fresh with curl (not the cached scratch/html, which shares provenance with the
+raw dumps): 13 year pages, 11 winners pages, 4 rules pages, and the 2 separate
+submission pages (2016-team-submissions, 2017-submission-videos). All HTTP 200.
+Compared deterministically (structured HTML extraction, not model summary, so
+long rosters are not truncated).
+Results, all clean:
+
+- Team rosters: all 13 years match live exactly, count AND names, including the
+  four high-risk long-roster pages (2017/92, 2019/97, 2021/95, 2023/91). The
+  early-scrape miscount fear did not materialize. Live 2019 shows 99 row-title
+  cells = 97 teams + 2 empty layout cells; 2023's 91st team uses an h5 heading
+  (one-off) so a naive h3 scan missed it. Both reconciled.
+- Winners: all 11 years, every award category, team, and repo URL on the live
+  page is in data/winners. 2018 has one extra live github link that is a .mp4
+  documentation video inside the winners prose, not a missing award.
+- Descriptions 2015-2017: every live team with description prose has its
+  description in data (2015 inline on the year page, 2016/2017 on the separate
+  submission pages). 2016 "Vision" and 2017 "Decoders" are video-only entries
+  (team + one video, no prose), so no description was dropped.
+- Videos 2016/2017: every team's primary video is captured. 2015 has no videos
+  live (matches data). One finding below.
+- Judges: every data judge name appears live; the five zero-judge years (2021,
+  2022, 2023, 2025, 2026) have no judges section on the live page, so data=0 is
+  correct, not a drop. 2024's five judges match.
+- Sections: intro, ideas, requirements, deliverables, prizes, FAQs, and sponsor
+  blocks all captured. The NTT DATA intro sponsor mention (2014/2015) and the
+  Hedgehog prize-sponsor message (2017/2018/2019) are present in both content
+  and raw. A "Rules" token flagged on 2023-2026 was the browser speculationrules
+  prefetch script, not a content section.
+  One finding, "content that exists live and was never captured": five teams
+  submitted a SECOND video link that the singular Team.videoUrl field does not
+  hold. Their first video is captured; the second is live-only. 2016: Admin Mullet
+  Reloaded (_gF0St8JGqs), The Jarabaras (kYhIVfaqiDs), Red Staffy (j0Fi62Zw_xQ).
+  2017: Red Staffy (UJrzGhjfpTo), Sitecore JAM (eL_DH9XMDn0). This is bounded by
+  the data model (videoUrl is singular per CLAUDE.md), not a scrape gap. Recorded
+  in LEARNINGS for a human decision before cutover: recover the second videos
+  (needs a model change to support multiple videos per team) or accept the design.
+  Left: the human decision on the five second-videos. Nothing else; capture is
+  otherwise complete end to end, live through raw through generated.
+  Notes: source-page map for the richest lost-content risk, 2015-2017
+  descriptions/videos: 2015 descriptions are inline on the year page (no separate
+  2015 submissions page exists; all 2015 submission-URL variants 404 live).
+  2016/2017 descriptions and videos live on /sitecore-hackathon-2016-team-
+  submissions/ and /sitecore-hackathon-2017-submission-videos/, the two URLs the
+  new site 301-redirects to the year teams anchor. Fresh live copies saved under
+  scratch/live-audit/ for this audit.
+
+### 2026-07-20 Phase A: recover second-videos, dropped prose links, entries-submitted
+
+Done: executed the cutover-blocking half of the content-recovery pass, all three
+items verified char-for-char against the fresh live pages (the stop-cutover gate).
+(1) Videos: Team.videoUrl -> Team.videoUrls (string[]); extract-writeups.mjs now
+captures every distinct video per team (href and link text), fixing the
+first-link-only root cause. Migrated data/years/2016-2019 in place, preserving
+every reviewed description byte-for-byte (0 changed) and key order; only the video
+field changed. Five teams recovered a second video: 2016 Admin Mullet Reloaded,
+The Jarabaras, Red Staffy; 2017 Red Staffy, Sitecore JAM. TeamRoster renders one
+video as "Watch the demo", multiple as "Watch the demo" plus "Watch the second
+video". Built output confirms 3 seconds in 2016, 2 in 2017, every other video team
+unchanged at one.
+(2) Prose links: restored 13 of 15 in-prose hyperlinks the structured pass
+dropped, across 9 year pages (2016-2023 plus 2014's github kept), each wrapped on
+its existing anchor text with the sentence reading identically (verified: visible
+text unchanged, only links added; rendered output has no artifacts). The
+dev.sitecore.net platform download (7 years), the Hedgehog/TDS sponsor link (3
+years), Brimit, SUGCON, and the 2021 Docker Starter Kit. Every restored URL and
+anchor matches live char-for-char. The plan's "twelve" was low; the verified
+total is fifteen. Two were NOT restored because refinement removed the anchor text
+itself, not just the link (2014 Sitecore Marketplace, 2016 Habitat wiki clause):
+restoring them re-adds dropped words, which fails the non-destructive rule. Both
+captured in scratch/finding1-prose-links.md, held for a decision.
+(3) submissionCount: new nullable Year field, populated for 2017 (57) and 2018
+(28), the only editions the live site states it. Renders as a "Submitted" stat
+between Teams and Countries where present, absent elsewhere. Verified in the build.
+Also: the winners-page re-scan surfaced 5 more dropped links inside the 2015 winner
+write-ups (Marketplace, Unic and Sequence blog posts) that live in plain-string
+Team.description and cannot be restored as markup without an architecture change,
+plus a dead 2017 goo.gl winner-announcement shortlink. All captured in
+scratch/finding1-prose-links.md. The two goo.gl links (2017 signup, 2017 winner
+announcement) are dead (Google discontinued goo.gl in 2025); recorded, not rendered.
+Left: developer decision on the deferred links (2014 Marketplace, 2016 Habitat
+wiki, the five 2015 winner-writeup links). Phase B (render photos, evolve TeamCard
+for member socials) pending the TeamCard design review.
+Notes: gates green (typecheck, ESLint 0 errors, Prettier, next build). Data
+migration preserved descriptions and key order; a helper that git-checkouts the
+data files reverted submissionCount twice mid-run (see LEARNINGS).

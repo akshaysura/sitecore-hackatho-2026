@@ -23,8 +23,15 @@ export const content2018: YearContent = {
         <p>
           All teams are required to submit the following as part of their entry
           submission on or before the end of the Hackathon on Saturday March 3rd
-          2018 at 8 PM EST. The modules should be based on Sitecore 9.0 rev.
-          171219 (Update-1).
+          2018 at 8 PM EST. The modules should be based on{" "}
+          <a
+            href="https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/90/Sitecore_Experience_Platform_90_Update1.aspx"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Sitecore 9.0 rev. 171219 (Update-1)
+          </a>
+          .
         </p>
         <ul>
           <li>A Sitecore 9.0 module install package.</li>
@@ -64,9 +71,16 @@ export const content2018: YearContent = {
           company logo or your team photo on this website.
         </p>
         <p>
-          As a bonus, Hedgehog is sponsoring prizes for this year&apos;s
-          Hackathon. Category winners will each receive free licenses for Razl
-          4.
+          As a bonus,{" "}
+          <a
+            href="http://www.teamdevelopmentforsitecore.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Hedgehog
+          </a>{" "}
+          is sponsoring prizes for this year&apos;s Hackathon. Category winners
+          will each receive free licenses for Razl 4.
         </p>
         <p>Here is the message from Hedgehog, kept verbatim:</p>
         <blockquote>

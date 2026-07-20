@@ -58,7 +58,7 @@ export function YearPage({
 
       <JudgeGrid judges={year.judges} />
 
-      <YearStats year={year.year} />
+      <YearStats year={year.year} submissionCount={year.submissionCount} />
 
       <TeamRoster teams={year.teams} />
 

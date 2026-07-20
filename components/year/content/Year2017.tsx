@@ -56,8 +56,15 @@ export const content2017: YearContent = {
         <p>
           All teams must submit the following as part of their entry, on or
           before the end of the Hackathon on Saturday March 4th 2017 at 8 PM
-          EST. The modules should be based on Sitecore 8.2 rev. 161221
-          (Update-2).
+          EST. The modules should be based on{" "}
+          <a
+            href="https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update2.aspx"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Sitecore 8.2 rev. 161221 (Update-2)
+          </a>
+          .
         </p>
         <ol>
           <li>A Sitecore 8.2 module install package.</li>
@@ -108,10 +115,17 @@ export const content2017: YearContent = {
       <YearSection title="Sponsor">
         <div className="year-prose">
           <p>
-            As a bonus, Hedgehog is sponsoring prizes for this year&apos;s
-            Hackathon. Category winners will each receive free licenses for all
-            three Hedgehog tools. The message from Hedgehog is reproduced
-            verbatim.
+            As a bonus,{" "}
+            <a
+              href="http://www.teamdevelopmentforsitecore.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Hedgehog
+            </a>{" "}
+            is sponsoring prizes for this year&apos;s Hackathon. Category
+            winners will each receive free licenses for all three Hedgehog
+            tools. The message from Hedgehog is reproduced verbatim.
           </p>
           <blockquote>
             <p>

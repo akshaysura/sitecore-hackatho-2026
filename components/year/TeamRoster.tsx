@@ -21,7 +21,7 @@ const BADGE_FALLBACK = "/brand/badge-hexagon-2020.png";
 // year whose teams carry neither a description nor a video. Nothing is invented
 // where the data is absent.
 export function TeamRoster({ teams }: TeamRosterProps) {
-  const writeups = teams.filter((team) => team.description || team.videoUrl);
+  const writeups = teams.filter((team) => team.description || team.videoUrls);
 
   return (
     <YearSection title="The teams" id="teams" className="year-roster">
@@ -47,15 +47,22 @@ export function TeamRoster({ teams }: TeamRosterProps) {
               {team.description ? (
                 <p className="year-writeup-body">{team.description}</p>
               ) : null}
-              {team.videoUrl ? (
-                <a
-                  className="year-writeup-video"
-                  href={team.videoUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Watch the demo
-                </a>
+              {team.videoUrls ? (
+                <div className="year-writeup-videos">
+                  {team.videoUrls.map((url, index) => (
+                    <a
+                      key={url}
+                      className="year-writeup-video"
+                      href={url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {index === 0
+                        ? "Watch the demo"
+                        : "Watch the second video"}
+                    </a>
+                  ))}
+                </div>
               ) : null}
             </article>
           ))}

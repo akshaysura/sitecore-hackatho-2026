@@ -667,3 +667,64 @@ them together as the cutover gate:
    deploy, add prefetch={false} to the dynamic-route Links then. Do not change
    it before staging confirms it reproduces.
    Status: proposed.
+
+### 2026-07-20 Live site holds a second video for five teams; singular videoUrl cannot
+
+The pre-cutover completeness audit (live site vs raw dumps) found the only
+content that exists live and was never captured: five teams submitted more than
+one video link, and Team.videoUrl is singular, so the first was captured and the
+second dropped. 2016: Admin Mullet Reloaded (https://youtu.be/_gF0St8JGqs), The
+Jarabaras (https://youtu.be/kYhIVfaqiDs), Red Staffy (https://youtu.be/j0Fi62Zw_xQ).
+2017: Red Staffy (https://youtu.be/UJrzGhjfpTo), Sitecore JAM
+(https://youtu.be/eL_DH9XMDn0). Each team's first video is in data; these are the
+extras. Everything else (rosters, winners, descriptions, judges, sections,
+sponsor blocks) is captured end to end.
+Decision needed before the live site is retired, since it is the only remaining
+source for these two URLs. Option A: accept the design; Team.videoUrl stays
+singular and the second videos are not recovered. Option B: recover them, which
+means a model change (videoUrl becomes videoUrls, or add a secondaryVideoUrl) and
+a data edit for these five teams, plus a component change to render more than one
+video. This is a data-model decision, not a mechanical fix, so it is not applied.
+Status: proposed. Might belong in CLAUDE.md's data rules if the model changes.
+
+### 2026-07-20 Phase A recovery: videoUrls, submissionCount, restored prose links
+
+Three data/model changes landed together, recovering content the live site was
+the only remaining source for. Candidate rule-file promotions:
+
+- Team.videoUrl (string) became Team.videoUrls (string[]). A team may submit more
+  than one video; the singular field kept only the first. Same sparse discipline:
+  present only where >=1 video, absent otherwise, never null, never an empty
+  array, order preserved. CLAUDE.md's data-rules section still says "videoUrl" and
+  "75 videos"; update to videoUrls (plural) and note that a handful of teams carry
+  two. The scripts/extract-writeups.mjs videoOf (first link only) was the root
+  cause and is now videosOf (all distinct videos across anchor href AND text,
+  dedupe-identical, keep-distinct, order preserved).
+- New field Year.submissionCount (nullable): teams that submitted a finished entry,
+  distinct from teams signed up. Non-derivable from the roster. The live site
+  states it for two editions only (2017: 57, 2018: 28). Same absent-not-null
+  discipline. Add to CLAUDE.md data-rules as a recognized sparse field. Rendered
+  as a "Submitted" stat only where present.
+
+Sharp edge worth a note: scripts that call `git checkout -- data/years/*.json`
+internally (the video migration did, to reset before re-applying) will silently
+revert OTHER uncommitted edits to those files. It reverted submissionCount twice
+mid-session. When staging multiple uncommitted data changes, do not run a helper
+that checkouts the same files.
+
+### 2026-07-20 Authorized deliberate edit to the recovered TeamCard (member socials) [Phase B, pending render approval]
+
+Finding 4 of the content audit: members were built as objects with optional
+twitter/linkedin specifically so reviving the links would be a template change,
+not a migration. TeamCard currently renders member names only, so shipping it
+unchanged shows LESS per team than the WordPress site did, from data already
+captured. The developer authorized evolving TeamCard's members prop from string[]
+to accept { name, twitter?, linkedin? }, rendering name plus small icon links
+where a social exists, name only where none.
+
+This is a conscious exception to "recovered components are vendored, fixes go
+upstream at regeneration." Justified: it is not a bug fix, it is a planned
+capability the schema always required, and doing it now against real data beats
+deferring to a regeneration with no date. Recorded so it does not later read as a
+vendoring-rule violation. If a future design-system regeneration reintroduces the
+string[] members prop, this change is on the list to reapply.

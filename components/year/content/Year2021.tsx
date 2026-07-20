@@ -58,8 +58,16 @@ export const content2021: YearContent = {
             for the first time on the day of the Hackathon, because so much can
             go wrong. Do what you know well, and invest as much time as you can
             being creative on your solution. For those with prior Docker
-            experience, we have provided a Starter Kit in this GitHub repository
-            (thanks Anders) with a variety of options to speed things up.
+            experience, we have provided a{" "}
+            <a
+              href="https://github.com/Sitecore-Hackathon/Boilerplate/blob/main/STARTERKIT_INSTRUCTIONS.md"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Starter Kit
+            </a>{" "}
+            in this GitHub repository (thanks Anders) with a variety of options
+            to speed things up.
           </p>
         </div>
       </YearSection>

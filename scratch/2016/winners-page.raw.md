@@ -1,3 +1,0 @@
-If you missed the Sitecore Hackathon 2016 Winner announcement – here is the link: https://youtu.be/1sN7Ctlu4GI
-Team Uniques in Best Third Party Integration Module Recommendations is a feature ready to be used on the Habitat website. This feature provides content recommendations for any page within Habitat. The recommendations are based on the key phrase extraction service from the Azure Text Analytics API and some post processing with the Sitecore ContentSearch API. Youtube Video – Team Uniques
-Team Red Staffy in Best Habitat Feature Module Events Feature Youtube Video – Team Red Staffy – 1 Youtube Video – Team Red Staffy – 2

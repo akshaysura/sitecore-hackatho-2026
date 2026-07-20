@@ -10,6 +10,10 @@ export type Year = {
   startsAt: string | null;
   endsAt: string | null;
   themeAnnouncedAt: string | null;
+  /** Teams that submitted a finished entry by the end of the event, distinct
+   *  from teams that signed up. Non-derivable from the roster; present only
+   *  where the source states it (2017 and 2018). Absent otherwise, never null. */
+  submissionCount?: number;
   /** Full embeddable registration form URL for the active edition, or null.
    *  Provider undecided: repo evidence points to Wufoo, and the host is a 2027
    *  decision made when a real form exists, not asserted by this field. */

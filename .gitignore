@@ -28,3 +28,4 @@ next-env.d.ts
 
 # Migration HTML fetch cache
 scratch/html/
+scratch

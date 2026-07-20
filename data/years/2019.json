@@ -514,7 +514,7 @@
       ],
       "logo": null,
       "description": "This module enables authentication via face recognition by integrating xConnect and external face recognization API named Kairos. The image of the face is either previously captured via publicly available information (social medias, etc) or via registration. The user image and data is thus storde in xDb via xConnect.",
-      "videoUrl": "https://www.youtube.com/watch?v=7G1vXGdFyOEe"
+      "videoUrls": ["https://www.youtube.com/watch?v=7G1vXGdFyOEe"]
     },
     {
       "slug": "jager-bomb",
@@ -631,7 +631,7 @@
       ],
       "logo": null,
       "description": "Inspired by the SBOS team’s previous work, this Trackable Links module enables content authors and marketers in Sitecore 9.1 JSS to associate Sitecore Goals and Events to general link fields. Both Content Editor and Experience editor link dialogs are supported. AReactJS component is offered as an extension of the default Sitecore component.",
-      "videoUrl": "https://www.youtube.com/watch?v=tGimhgij-00"
+      "videoUrls": ["https://www.youtube.com/watch?v=tGimhgij-00"]
     },
     {
       "slug": "jager-train",
@@ -1009,7 +1009,7 @@
       ],
       "logo": null,
       "description": "The purpose of the module is reducing the number of clicks for content editors. This module helps the content editors to reach the given Item within sitecore. On the other hand, it gives an overview about the content editor’s activity. It was built with Sitecore SPEAK3.",
-      "videoUrl": "https://www.youtube.com/watch?v=6aWJVwSVP4c"
+      "videoUrls": ["https://www.youtube.com/watch?v=6aWJVwSVP4c"]
     },
     {
       "slug": "seva-the-magnificent",
@@ -1231,7 +1231,9 @@
       ],
       "logo": null,
       "description": "The intention behind the module is to help content editors create better content and have a better understanding on how it is perceived by the reader. This is done by enabling content editors to analyze texts and tag images using IBM’s Watson API. Text analysis allows for better targeting of a given piece of content. While image tagging helps maintain an easier navigatable media library.",
-      "videoUrl": "https://www.youtube.com/watch?v=esH0gBIHsgo&feature=youtu.be"
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=esH0gBIHsgo&feature=youtu.be"
+      ]
     },
     {
       "slug": "robot9ga",
@@ -1615,7 +1617,7 @@
       ],
       "logo": null,
       "description": "Page Section Module for SXA is a module that will allow marketers and content editor to easily add a section component to a page using experience editor.",
-      "videoUrl": "https://www.youtube.com/watch?v=Il6vArc5sHQ"
+      "videoUrls": ["https://www.youtube.com/watch?v=Il6vArc5sHQ"]
     },
     {
       "slug": "thinksonic",

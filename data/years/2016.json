@@ -136,7 +136,7 @@
       ],
       "logo": null,
       "description": "Sitecore Habitat Commenting is aiming to bring a commenting experience into a page delivered by Sitecore Habitat. 3rd Party discussion or commenting modules take the engagement away from your website. With the integrated commenting module, we hope to bring that back into the xDB and keep the analytics combined for use with profiling and engaging your user base.",
-      "videoUrl": "https://www.youtube.com/watch?v=uiwjL9ed28U"
+      "videoUrls": ["https://www.youtube.com/watch?v=uiwjL9ed28U"]
     },
     {
       "slug": "candygram-for-mongo",
@@ -230,7 +230,9 @@
       ],
       "logo": null,
       "description": "The Jiratasktic module is a self-sufficient Sitecore module that integrates Sitecore with a JIRA Project. The module is targeted to Content Authors and Content Testers to associate Sitecore content items with JIRA issues without leaving Sitecore Experience Editor or Content Editor.",
-      "videoUrl": "https://www.youtube.com/playlist?list=PLND5ljmiMkGZJ-saILQUHs8COnVGZQgbd"
+      "videoUrls": [
+        "https://www.youtube.com/playlist?list=PLND5ljmiMkGZJ-saILQUHs8COnVGZQgbd"
+      ]
     },
     {
       "slug": "admin-mullet-reloaded",
@@ -255,7 +257,10 @@
       ],
       "logo": null,
       "description": "Time Manager. The Sitecore Habitat Time Manager brings the proven Pomodoro Technique to the Sitecore community. Featured in business publications like Fast Company, productivity blogs like Life Hacker, and used by developer gurus like Scott Hanselman and John Sonmez, the Pomodoro Technique pushes away the distractions of a typical business environment, allowing you to focus in manageable 25-minute increments, followed by short 5 minute breaks to keep you operating at full efficiency throughout the day.",
-      "videoUrl": "https://youtu.be/__6WmJA1A3A"
+      "videoUrls": [
+        "https://youtu.be/__6WmJA1A3A",
+        "https://www.youtube.com/watch?v=_gF0St8JGqs"
+      ]
     },
     {
       "slug": "memory-leak",
@@ -280,7 +285,7 @@
       ],
       "logo": null,
       "description": "Allow for business users and developers alike to subscribe to Sitecore evens and pipelines and have them appear in one or more Slack Channels.",
-      "videoUrl": "https://www.youtube.com/watch?v=4cFARw9mGR4"
+      "videoUrls": ["https://www.youtube.com/watch?v=4cFARw9mGR4"]
     },
     {
       "slug": "quebec-experience",
@@ -305,7 +310,7 @@
       ],
       "logo": null,
       "description": "Visitor Identification Module. Provide an easy to use interface to log visitor actions into Sitecore’s xDB so that their actions can be used, in future site visits, to provide more meaningful content to those particular visitors. ○ The Habitat module contains an out of the box REST API to easily log informations to Sitecore xDB. ● Provide a way to detect developers or people that find their pleasure at gaining informations about a website structures and mechanics. ○ The module contains a script to detect if a visitor’s developer tools are opened. ● Provide site building blocks to facilitate our module usage while performing site integrations. ● Front our module in Habitat to show all its power to other Habitat developers.",
-      "videoUrl": "https://youtu.be/tamNwsiTMWg"
+      "videoUrls": ["https://youtu.be/tamNwsiTMWg"]
     },
     {
       "slug": "thundercore",
@@ -330,7 +335,7 @@
       ],
       "logo": null,
       "description": "Chat. The Customer Service Representative Chat Module or CSR Chat Module for short provides an easy to use chat feature that visitors can utilize to contact site administrators and customer service representatives. Our Module makes it easy for companies to follow up on customer inquiries as well as build trust through reaching out to people browsing, it also keeps a record of all chats between CSR’s and potential customers, which can be accessed later on to be able to assess growing customer needs.",
-      "videoUrl": "https://www.youtube.com/watch?v=Stz5DKyYIkY"
+      "videoUrls": ["https://www.youtube.com/watch?v=Stz5DKyYIkY"]
     },
     {
       "slug": "sitecore-pectation",
@@ -377,7 +382,7 @@
         }
       ],
       "logo": null,
-      "videoUrl": "https://www.youtube.com/watch?v=9jA9joAh1FY"
+      "videoUrls": ["https://www.youtube.com/watch?v=9jA9joAh1FY"]
     },
     {
       "slug": "uniques",
@@ -402,7 +407,9 @@
       ],
       "logo": null,
       "description": "Recommendations Feature. Recommendations is a feature ready to be used on the Habitat website. This feature provides content recommendations for any page within Habitat. The recommendations are based on the key phrase extraction service from the Azure Text Analytics API and some post processing with the Sitecore ContentSearch API.",
-      "videoUrl": "https://www.youtube.com/watch?v=599VAjt9gEM&feature=youtu.be"
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=599VAjt9gEM&feature=youtu.be"
+      ]
     },
     {
       "slug": "super-stars",
@@ -473,7 +480,10 @@
       ],
       "logo": null,
       "description": "PinMe. The purpose of the module is to demonstrate the location aware capabilities that Sitecore consists and how it could be developed based on the Habitat architecture.",
-      "videoUrl": "https://youtu.be/yZTtLKOqI64"
+      "videoUrls": [
+        "https://youtu.be/yZTtLKOqI64",
+        "https://youtu.be/kYhIVfaqiDs"
+      ]
     },
     {
       "slug": "santas-little-helper",
@@ -493,7 +503,7 @@
       ],
       "logo": null,
       "description": "Real-Time Collaboration Module. Our submission was based on the first option, “New Habitat Feature”. We decided to develop a new feature that was missing in this platform and we added some additional cool functionality in order to give more value to our product. The feature consist in collaborate between website members and also interact in a real-time forum where each user can create discussions and reply to another users’ comments.",
-      "videoUrl": "https://www.youtube.com/watch?v=l1mPYrWnqh8"
+      "videoUrls": ["https://www.youtube.com/watch?v=l1mPYrWnqh8"]
     },
     {
       "slug": "codepanda",
@@ -541,7 +551,7 @@
       ],
       "logo": null,
       "description": "Module is for user who wants to retrieve information about a particular company social media. FullContact.com is the 3rd party API used in this module. they uploaded their mp4 so no link but will email it to you Pieter",
-      "videoUrl": "https://youtu.be/__6WmJA1A3A"
+      "videoUrls": ["https://youtu.be/__6WmJA1A3A"]
     },
     {
       "slug": "pwned-the-experience",
@@ -636,7 +646,7 @@
       ],
       "logo": null,
       "description": "Integration of the Google Maps into Sitecore. The Google Maps is a very popular feature a modern good website can have. The visitors who demand fast and easy access for the desired information dont want spend time for searching for them. Today just show the address on the page is simply not enough. The ’How to get there?’ became such as important as the ’Where it is?’.",
-      "videoUrl": "https://www.youtube.com/watch?v=ph7_K3pZb08"
+      "videoUrls": ["https://www.youtube.com/watch?v=ph7_K3pZb08"]
     },
     {
       "slug": "sitecorelearners",
@@ -711,7 +721,7 @@
       ],
       "logo": null,
       "description": "REST Service Integration with Visualized Google Map. The purpose of this module was to provide a generic framework for integrating and aggregating various geo spatial datasources. This enables a user-friendly manner for end-users and technical staff to specify RESTful web service data to consume in Sitecore and have this data displayed in a Google Maps visualization.",
-      "videoUrl": "https://youtu.be/51FK0qyoxVQ"
+      "videoUrls": ["https://youtu.be/51FK0qyoxVQ"]
     },
     {
       "slug": "no-weekend-4-us",
@@ -736,7 +746,7 @@
       ],
       "logo": null,
       "description": "The Event Feature. Based on our experience with Sitecore and the expectations that our customers have when creating a new website we did an entire walk-through of the Habitat solution. As we investigated the Features made available in the latest Habitat version we tried to list which elements we saw as missing from the solution. One of the features that seemed lacking was the possibility for the content editor to create and manage events as well as all associated content.",
-      "videoUrl": "https://youtu.be/ujwBAGmFZ-I"
+      "videoUrls": ["https://youtu.be/ujwBAGmFZ-I"]
     },
     {
       "slug": "nurun-quebecs-poutine",
@@ -761,7 +771,7 @@
       ],
       "logo": null,
       "description": "Learn, innovate and try to combine two technologies which are not yet directly integrated. Transfer the heavy indexing process to an external provider hosting in the cloud to allow the end user to have a better search experience.",
-      "videoUrl": "https://youtu.be/vNEczYZKNYk"
+      "videoUrls": ["https://youtu.be/vNEczYZKNYk"]
     },
     {
       "slug": "a-team-possible",
@@ -786,7 +796,7 @@
       ],
       "logo": null,
       "description": "Comments Module.",
-      "videoUrl": "https://www.youtube.com/watch?v=N07ZRo8Hzqc"
+      "videoUrls": ["https://www.youtube.com/watch?v=N07ZRo8Hzqc"]
     },
     {
       "slug": "xpm",
@@ -842,7 +852,10 @@
       ],
       "logo": null,
       "description": "Events Feature.",
-      "videoUrl": "https://www.youtube.com/watch?v=abs7W2kKTHs&feature=youtu.be&hd=1"
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=abs7W2kKTHs&feature=youtu.be&hd=1",
+        "https://youtu.be/j0Fi62Zw_xQ"
+      ]
     },
     {
       "slug": "sitecore-boleh",
@@ -867,7 +880,7 @@
       ],
       "logo": null,
       "description": "Getting Latest update happening in social media page by using this module on Sitecore habitat platform to enhance data analysis done by Business user.",
-      "videoUrl": "https://youtu.be/W8q6qUYb-4c"
+      "videoUrls": ["https://youtu.be/W8q6qUYb-4c"]
     },
     {
       "slug": "sitecorehci",
@@ -915,7 +928,7 @@
       ],
       "logo": null,
       "description": "HabSearch. HabSearch module extended the search functionality of the Sitecore Habitat website by adding features like Search Facets & enabling Site Personalization via the auto triggering of desired Sitecore Personalization Profiles/Personas based on the search keywords (e.g. If user search for ‘Sitecore’ keyword, show some personalized content on the sidebar ).",
-      "videoUrl": "https://www.youtube.com/watch?v=fdCF7vxYRW4"
+      "videoUrls": ["https://www.youtube.com/watch?v=fdCF7vxYRW4"]
     },
     {
       "slug": "sitecorevigilante",
@@ -1036,7 +1049,7 @@
       ],
       "logo": null,
       "description": "Rendering Mover for Habitat. In the Sitecore 8.0 Experience Editor it was only possible to add renderings to the Final Layout. If you wanted to change the Shared Layout you had to use the Presentation Details. This meant that an author usually added a specific rendering for each language manually. In Sitecore 8.1 it’s possible to add renderings to the shared Layout from the Experience Editor.",
-      "videoUrl": "http://www.screencast.com/t/N0KphiTKq8A"
+      "videoUrls": ["http://www.screencast.com/t/N0KphiTKq8A"]
     },
     {
       "slug": "ocelotes",
@@ -1108,7 +1121,7 @@
       ],
       "logo": null,
       "description": "3rd party integration between Slack and the Habitat website.",
-      "videoUrl": "https://www.youtube.com/watch?v=1iPMazni3FA"
+      "videoUrls": ["https://www.youtube.com/watch?v=1iPMazni3FA"]
     },
     {
       "slug": "the-doof-warriors",
@@ -1133,7 +1146,9 @@
       ],
       "logo": null,
       "description": "Blog. The new module created was for blog posts. The module allows you to see a list of all blog postings and upon selecting one, view the entire post. In addition we added a tag system that allows you to filter for posts based on the selected tag.",
-      "videoUrl": "https://www.youtube.com/watch?v=u54gv0ynvGo&feature=youtu.be"
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=u54gv0ynvGo&feature=youtu.be"
+      ]
     },
     {
       "slug": "pwn-the-xperience",

@@ -5,6 +5,7 @@
   "startsAt": "2017-03-03T20:00:00-05:00",
   "endsAt": "2017-03-04T20:00:00-05:00",
   "themeAnnouncedAt": "2017-03-03T19:00:00-05:00",
+  "submissionCount": 57,
   "registrationFormUrl": null,
   "links": {
     "photos": null,
@@ -150,7 +151,7 @@
       ],
       "logo": null,
       "description": "Data Visualization Package for Sitecore Experience Accelerator The Data Visualization Package (DataVizPak) for Sitecore Experience Accelerator (SXA) incorporates powerful datadriven visualizations into the standard SXA toolbox. SXA offers a wide range of components for content authors to speed up production of websites. DataVizPak extends the available components with powerful data visualizations that content editors can use to add a new dimension of content to their websites.",
-      "videoUrl": "https://youtu.be/CODJB6waEBk"
+      "videoUrls": ["https://youtu.be/CODJB6waEBk"]
     },
     {
       "slug": "santas-little-helper",
@@ -170,7 +171,7 @@
       ],
       "logo": null,
       "description": "Social Instagram Feature for Sitecore Experience Accelerator Sitecore Experience Accelerator provides plenty of cool features like Carousel, Map, Navigation, Forms, Events, Cookie Notifications, etc. One of the coolest features it comes out-of-the box is Social. You can add a Twitter timeline, AddThis plugin or Social Media buttons but we noticed SXA doesn’t come with an Instagram feed component which is, nowadays, a common widget used by a large amount of companies. That’s why we decided to create this missing and important feature.",
-      "videoUrl": "https://youtu.be/j9mj46khG20"
+      "videoUrls": ["https://youtu.be/j9mj46khG20"]
     },
     {
       "slug": "the-injectables",
@@ -264,7 +265,10 @@
       ],
       "logo": null,
       "description": "Habitat Chat Bot We all heard about chat bots and probably we tried them out too. Believe it or not using chat bots is the new way of improving customer experience. Chat bots engage our customers to use our website or service more than before. It provides multichannel communication and thus it broads our target audience.",
-      "videoUrl": "https://youtu.be/mPR0pk-usBY"
+      "videoUrls": [
+        "https://youtu.be/mPR0pk-usBY",
+        "https://youtu.be/UJrzGhjfpTo"
+      ]
     },
     {
       "slug": "beaverandmapleleaf",
@@ -312,7 +316,7 @@
       ],
       "logo": null,
       "description": "Cognitive Image Taggery The purpose of this module is to use Microsoft Cognitive Services to analyze an image and identify keywords of items in the image. These categories can be used by content authors to quickly search through user uploaded media to identify user generated content they want to use on various areas of their site. It will make it easier them to quickly categorize these without having to click every image to see what is on it, especially on sites where there are a lot of uploaded images.",
-      "videoUrl": "https://youtu.be/ZtoTbnfgtAc"
+      "videoUrls": ["https://youtu.be/ZtoTbnfgtAc"]
     },
     {
       "slug": "game-of-sitecore",
@@ -360,7 +364,7 @@
       ],
       "logo": null,
       "description": "Azure IoT Connector Azure IoT connector provides flexible way to receive user interactions from offline user actions such as interactions with real products in showrooms and aggregate this data in Sitecore xDB.",
-      "videoUrl": "https://youtu.be/5KCOFeFFBVw"
+      "videoUrls": ["https://youtu.be/5KCOFeFFBVw"]
     },
     {
       "slug": "coders-center-no1",
@@ -431,7 +435,7 @@
       ],
       "logo": null,
       "description": "Sitecore Module Rate & Reviews The Sitecore Rate Module helps Sitecore customers to add a system to let visitors give their appreciation about differents Sitecore content Page (Product page, Content, FAQ, etc.).",
-      "videoUrl": "https://youtu.be/ofT6xLjluIo"
+      "videoUrls": ["https://youtu.be/ofT6xLjluIo"]
     },
     {
       "slug": "o161",
@@ -456,7 +460,7 @@
       ],
       "logo": null,
       "description": "Smart Media Module The Smart Media module extends standard media items in Sitecore, organizes them to make item management and content creation easier",
-      "videoUrl": "https://youtu.be/A2AhwZpf2F8"
+      "videoUrls": ["https://youtu.be/A2AhwZpf2F8"]
     },
     {
       "slug": "pickle-factory",
@@ -522,7 +526,9 @@
       ],
       "logo": null,
       "description": "MEDIA LIBRARY TO AZURE CDN MODULE This Module allows you to quickly and easily synchronize all media library items to azure blob or CDN endpoint on Sitecore publish action, which increase performance at your application and give you faster storage and deployment.",
-      "videoUrl": "https://www.youtube.com/watch?v=jCUEzcTQa3o&feature=youtu.be"
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=jCUEzcTQa3o&feature=youtu.be"
+      ]
     },
     {
       "slug": "beyond",
@@ -547,7 +553,9 @@
       ],
       "logo": null,
       "description": "Sitecore Trello Integration using Data exchange framework Our Module provides a way to integrate between Sitecore and Trello using the Data exchange framework to pull Trello Cards, in order for Content Editors to be able to follow up on tasks even from within Sitecore. Our Module makes it easy for Content Editors to check and update tasks assigned to them on Trello without having to leave Sitecore, allowing them to be more productive saving their company time and money.",
-      "videoUrl": "https://www.youtube.com/watch?v=TuJ8cQnuTIY&feature=youtu.be"
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=TuJ8cQnuTIY&feature=youtu.be"
+      ]
     },
     {
       "slug": "code-titans",
@@ -641,7 +649,7 @@
       ],
       "logo": null,
       "description": "Recommendations API Module The module is aimed to leverage shopping experience for users by utilizing Microsoft Recommendation API that provides personalized product recommendations for a customer based on previous interactions.",
-      "videoUrl": "https://youtu.be/f_52qzRqxWA"
+      "videoUrls": ["https://youtu.be/f_52qzRqxWA"]
     },
     {
       "slug": "codco",
@@ -689,7 +697,7 @@
       ],
       "logo": null,
       "description": "Blog Module A blog module that provides a personalized blog feed based on the user’s behavior. Our module is created for the Sitecore Hackathon 2017 in the category ‘Sitecore Experience Accelerator’.",
-      "videoUrl": "https://www.youtube.com/watch?v=041fdAM0fNA"
+      "videoUrls": ["https://www.youtube.com/watch?v=041fdAM0fNA"]
     },
     {
       "slug": "sitecore-storm",
@@ -737,7 +745,7 @@
       ],
       "logo": null,
       "description": "Gigya Comment Connector. Many clients use Gigya as a Social Login, Comments/Reviews, Gammification, and Analytics Provider. This means that a lot of valuable content can sometimes be sitting in Gigya’s data center not being fully utilized. Our idea stems from a use case we recently ran into during development. Our brand team wanted be able to sort our search results on user generated ratings. The big problem with this was that our rating data is stored in our Gigya environment. One of our developers ended up writing a computed index field that called out to a Gigya API to pull in the rating information. This caused our index build time to skyrocket. Our goal was to provide an alternative solution that would bring that data into our search results while also giving User Generated Content (UGC) content to our marketing teams. We decided to focus on just the Comments/Reviews section due to time limits. By doing this, Content Authors would have a breath of fresh Content at their fingertips and we could remove costly external API calls from our computed index fields.",
-      "videoUrl": "https://youtu.be/RUNmpbOL2W4"
+      "videoUrls": ["https://youtu.be/RUNmpbOL2W4"]
     },
     {
       "slug": "sitecore-triumvirate",
@@ -762,7 +770,7 @@
       ],
       "logo": null,
       "description": "Sitecore Experience Accelerator Drag-and-drop Form Composer Build a better user experience for editors who building forms with Sitecore and Sitecore Experience Accelerator",
-      "videoUrl": "https://youtu.be/VS9DVUodXUQ"
+      "videoUrls": ["https://youtu.be/VS9DVUodXUQ"]
     },
     {
       "slug": "envici",
@@ -833,7 +841,7 @@
       ],
       "logo": null,
       "description": "Slack error reporting module This module is designed for any user of multichannel messenger Slack that want to receive at real time the sensible events from the running Sitecore application instance.",
-      "videoUrl": "https://www.youtube.com/watch?v=kWYIOYRf20Q"
+      "videoUrls": ["https://www.youtube.com/watch?v=kWYIOYRf20Q"]
     },
     {
       "slug": "works-on-my-machine",
@@ -922,7 +930,7 @@
       ],
       "logo": null,
       "description": "WikiDX WikiDX is a sitecore module that allows you to import content from any MediaWiki powered website right into your sitecore item. One can think of Wikipedia as an obvious source but there are many other MediaWiki websites. Here’s a list of websites using MediaWiki that can serve as source for your sitecore items.",
-      "videoUrl": "https://youtu.be/lmU3TcSY4Tg"
+      "videoUrls": ["https://youtu.be/lmU3TcSY4Tg"]
     },
     {
       "slug": "sitecore-wizard",
@@ -970,7 +978,7 @@
       ],
       "logo": null,
       "description": "Google Structured Data for Habitat The module extends Habitat and allows to use structured data according to Google guidelines",
-      "videoUrl": "https://youtu.be/Lfdp_RiXFuo"
+      "videoUrls": ["https://youtu.be/Lfdp_RiXFuo"]
     },
     {
       "slug": "orange",
@@ -995,7 +1003,7 @@
       ],
       "logo": null,
       "description": "Azure Index Explorer Module Have you used Azure Search with Sitecore 8.2 but felt there was something missing? Team Orange has created a new module, the Azure Index Explorer. The Azure Index Explorer module can be utilized by both developers and business users to help understand what is contained within the Azure Search Indexes. For developers this module is used to troubleshoot issues with items in the index in a similar fashion to how Luke is used to inspect Lucene indexes",
-      "videoUrl": "https://youtu.be/K7kAgEjwOO4"
+      "videoUrls": ["https://youtu.be/K7kAgEjwOO4"]
     },
     {
       "slug": "ol-stalion",
@@ -1043,7 +1051,7 @@
       ],
       "logo": null,
       "description": "Live List for Habitat A list module that can render almost anything, but we didn’t stop there and added another functionality. To make this list update in real time for the viewer.",
-      "videoUrl": "https://youtu.be/AZje4ROX4dc"
+      "videoUrls": ["https://youtu.be/AZje4ROX4dc"]
     },
     {
       "slug": "sitecore-giants",
@@ -1091,7 +1099,7 @@
       ],
       "logo": null,
       "description": "Smart Delete Deletions go through a workflow process Allows for better governance of content deletion by controlling when deletion is executed via the workflow process and logging content deletion to a separate Sitecore log Easy to use for content authors and approvers",
-      "videoUrl": "https://youtu.be/rXoiXg-VNd8"
+      "videoUrls": ["https://youtu.be/rXoiXg-VNd8"]
     },
     {
       "slug": "mommies",
@@ -1139,7 +1147,7 @@
       ],
       "logo": null,
       "description": "ELEVEN: A Sitecore Habitat Extension The ELEVEN is an Experience Edit extension based on Microsoft Cognitive Speech API. The module enable the content author to speak to the mic in the computer and capture the text in Rich text box. The extension can also be configured for other text field.",
-      "videoUrl": "https://youtu.be/FbgedAPIS_A"
+      "videoUrls": ["https://youtu.be/FbgedAPIS_A"]
     },
     {
       "slug": "not-deeply-tested",
@@ -1182,7 +1190,7 @@
       ],
       "logo": null,
       "description": "Azure CDN Asset Sitecore on Azure Web Apps opens a whole world of potential, it’s up to you to create a module that can help you and others in any way possible.",
-      "videoUrl": "https://www.screencast.com/t/tP606Sxf"
+      "videoUrls": ["https://www.screencast.com/t/tP606Sxf"]
     },
     {
       "slug": "sitecore-lovers",
@@ -1207,7 +1215,7 @@
       ],
       "logo": null,
       "description": "XML System Provider for Data Exchange Framework-1.0 Most of the CMSs exports the data in XML format. Writing custom code to read XML file and creating the respective items in Sitecore is nightmare. After installing the XML System Provider for Data Exchange Framework-1.0, you should be able to import the data from XML file.",
-      "videoUrl": "https://www.screencast.com/t/r8K4AJei3"
+      "videoUrls": ["https://www.screencast.com/t/r8K4AJei3"]
     },
     {
       "slug": "ntt-worldwide",
@@ -1232,7 +1240,7 @@
       ],
       "logo": null,
       "description": "Habitat Content Migrator Feature The Habitat Content Migrator Feature is a Sitecore Habitat tool used when creating a “second generation” Sitecore site where there is content from a previous generation Sitecore site that needs to be migrated into a new implementation. It allows content authors to create mappings between one data template and another, and to migrate content from the one to the other using those mappings to move and modify content as needed based on the field types. It also allows versions of the content to be created in additional language variants, since content sometimes needs to be migrated from one to another (for example, an old solution may simply use “en” as its language, but a new one may employ “en-US”).",
-      "videoUrl": "https://www.youtube.com/watch?v=_Gg8cCY714Y"
+      "videoUrls": ["https://www.youtube.com/watch?v=_Gg8cCY714Y"]
     },
     {
       "slug": "sitecorians",
@@ -1293,7 +1301,7 @@
       ],
       "logo": null,
       "description": "PDF Merger The idea of this utility is to help content authors upload multiple PDF files and merge into a single PDF file which will be stored directly into the media library.",
-      "videoUrl": "https://www.youtube.com/watch?v=1tPkFdYLonY"
+      "videoUrls": ["https://www.youtube.com/watch?v=1tPkFdYLonY"]
     },
     {
       "slug": "red-hot-chili-coders",
@@ -1318,7 +1326,7 @@
       ],
       "logo": null,
       "description": "CHATBOT MODULE Now AI is getting bigger throw the Internet, so having this in mind we simulate Artificial Intelligence to create an interactive search throw a chat window. This is a module named ChatBot. Our module interacts with the client as an administrator person, you can ask it for anything inside the website like products, events, blogs, comments, etc. In summary, this module simulates AI and create a nice environment between the website and the final user.",
-      "videoUrl": "https://youtu.be/XPNsIuRtoOc"
+      "videoUrls": ["https://youtu.be/XPNsIuRtoOc"]
     },
     {
       "slug": "sitecore-habitants",
@@ -1361,7 +1369,10 @@
       ],
       "logo": null,
       "description": "RSS Feed Reader Module This module is designed to provide a simple way to pull RSS weather information feeds from the Australian Bureau of Meteorology into a Habitat Sitecore solution. Content authors can simply create RSS feed definitions that will automatically pull data into Sitecore items and can easily add a rendering to output the RSS feed items.",
-      "videoUrl": "https://youtu.be/JeTsXqvT-4s"
+      "videoUrls": [
+        "https://youtu.be/JeTsXqvT-4s",
+        "https://youtu.be/eL_DH9XMDn0"
+      ]
     },
     {
       "slug": "sitecore-pink-panthers",
@@ -1386,7 +1397,9 @@
       ],
       "logo": null,
       "description": "Extended General Link, to Add attribute for analytics tracker. This extended general link will markup attribute like, that attribute used by external analytics tracker like google and other services.",
-      "videoUrl": "https://www.youtube.com/watch?v=JYkm_b34jB4&feature=youtu.be"
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=JYkm_b34jB4&feature=youtu.be"
+      ]
     },
     {
       "slug": "hacking-and-cracking",
@@ -1457,7 +1470,7 @@
       ],
       "logo": null,
       "description": "SC Shopify Online shopping is a form of electronic commerce which allows consumers to directly buy goods or services from a seller over the Internet using a web browser. Consumers find a product of interest by visiting the website of the retailer directly or by searching among alternative vendors using a shopping search engine, which displays the same product’s availability and pricing at different e-retailers. As of 2016, customers can shop online using a range of different computers and devices, including desktop computers, laptops, tablet computers and smart-phones.",
-      "videoUrl": "https://www.youtube.com/watch?v=F0NQZbcytGg"
+      "videoUrls": ["https://www.youtube.com/watch?v=F0NQZbcytGg"]
     },
     {
       "slug": "bits-please",
@@ -1482,7 +1495,7 @@
       ],
       "logo": null,
       "description": "SITECORE BPANALYZER Comments and ratings are present in a lot of web applications and web pages nowadays, there is a lot of feedback for the webpages administrators, but there are several inconsistencies between what the ratings show and what the users really want to express in the comments: their feelings.",
-      "videoUrl": "https://www.youtube.com/watch?v=QO5kLVUqw78"
+      "videoUrls": ["https://www.youtube.com/watch?v=QO5kLVUqw78"]
     },
     {
       "slug": "afternoon-delight",
@@ -1507,7 +1520,7 @@
       ],
       "logo": null,
       "description": "Hotspot Image for Sitecore Experience Accelerator The Hotspot Image module’s aim is to meet a common requirement of clients to providing a high-level of interactivity with imagery to reveal more content.",
-      "videoUrl": "https://youtu.be/BnxN-SP7thQ"
+      "videoUrls": ["https://youtu.be/BnxN-SP7thQ"]
     },
     {
       "slug": "team-quisitive",
@@ -1532,7 +1545,7 @@
       ],
       "logo": null,
       "description": "Team Quisitive Taco Bot For our project we chose to leverage Azure PaaS, Sitecore 8.2 update 1, Facebook Messenger and Skype for recording the video.",
-      "videoUrl": "https://youtu.be/E0zKcLRmcMY"
+      "videoUrls": ["https://youtu.be/E0zKcLRmcMY"]
     },
     {
       "slug": "dark-horse",
@@ -1557,7 +1570,7 @@
       ],
       "logo": null,
       "description": "Event Habitat Salesforce This cool feature lets the users to Get/Post data (Events) to the Salesforce. Feature is flexible enough to adapt to any CRM in future.",
-      "videoUrl": "https://youtu.be/3IdhynDcjPg"
+      "videoUrls": ["https://youtu.be/3IdhynDcjPg"]
     },
     {
       "slug": "team-unicolumn",
@@ -1582,7 +1595,7 @@
       ],
       "logo": null,
       "description": "Sitecore Google Structured Data Purpose of this module is to create new rendering over the top of existing Habitat rendering to support google structured data.",
-      "videoUrl": "https://youtu.be/DriraIqEDDA"
+      "videoUrls": ["https://youtu.be/DriraIqEDDA"]
     },
     {
       "slug": "meme-team",
@@ -1625,7 +1638,9 @@
       ],
       "logo": null,
       "description": "User Audit Report Each day Sitecore as application is used by many content editor around the world. They work hard to put new content, to manage thousands of sites, components, millions of fields inside. Today we have to ask a question, could we take some reports of their work? Could we check which of those elements on the page are frequently changed? Which of Content Editors is the hardest worker? How to optimize our content and content editing process?",
-      "videoUrl": "https://www.youtube.com/watch?v=6-mH2lvuZnc&feature=youtu.be"
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=6-mH2lvuZnc&feature=youtu.be"
+      ]
     },
     {
       "slug": "stoned-hackers",
@@ -1650,7 +1665,7 @@
       ],
       "logo": null,
       "description": "Distributed Redirects Distributed redirect module allows you to create a set of vanity URLs. Every content item in sitecore will have 10 redirect field where content editor can enter vanity URLs. By this each content item will have up to 10 vanity urls for each content item but this can be increased/decreased based on requirement with minimum code changes.",
-      "videoUrl": "https://youtu.be/p73XYsu6Cu0"
+      "videoUrls": ["https://youtu.be/p73XYsu6Cu0"]
     },
     {
       "slug": "sitecoders",
@@ -1808,7 +1823,7 @@
       ],
       "logo": null,
       "description": "Sitecore HoloLens App Microsoft HoloLens is the first self-contained, holographic computer, enabling users to engage with digital content and interact with holograms in the world around them. Our project has leveraged this technology to build a Sitecore HoloLens App, which enables Sitecore content editors and marketers to use holographic interfaces, gestures and voice recognition to create and publish content to web.",
-      "videoUrl": "https://youtu.be/XXbr-xGUu2I"
+      "videoUrls": ["https://youtu.be/XXbr-xGUu2I"]
     },
     {
       "slug": "game-over",
@@ -1856,7 +1871,7 @@
       ],
       "logo": null,
       "description": "Sitecore Image Lazy Load / Resize Module This module is meant to enable lazy loading of images on your Sitecore site. Any image loaded from a Sitecore Image field or even a Rich text field will be lazy loaded as per the parameters configured in the module configuration file. Additionally, the user can also choose to enable image resizing, again applicable to any image loaded from a Sitecore Image field or Rich text field.",
-      "videoUrl": "https://youtu.be/94JJyuYh3qc"
+      "videoUrls": ["https://youtu.be/94JJyuYh3qc"]
     },
     {
       "slug": "sitecore-bugs",
@@ -1973,7 +1988,7 @@
       ],
       "logo": null,
       "description": "Item Basket Module The main purpose is to improve developers as well as content authors efficiency, by allowing them to make content changes and adding that item to “item basket”. Once s/he is finished with content update, user can open item basket, Publish, Reset Layout Details, Recycle and remove the items from “item basket”.",
-      "videoUrl": "https://youtu.be/RzR-eNP0vPM"
+      "videoUrls": ["https://youtu.be/RzR-eNP0vPM"]
     },
     {
       "slug": "codesamrat",
@@ -2020,7 +2035,7 @@
         }
       ],
       "logo": null,
-      "videoUrl": "https://www.youtube.com/watch?v=_X1961-41T0"
+      "videoUrls": ["https://www.youtube.com/watch?v=_X1961-41T0"]
     },
     {
       "slug": "wolverine",
@@ -2068,7 +2083,7 @@
       ],
       "logo": null,
       "description": "Evident Sitecore Insights Sitecore insights is a module specifically developed for Sitecore 8.2-2 solutions running on the Azure Webapps (PaaS) model. It allows Sitecore users/administrators to view Azure Application Insight data straight from a Sitecore SPEAK application accessible on the Sitecore Dashboard (Launchpad). Although running 8.2-2 on Microsoft Azure gives you powerful Application Insights diagnostic data from within the Azure Portal you can now expose this to everyone that has access to the Sitecore client. This means no direct access is necessary and you get the nostalgic way of viewing log entries (whether it are info messages or exceptions) directly sorted by date within Sitecore. You don’t have to store your logfiles on the file system! Also you’re able to export the log entry overview to an Excel file. The future goal is to extend this to show more of the advanced metrics available in Application Insights in an attractive SPEAK-like manner within the Sitecore client. Setting it up is easy; you only need to create a API key within the Azure Portal (which is an one-time task). Enjoy your logs & enjoy the power of Sitecore on Azure!",
-      "videoUrl": "https://youtu.be/0zMxldQf2RU"
+      "videoUrls": ["https://youtu.be/0zMxldQf2RU"]
     },
     {
       "slug": "rogue-one",
@@ -2129,7 +2144,7 @@
       ],
       "logo": null,
       "description": "Dropbox Provider for Data Exchange Team Wooli Mammoths is proud to present the first-ever Dropbox Provider for Data Exchange for Sitecore. The purpose of this hackathon-ed module, which we hope wins, is to elegantly without over-engineering use the new Data Exchange Framework 1.3 to bring Dropbox-based folder contents such as images and files (primarily images were our focus) into Sitecore Media Library easily.",
-      "videoUrl": "https://www.youtube.com/watch?v=QlRHxosAkxs"
+      "videoUrls": ["https://www.youtube.com/watch?v=QlRHxosAkxs"]
     },
     {
       "slug": "goat-sitcore-devs",
@@ -2154,7 +2169,7 @@
       ],
       "logo": null,
       "description": "DEF GOAT Amazon Provider The purpose of the DEF GOAT Amazon Provider is to provide an accelerated path to integrating Amazon products in your Sitecore Instance. The module leverages Sitecore Date Exchange framework to pulls products according to your customized search parameters and stores the data you wish as Sitecore items for display on your site.",
-      "videoUrl": "https://www.youtube.com/watch?v=CQbBVksQUp4"
+      "videoUrls": ["https://www.youtube.com/watch?v=CQbBVksQUp4"]
     },
     {
       "slug": "sitecore-xmen",
@@ -2179,7 +2194,7 @@
       ],
       "logo": null,
       "description": "RSS Blog Importer Allow importation of blogs into a Sitecore installation",
-      "videoUrl": "https://youtu.be/BCDH9p5KiQg"
+      "videoUrls": ["https://youtu.be/BCDH9p5KiQg"]
     },
     {
       "slug": "lol",
@@ -2227,7 +2242,7 @@
       ],
       "logo": null,
       "description": "ChatOpswith Sitecore We’ve created a ChatBotdesigned to help Sitecore development and operations teams monitor and interact with their Sitecore Environments. The goal was to develop our MVC (Minimum Viable ChatBot) to demonstrate a number of interesting concepts.",
-      "videoUrl": "https://youtu.be/WOQuh_qF8s4"
+      "videoUrls": ["https://youtu.be/WOQuh_qF8s4"]
     },
     {
       "slug": "standard-values",

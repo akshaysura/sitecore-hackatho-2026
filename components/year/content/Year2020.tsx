@@ -82,8 +82,16 @@ export const content2020: YearContent = {
         <p>
           All teams must submit the following as part of their entry, on or
           before the end of the Hackathon on Saturday February 29th 2020 at 8 PM
-          EST. The modules should be based on Sitecore 9.3, and if you are using
-          commerce it should be Sitecore Experience Commerce 9.3.
+          EST. The modules should be based on{" "}
+          <a
+            href="https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/93/Sitecore_Experience_Platform_93_Initial_Release.aspx"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Sitecore 9.3
+          </a>
+          , and if you are using commerce it should be Sitecore Experience
+          Commerce 9.3.
         </p>
         <ol>
           <li>

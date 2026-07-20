@@ -68,7 +68,14 @@ export const content2016: YearContent = {
         </p>
         <ul>
           <li>
-            Sitecore 8.1 rev. 151207 (Update-1) running on Habitat 1.0.0.319.
+            <a
+              href="https://dev.sitecore.net/en/Downloads/Sitecore_Experience_Platform/Sitecore_81/Sitecore_Experience_Platform_81_Update1.aspx"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Sitecore 8.1 rev. 151207 (Update-1)
+            </a>{" "}
+            running on Habitat 1.0.0.319.
           </li>
           <li>A Sitecore 8.1 module install package.</li>
           <li>

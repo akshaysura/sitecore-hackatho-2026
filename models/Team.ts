@@ -16,7 +16,9 @@ export type Team = {
    *  2019, none 2022 onward). A team the source never described has no
    *  description key at all. Never backfilled. */
   description?: string;
-  /** The team's submission video, present only where a real one exists. Absent
-   *  otherwise, never null, never backfilled. */
-  videoUrl?: string;
+  /** The team's submission video links, present only where at least one real
+   *  video exists. A few teams submitted more than one; order is preserved as it
+   *  appeared on the source page. Absent otherwise, never null, never an empty
+   *  array, never backfilled. */
+  videoUrls?: string[];
 };

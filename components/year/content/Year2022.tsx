@@ -34,7 +34,15 @@ export const content2022: YearContent = {
           <p>
             All teams must submit the following as part of their entry, no later
             than the end of the Hackathon on Saturday March 5th 2022 at 8 PM
-            EST. The submitted entries must be based on Sitecore 10.2.
+            EST. The submitted entries must be based on{" "}
+            <a
+              href="https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/102/Sitecore_Experience_Platform_102.aspx"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Sitecore 10.2
+            </a>
+            .
           </p>
           <ul>
             <li>

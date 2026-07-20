@@ -47,8 +47,15 @@ export const content2019: YearContent = {
         <p>
           All teams must submit the following as part of their entry, on or
           before the end of the Hackathon on Saturday March 2nd 2019 at 8 PM
-          EST. The modules should be based on Sitecore 9.1 (Initial Release),
-          unless your entry is commerce related, in which case you could use
+          EST. The modules should be based on{" "}
+          <a
+            href="https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/91/Sitecore_Experience_Platform_91_Initial_Release.aspx"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Sitecore 9.1 (Initial Release)
+          </a>
+          , unless your entry is commerce related, in which case you could use
           Sitecore Experience Platform 9.0 Update-2 with Sitecore Experience
           Commerce 9.0 Update-3.
         </p>
@@ -90,14 +97,36 @@ export const content2019: YearContent = {
           your company logo or your team photo on this website.
         </p>
         <p>
-          Hedgehog is sponsoring prizes for this year&apos;s Hackathon. Category
-          winners each receive 1 free license for TDS and 1 server license with
-          a 2 user count for Avtor, per winning member of the winning team.
+          <a
+            href="http://www.teamdevelopmentforsitecore.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Hedgehog
+          </a>{" "}
+          is sponsoring prizes for this year&apos;s Hackathon. Category winners
+          each receive 1 free license for TDS and 1 server license with a 2 user
+          count for Avtor, per winning member of the winning team.
         </p>
         <p>
-          Brimit is also sponsoring prizes this year to bring more teams to the
+          <a
+            href="https://www.brimit.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Brimit
+          </a>{" "}
+          is also sponsoring prizes this year to bring more teams to the
           Sitecore Hackathon. Each winning member of the team receives a free
-          user registration for SUGCON EU 2020, worth €350 per member.
+          user registration for{" "}
+          <a
+            href="https://www.sugcon.eu/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            SUGCON EU 2020
+          </a>
+          , worth €350 per member.
         </p>
         <p>No purchase necessary. Must 21 years or older at time of entry.</p>
       </div>

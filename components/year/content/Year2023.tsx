@@ -37,8 +37,15 @@ export const content2023: YearContent = {
         <p>
           All teams are required to submit the following as part of their entry
           submission no later than the end of the Hackathon on Saturday, March
-          4th, 2023, at 8 PM EST. The submitted entries shall be based on
-          Sitecore 10.3.
+          4th, 2023, at 8 PM EST. The submitted entries shall be based on{" "}
+          <a
+            href="https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/103/Sitecore_Experience_Platform_103.aspx"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Sitecore 10.3
+          </a>
+          .
         </p>
         <p>
           <strong>Sitecore setup.</strong> The choice is yours as to how you
