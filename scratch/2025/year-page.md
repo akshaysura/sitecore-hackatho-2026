@@ -64,7 +64,11 @@ authored-voice "judgy here - we are judges, after all" split at a period.
 Mechanical copyedits: the "Code" and "Documentation" deliverable labels set as
 list leads; the space-separated sub-items under Code kept as a bullet list rather
 than folded into a sentence; "idea(s)" rendered "ideas". The video range "2-3
-minutes" uses a hyphen in the source, not a dash, so it stays.
+minutes" uses a hyphen in the source, not a dash, so it stays. Retroactive log
+(Prompt 9): the prizes showcase line "company logo and/or your team photo" was
+normalized to "company logo or your team photo", matching the six years that
+already read "or". Organizer showcase copy in Prizes, not requirements; no fact
+moves.
 
 Reconstructions: none.
 

@@ -40,11 +40,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Sitecore Hackathon",
-    images: [{ url: "/brand/logo-wordmark-ownit.png" }],
+    images: [
+      { url: "/brand/badge-hexagon-2020.png", width: 1600, height: 1758 },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/brand/logo-wordmark-ownit.png"],
+    images: ["/brand/badge-hexagon-2020.png"],
   },
 };
 

@@ -65,7 +65,11 @@ are judges, after all."
 
 Mechanical copyedits: the run-in headers "Code" and "Documentation" were each
 given a closing period to separate the label from the sentence that follows, and
-their trailing lists were set as bullets. No wording changed.
+their trailing lists were set as bullets. No wording changed. Retroactive log
+(Prompt 9): the prizes showcase line "company logo and/or your team photo" was
+normalized to "company logo or your team photo", matching the six years that
+already read "or". Organizer showcase copy in Prizes, not requirements; no fact
+moves.
 
 Reconstructions: none. The 2023 "value full creativity" dropped-word defect does
 not appear here; the 2026 source reads "we value full creativity" intact.

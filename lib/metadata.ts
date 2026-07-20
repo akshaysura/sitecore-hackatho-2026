@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 
-// A single OG/Twitter image for now, the brand wordmark. A purpose-built
-// 1200x630 social card is a design asset to add later; flagged in PROGRESS.
-const OG_IMAGE = "/brand/logo-wordmark-ownit.png";
+// Interim OG/Twitter image: the near-square hexagon badge (1600x1758), which
+// center-crops gracefully to a 1.91:1 card, unlike the wide wordmark that
+// cropped to a partial-word sliver. A purpose-built 1200x630 social card stays a
+// flagged post-launch TODO. Dimensions are declared so platforms crop from the
+// center.
+const OG_IMAGE = "/brand/badge-hexagon-2020.png";
+const OG_IMAGE_WIDTH = 1600;
+const OG_IMAGE_HEIGHT = 1758;
 
 type PageMetadataInput = {
   title: string;
@@ -34,7 +39,9 @@ export function pageMetadata({
       title,
       description,
       url: path,
-      images: [{ url: OG_IMAGE }],
+      images: [
+        { url: OG_IMAGE, width: OG_IMAGE_WIDTH, height: OG_IMAGE_HEIGHT },
+      ],
     },
     twitter: {
       card: "summary_large_image",

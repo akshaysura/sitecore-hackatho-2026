@@ -734,6 +734,77 @@ complexity, no Commerce submissions, and the and/or normalization), all verified
 raw-to-module. A false "none" log is a defect in its own right because the audit's
 validity depends on log accuracy.
 
+## 2026-07-20 Prompt 9 Part B: full QA sweep
+
+Ran every CLAUDE.md gate plus the Part B checks. Fixed (app-layer, non-contested):
+
+- OG image: replaced the 4000x894 wordmark (crops to a partial-word sliver at
+  1.91:1) with the near-square hexagon badge (1600x1758) plus declared
+  dimensions, so it center-crops gracefully. Real 1200x630 card stays a
+  post-launch TODO.
+- Reduced motion: the app blocks were targeted, leaving the design-system
+  component hover transitions (TeamCard, Button, Card, AwardRow) uncovered. Added
+  a global prefers-reduced-motion catch-all in site-shell.css (loaded on every
+  page), which neutralizes them without editing vendored internals.
+- Favicon: no favicon existed, so every page logged a /favicon.ico 404 (the
+  best-practices console-error ding). Generated app/icon.png (64) and
+  public/favicon.ico (48) from the brand mark with sharp; the icon link is now
+  emitted and the file resolves.
+
+Clean with no action: adherence (ESLint 0 errors, exemption scope unchanged),
+build hygiene (typecheck, Prettier, next build green; only the pre-existing 4
+scripts Prettier + 3 scripts lint warnings remain), em/en dashes NONE in output,
+emoji NONE, no rank/podium/overall language on any per-category winners page,
+alt text on all 886 imgs, one h1 per page, all winners teamSlug joins resolve,
+all 74 non-null logos resolve, computed team/country counts match the roster and
+the derived metadata, 30 internal links all resolve (no 404, none links a
+redirect source), all 129 external links carry target=_blank + a noreferrer rel,
+2014 ideas re-verified against the raw (23=23, both restored ideas present).
+
+Preserved-by-design, confirmed intact, NOT flagged for correction: the "weekend"
+matches are team names ("No Weekend 4 us", "Weekend Warriors"), not an event
+claim; the 2017/2018 sponsor blocks, 2021 dropped word, 2024 dual deadline, 2014
+judge contradiction / score discrepancy / "at least three", 2023
+"[insert creative approach]", 2020 "Must 21 years" all present.
+
+Lighthouse (mobile, home / 2017 / winners-2019): SEO 100/100/100, best-practices
+96 (favicon 404, now fixed), a11y 96, performance 90 / 73 / 80.
+
+Findings NOT self-resolved (design or framework decisions for the developer):
+
+- Contrast (a11y 96): brand red #E5372A is 4.28:1 on white, just under WCAG AA's
+  4.5 for normal text (it passes AA-large 3.0). Small red text (eyebrows, TeamCard
+  country lines, AwardRow categories, judge company) fails AA; large red text
+  passes. This is a design-system / brand-color issue, not app-layer-fixable
+  without changing the brand red. Muted gray (gray-600) is 5.74:1, passes. The
+  red-100 step numbers are 1.22:1 but decorative and aria-hidden.
+  RESOLVED at the app layer (developer directive: fix small red text via
+  token-usage, do not touch the brand red or edit vendored internals). Changed
+  the app-layer small-red-text uses: the labels .home-eyebrow, .year-detail-label,
+  .year-judge-company, and .site-menu-current went from brand red to --text-muted
+  (gray-600, 5.74:1); the links .year-writeup-video, .winners-back, and
+  .site-menu-winners went to --link (red-600, 5.52:1), which passes AA and keeps
+  the link affordance red. Verified: all seven are gone from the Lighthouse
+  color-contrast failures. Flagged for UPSTREAM (DS-internal, not edited): the
+  TeamCard country line and the AwardRow category label and repo link set
+  --brand inside the vendored components. Retained per the directive to keep the
+  brand red: the white-on-brand-red Badge and primary buttons (4.28:1), whose
+  only fix is a darker brand red. a11y stays 96 because those DS/brand residuals
+  keep the color-contrast audit failing; the app-layer defect is closed.
+- Performance under 95: LCP-bound (unoptimized images, required by
+  output:export images.unoptimized) plus no lazy-load on the design-system
+  TeamCard (92 eager images on the 2017 page) plus unused framework JS and
+  vendored design-system CSS. The actionable lever is TeamCard loading="lazy", a
+  DS-internal change for upstream.
+- RSC prefetch 404 (home): Next output:export emits prefetch requests for the
+  dynamic [slug] routes as __next.$d$slug.**PAGE**.txt, an unresolved placeholder
+  path that 404s. Cosmetic (navigation still works); verify on the staging deploy
+  whether Vercel serves it differently, and add prefetch={false} to the
+  dynamic-route Links if it persists.
+- "and/or" consistency: the showcase line reads "or" in six years and "and/or" in
+  three; a copy-consistency choice for the developer (recommend normalizing all
+  nine to "or").
+
 ## 2026-07-20 Migration safety: Vercel static-export deploy, redirects, metadata, sitemap
 
 Prepared cutover to Vercel (output:export, trailingSlash:true, production domain
@@ -801,3 +872,34 @@ renders nowhere, so no embed is in the static export and there is no CSP concern
 now. No analytics tag added, per instruction.
 
 Gates: typecheck, ESLint (0 errors), Prettier, next build all green.
+
+### 2026-07-20 Close Part B: contrast small-text fix and and/or normalization
+
+Done: folded the two remaining Part B items into one pass.
+(1) Contrast (app-layer only, already applied earlier this session): moved seven
+small red-text uses off brand red onto neutral tokens. .home-eyebrow,
+.year-detail-label, .year-judge-company and .site-menu-current now use
+var(--text-muted) (gray-600, 5.74:1); .year-writeup-video, .winners-back and
+.site-menu-winners now use var(--link) with var(--link-hover) on hover
+(red-600, 5.52:1). Visual hierarchy unchanged, just not sub-AA red. The
+remaining small red uses are DS-internal (TeamCard country line, AwardRow
+category line) and are flagged upstream, not edited. Large brand red (headlines,
+display, badges) passes AA-large and stays.
+(2) and/or normalization: the prizes showcase line "company logo and/or your
+team photo" now reads "company logo or your team photo" in the three years that
+still had "and/or" (2023, 2025, 2026). All years carrying that showcase line now
+read "or" uniformly. Same organizer showcase promise in Prizes, not a
+requirement or rule; no fact moved. The only remaining "and/or" in the site is
+the 2019 ideas bullet "Best use of xConnect and/or Universal Tracker", a
+verbatim category idea, preserved by design. Logged retroactively per year in
+scratch/{2023,2025,2026}/year-page.md.
+Left: nothing for Part B. Two items deferred by the developer, recorded in
+LEARNINGS.md: TeamCard lazy-load is an upstream design-system change (2017 92-team
+page LCP), not applied because loading="lazy" is vendored-internal and
+images.unoptimized is forced by output: export; the RSC prefetch 404 is deferred
+to the staging cutover checklist, add prefetch={false} to dynamic-route Links
+only if it reproduces on the real Vercel deploy.
+Notes: gates green. typecheck clean, ESLint 0 errors (3 pre-existing
+scripts/*.mjs unused-directive warnings), Prettier clean, next build clean. The
+year-page prizes prose is reused by the matching Winners{year} pages, so the
+winners pages inherit the "or" wording without a separate edit.

@@ -157,7 +157,8 @@
 }
 
 .site-menu-current {
-  color: var(--brand);
+  /* Small caption marker: muted-text token, not brand red (fails AA normal). */
+  color: var(--text-muted);
   font-size: var(--fs-caption);
   letter-spacing: var(--ls-wide);
   text-transform: uppercase;
@@ -181,12 +182,13 @@
 }
 
 .site-menu-winners {
-  color: var(--brand);
+  /* A link at caption size: link token (red-600, 5.52:1) passes AA, stays red. */
+  color: var(--link);
   text-decoration: none;
 }
 
 .site-menu-winners:hover {
-  color: var(--brand-hover);
+  color: var(--link-hover);
 }
 
 /* Phase CTA: a Link styled to match the primary button, never a <button> that
@@ -388,5 +390,21 @@
 
   .site-cta:hover {
     transform: none;
+  }
+}
+
+/* Global reduced-motion catch-all. This is loaded on every page (via the root
+   layout), so it also neutralizes the transitions baked into the design-system
+   components (TeamCard, Button, Card, AwardRow hover lifts) that the app cannot
+   reach any other way without editing vendored internals. Near-zero rather than
+   zero keeps transitionend handlers firing. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

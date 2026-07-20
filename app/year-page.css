@@ -138,7 +138,9 @@
   font-size: var(--fs-caption);
   letter-spacing: var(--ls-caps);
   text-transform: uppercase;
-  color: var(--brand);
+  /* Secondary label at caption size: muted-text token instead of brand red,
+     which fails AA (4.28:1) for normal text. */
+  color: var(--text-muted);
 }
 
 .year-detail-value {
@@ -227,7 +229,9 @@
 .year-judge-company {
   font-family: var(--font-mono);
   font-size: var(--fs-caption);
-  color: var(--brand);
+  /* Tertiary metadata at caption size: muted-text token, not brand red (which
+     fails AA for normal text); the mono face keeps it distinct from the role. */
+  color: var(--text-muted);
 }
 
 /* ---------------- Stats ---------------- */
@@ -289,13 +293,15 @@
   font-family: var(--font-brand);
   font-weight: var(--fw-bold);
   font-size: var(--fs-small);
-  color: var(--brand);
+  /* A link at small size: the semantic link token (red-600, 5.52:1) passes AA
+     and stays link-red, unlike brand red (4.28:1). */
+  color: var(--link);
   text-decoration: none;
   align-self: flex-start;
 }
 
 .year-writeup-video:hover {
-  color: var(--brand-hover);
+  color: var(--link-hover);
 }
 
 /* ---------------- Winners link ---------------- */

@@ -65,9 +65,9 @@ export const content2025: YearContent = {
           member, making the total $450 per team for a three-person team. The
           Amazon gift cards will be emailed to the email addresses on file. If
           Amazon gift cards are unavailable in the region, alternate
-          arrangements will be made. We will showcase your company logo and/or
-          your team photo on this website. No purchase necessary. Must be 21
-          years or older at the time of entry. Additional terms, conditions, and
+          arrangements will be made. We will showcase your company logo or your
+          team photo on this website. No purchase necessary. Must be 21 years or
+          older at the time of entry. Additional terms, conditions, and
           restrictions apply.
         </p>
       </div>

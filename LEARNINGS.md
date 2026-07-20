@@ -635,3 +635,35 @@ detectable by re-diffing the whole rendered surface against the raw dumps. Treat
 deletions" as the provenance invariant, and re-run the rendered-vs-raw diff
 whenever prose is refined. This was the sixth instance of the pattern.
 Status: proposed.
+
+### 2026-07-20 Upstream design-system item: TeamCard should lazy-load its image
+
+Lighthouse performance is below 95 on the heavy archive pages (2017 = 73, LCP
+~7s mobile), driven by the team-logo images: the design-system TeamCard renders
+its image with no loading="lazy", so a 92-team page loads all of them eagerly,
+and images.unoptimized is forced by output:export so Next does not lazy or
+optimize them. The fix, loading="lazy" on the TeamCard image, is a vendored
+design-system internal and was deliberately NOT applied here (do not edit
+vendored internals to chase a Lighthouse number on the heaviest archive page).
+Record it as an upstream item for the next design-system regeneration: add
+loading="lazy" (and ideally width/height) to TeamCard's img. Until then the
+LCP hit on the largest rosters is accepted.
+Status: proposed.
+
+### 2026-07-20 Staging cutover checklist (verify on the real Vercel deploy)
+
+Two things cannot be verified against a local static server and must be checked
+on the staging deploy before the production domain is pointed at Vercel. Keep
+them together as the cutover gate:
+
+1. Redirect curl gate: curl all seven vercel.json 301 sources, confirm each
+   returns 301 with the right Location (the vercel.json-on-static-export
+   behavior is the piece the docs left ambiguous).
+2. RSC prefetch 404: served locally, Next output:export emits prefetch requests
+   for the dynamic [slug] routes as __next.$d$slug.**PAGE**.txt, an unresolved
+   placeholder path that 404s (a console-error / best-practices ding, navigation
+   still works). This depends on how Vercel serves the export and cannot be
+   reproduced locally. If the prefetch requests still 404 on the real Vercel
+   deploy, add prefetch={false} to the dynamic-route Links then. Do not change
+   it before staging confirms it reproduces.
+   Status: proposed.

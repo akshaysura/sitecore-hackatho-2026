@@ -83,7 +83,10 @@ all" split into two sentences with a period.
 Mechanical copyedits: "The idea(s)" set to "The ideas" (matching the 2020 refined
 prose); the run-together criteria "Cleanliness of code Clear documentation
 Adherence to Sitecore best practices (Helix)" split into three bullet items,
-verbatim, no words added or dropped.
+verbatim, no words added or dropped. Retroactive log (Prompt 9): the prizes
+showcase line "company logo and/or your team photo" was normalized to "company
+logo or your team photo", matching the six years that already read "or".
+Organizer showcase copy in Prizes, not requirements; no fact moves.
 
 Reconstructions: none.
 
