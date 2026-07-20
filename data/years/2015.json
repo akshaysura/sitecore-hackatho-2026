@@ -5,7 +5,7 @@
   "startsAt": "2015-01-23T20:00:00-05:00",
   "endsAt": "2015-01-24T20:00:00-05:00",
   "themeAnnouncedAt": "2015-01-23T19:00:00-05:00",
-  "registrationFormId": null,
+  "registrationFormUrl": null,
   "links": {
     "photos": null,
     "submissionVideos": null

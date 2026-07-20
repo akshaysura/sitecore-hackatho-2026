@@ -1,0 +1,114 @@
+/* Winners-page layout, at --container-narrow. Shares the document prose and
+   section styling from year-page.css (loaded on the same route), so reused
+   prize prose renders identically. Same token discipline as the rest of the
+   app CSS. The page is a single narrow column, so it needs no breakpoint. */
+
+.winners-page {
+  max-width: var(--container-narrow);
+  margin: 0 auto;
+  padding: var(--space-8) var(--shell-gutter) var(--space-9);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.winners-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.winners-title {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h1);
+  letter-spacing: var(--ls-tighter);
+  color: var(--text-strong);
+  margin: 0;
+}
+
+.winners-intro {
+  font-family: var(--font-body);
+  font-size: var(--fs-lead);
+  line-height: 1.6;
+  color: var(--text-body);
+  max-width: 68ch;
+}
+
+.winners-intro p {
+  margin: 0;
+}
+
+.winners-awards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* Empty state: a winners file with no awards yet. No edition is in this state
+   today, but the path renders correctly if one ever is. */
+.winners-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-7) var(--space-6);
+  background: var(--surface-subtle);
+  border: var(--border-hairline) dashed var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.winners-empty-title {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h3);
+  color: var(--text-strong);
+  margin: 0;
+}
+
+.winners-empty-body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--text-muted);
+  max-width: 48ch;
+  margin: 0;
+}
+
+.winners-empty-link {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  color: var(--text-on-brand);
+  background: var(--brand);
+  border-radius: var(--radius-pill);
+  padding: var(--space-2) var(--space-5);
+  text-decoration: none;
+}
+
+.winners-empty-link:hover {
+  background: var(--brand-hover);
+}
+
+.winners-back {
+  align-self: flex-start;
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.winners-back:hover {
+  color: var(--brand-hover);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.winners-empty-link:focus-visible,
+.winners-back:focus-visible {
+  outline: var(--border-thick) solid var(--focus-ring);
+  outline-offset: 2px;
+}

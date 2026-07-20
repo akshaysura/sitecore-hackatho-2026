@@ -1,0 +1,433 @@
+/* Home page styling. Same discipline as site-shell.css: every color comes from
+   a design-system token or color-mix over one, spacing from the --space-* scale.
+
+   Two colors have no design-system equivalent, so they are added here as named,
+   flagged app-layer tokens (the vendored token layer must not be edited). Both
+   are for the hero terminal panel:
+     --terminal-bg      the terminal's warm near-black surface, darker and
+                        warmer than --surface-ink (#1A1A1A), so no token matches.
+     --terminal-success a bright terminal green for the success line; --success
+                        (#2E7D32) is too dark to read on --terminal-bg.
+   The terminal's white-alpha hairlines use color-mix over --white, so they need
+   no new token. */
+:root {
+  --terminal-bg: #140302;
+  --terminal-success: #6fcf7b;
+}
+
+/* ---------------- Hero ---------------- */
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--oxblood-900);
+  color: var(--white);
+}
+
+.home-hero-glyph {
+  position: absolute;
+  right: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 520px;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.home-hero-inner {
+  position: relative;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-9) var(--shell-gutter);
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: var(--space-7);
+  align-items: center;
+}
+
+.home-hero-title {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-display);
+  line-height: 1;
+  letter-spacing: var(--ls-tighter);
+  margin: var(--space-4) 0 var(--space-3);
+  max-width: 13ch;
+}
+
+.home-hero-title-accent {
+  color: var(--red-400);
+}
+
+.home-hero-sub {
+  font-family: var(--font-body);
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  color: var(--gray-200);
+  max-width: 46ch;
+  margin: var(--space-4) 0 var(--space-6);
+}
+
+.home-hero-ctas {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-7);
+}
+
+/* ---------------- Terminal panel ---------------- */
+.home-terminal {
+  background: var(--terminal-bg);
+  border: var(--border-hairline) solid
+    color-mix(in srgb, var(--white) 12%, transparent);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  font-family: var(--font-mono);
+}
+
+.home-terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: var(--border-hairline) solid
+    color-mix(in srgb, var(--white) 10%, transparent);
+  background: color-mix(in srgb, var(--white) 3%, transparent);
+}
+
+.home-terminal-dot {
+  width: var(--space-3);
+  height: var(--space-3);
+  border-radius: var(--radius-pill);
+}
+
+.home-terminal-dot-1 {
+  background: var(--red-500);
+}
+
+.home-terminal-dot-2 {
+  background: var(--gray-600);
+}
+
+.home-terminal-dot-3 {
+  background: var(--gray-700);
+}
+
+.home-terminal-title {
+  margin-left: var(--space-2);
+  font-size: var(--fs-caption);
+  color: var(--gray-400);
+  letter-spacing: var(--ls-wide);
+}
+
+.home-terminal-body {
+  padding: var(--space-5);
+  font-size: var(--fs-small);
+  line-height: 1.9;
+  color: var(--gray-300);
+}
+
+.home-terminal-line {
+  margin-top: var(--space-1);
+}
+
+.home-terminal-out {
+  padding-left: var(--space-4);
+  color: var(--gray-500);
+}
+
+.home-terminal-prompt {
+  color: var(--red-400);
+}
+
+.home-terminal-strong {
+  color: var(--white);
+}
+
+.home-terminal-success {
+  color: var(--terminal-success);
+}
+
+.home-terminal-cursor {
+  border-right: var(--border-frame) solid var(--red-400);
+  animation: home-terminal-blink 1s steps(1) infinite;
+}
+
+@keyframes home-terminal-blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+/* ---------------- Shared section furniture ---------------- */
+.home-section-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.home-eyebrow {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-caption);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--brand);
+  margin: 0 0 var(--space-2);
+}
+
+.home-h2 {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h2);
+  letter-spacing: var(--ls-tight);
+  color: var(--text-strong);
+  margin: 0 0 var(--space-7);
+  max-width: 22ch;
+}
+
+/* ---------------- Stats band ---------------- */
+.home-stats {
+  background: var(--white);
+  padding: var(--space-8) var(--shell-gutter);
+  border-bottom: var(--border-hairline) solid var(--border-subtle);
+}
+
+.home-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-6);
+}
+
+.home-stat {
+  border-top: var(--border-frame) solid var(--brand);
+  padding-top: var(--space-4);
+}
+
+/* ---------------- Community strip ---------------- */
+.home-community {
+  background: var(--oxblood-900);
+  color: var(--white);
+  padding: var(--space-7) var(--shell-gutter);
+}
+
+.home-community-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.home-community-mark {
+  width: var(--space-8);
+  height: var(--space-8);
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.home-community-text {
+  font-family: var(--font-body);
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  margin: 0;
+  max-width: 74ch;
+}
+
+.home-community-lead {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  color: var(--red-400);
+}
+
+.home-community-link {
+  color: var(--white);
+  font-weight: var(--fw-bold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+/* ---------------- How it works ---------------- */
+.home-how {
+  background: var(--surface-subtle);
+  padding: var(--space-8) var(--shell-gutter);
+}
+
+.home-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.home-step {
+  background: var(--white);
+  border: var(--border-hairline) solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6) var(--space-5);
+  box-shadow: var(--shadow-xs);
+}
+
+.home-step-num {
+  font-family: var(--font-mono);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-h1);
+  color: var(--red-100);
+  line-height: 1;
+  margin-bottom: var(--space-4);
+}
+
+.home-step-title {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-h4);
+  color: var(--text-strong);
+  margin: 0 0 var(--space-2);
+}
+
+.home-step-body {
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ---------------- CTA band ---------------- */
+.home-cta-band {
+  position: relative;
+  overflow: hidden;
+  background: var(--brand);
+  color: var(--white);
+}
+
+.home-cta-band-glyph {
+  position: absolute;
+  left: -40px;
+  bottom: -50px;
+  height: 300px;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.home-cta-band-inner {
+  position: relative;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-8) var(--shell-gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-7);
+  flex-wrap: wrap;
+}
+
+.home-cta-band-title {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h1);
+  letter-spacing: var(--ls-tight);
+  margin: 0 0 var(--space-2);
+  max-width: 18ch;
+}
+
+.home-cta-band-sub {
+  font-family: var(--font-body);
+  font-size: var(--fs-lead);
+  color: color-mix(in srgb, var(--white) 90%, transparent);
+  margin: 0;
+  max-width: 48ch;
+}
+
+/* ---------------- CTA links (styled as buttons, never <button> nav) --------- */
+.home-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-body);
+  line-height: 1;
+  letter-spacing: var(--ls-tight);
+  border-radius: var(--radius-pill);
+  padding: var(--space-4) var(--space-6);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background var(--dur-fast) var(--ease-standard),
+    transform var(--dur-fast) var(--ease-standard);
+}
+
+.home-cta:hover {
+  transform: translateY(-1px);
+}
+
+.home-cta:focus-visible {
+  outline: var(--border-thick) solid var(--white);
+  outline-offset: 3px;
+}
+
+.home-cta-primary {
+  background: var(--brand);
+  color: var(--text-on-brand);
+  border: var(--border-thick) solid var(--brand);
+}
+
+.home-cta-primary:hover {
+  background: var(--brand-hover);
+  border-color: var(--brand-hover);
+}
+
+.home-cta-dark {
+  background: var(--surface-ink);
+  color: var(--text-inverse);
+  border: var(--border-thick) solid var(--surface-ink);
+}
+
+.home-cta-dark:hover {
+  background: var(--gray-800);
+  border-color: var(--gray-800);
+}
+
+.home-community-link:focus-visible {
+  outline: var(--border-thick) solid var(--white);
+  outline-offset: 3px;
+}
+
+/* ---------------- Responsive ---------------- */
+/* Breakpoint literal kept in sync with --shell-mobile-max (860px) in
+   site-shell.css. It cannot be a var(): CSS forbids custom properties in a
+   media condition, and @custom-media is not resolved by this build's CSS
+   pipeline (verified in the emitted CSS). One annotated literal per stylesheet. */
+@media (max-width: 860px) {
+  .home-hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero-glyph {
+    display: none;
+  }
+
+  .home-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-cta {
+    transition: none;
+  }
+
+  .home-cta:hover {
+    transform: none;
+  }
+
+  .home-terminal-cursor {
+    animation: none;
+  }
+}

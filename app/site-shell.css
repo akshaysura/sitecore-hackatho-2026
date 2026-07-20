@@ -1,0 +1,392 @@
+/* App-layer styling for the site shell: header, Hackathons dropdown, mobile
+   nav, footer, and the skeleton page stub. Loaded after the design system's
+   styles.css and fonts.css so it wins the cascade.
+
+   Every color, radius, shadow, motion, and type value uses a design-system
+   token via var(). Header translucency uses color-mix over a token so no raw
+   color is introduced.
+
+   A few shell-only layout values have no design-system token yet. They are
+   centralized here as app-layer custom properties, not scattered as raw values,
+   and are candidates for a future design-system token. */
+:root {
+  --shell-gutter: 40px; /* header/footer horizontal padding */
+  --shell-menu-min: 264px; /* dropdown / mobile panel min width */
+  --shell-blur: 8px; /* header backdrop blur radius */
+  --shell-mobile-max: 860px; /* below this width the nav collapses */
+}
+
+/* ---------------- Header ---------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--shell-gutter);
+  border-bottom: var(--border-hairline) solid var(--border-subtle);
+  background: color-mix(in srgb, var(--surface-page) 92%, transparent);
+  backdrop-filter: saturate(180%) blur(var(--shell-blur));
+}
+
+.site-logo-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-sm);
+}
+
+.site-logo-link:focus-visible,
+.site-nav-link:focus-visible,
+.site-menu-trigger:focus-visible,
+.site-cta:focus-visible,
+.site-hamburger:focus-visible,
+.site-menu-year:focus-visible,
+.site-menu-teams:focus-visible,
+.site-menu-winners:focus-visible,
+.site-mobile-link:focus-visible,
+.site-footer-link:focus-visible {
+  outline: var(--border-thick) solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.site-nav-link {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  color: var(--text-body);
+  text-decoration: none;
+  border-bottom: var(--border-thick) solid transparent;
+  padding-bottom: var(--space-1);
+  transition: color var(--dur-fast) var(--ease-standard);
+}
+
+.site-nav-link:hover {
+  color: var(--brand);
+}
+
+/* Hackathons dropdown */
+.site-menu {
+  position: relative;
+}
+
+.site-menu-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  color: var(--text-body);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-1) 0;
+}
+
+.site-menu-trigger:hover,
+.site-menu-trigger[aria-expanded="true"] {
+  color: var(--brand);
+}
+
+.site-menu-caret {
+  font-size: var(--fs-caption);
+}
+
+.site-menu-panel {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: var(--space-2);
+  min-width: var(--shell-menu-min);
+  background: var(--surface-card);
+  border: var(--border-hairline) solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-2);
+  z-index: 30;
+}
+
+.site-menu-heading {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-caption);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: var(--space-2) var(--space-3);
+  margin: 0;
+}
+
+.site-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-menu-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+}
+
+.site-menu-row + .site-menu-row {
+  border-top: var(--border-hairline) solid var(--border-subtle);
+}
+
+.site-menu-year {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  color: var(--text-strong);
+  text-decoration: none;
+}
+
+.site-menu-year:hover {
+  color: var(--brand);
+}
+
+.site-menu-current {
+  color: var(--brand);
+  font-size: var(--fs-caption);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+}
+
+.site-menu-links {
+  display: inline-flex;
+  gap: var(--space-3);
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-caption);
+}
+
+.site-menu-teams {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.site-menu-teams:hover {
+  color: var(--text-strong);
+}
+
+.site-menu-winners {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.site-menu-winners:hover {
+  color: var(--brand-hover);
+}
+
+/* Phase CTA: a Link styled to match the primary button, never a <button> that
+   navigates. */
+.site-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  line-height: 1;
+  letter-spacing: var(--ls-tight);
+  color: var(--text-on-brand);
+  background: var(--brand);
+  border: var(--border-thick) solid var(--brand);
+  border-radius: var(--radius-pill);
+  padding: var(--space-2) var(--space-4);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background var(--dur-fast) var(--ease-standard),
+    transform var(--dur-fast) var(--ease-standard);
+}
+
+.site-cta:hover {
+  background: var(--brand-hover);
+  border-color: var(--brand-hover);
+  transform: translateY(-1px);
+}
+
+/* Mobile nav */
+.site-mobile {
+  display: none;
+  position: relative;
+}
+
+.site-hamburger {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-1);
+  width: var(--space-6);
+  height: var(--space-6);
+  padding: var(--space-2);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.site-hamburger-bar {
+  display: block;
+  width: 100%;
+  height: var(--border-thick);
+  background: var(--text-strong);
+  border-radius: var(--radius-pill);
+}
+
+.site-mobile-panel {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  right: 0;
+  min-width: var(--shell-menu-min);
+  max-height: 70vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  background: var(--surface-card);
+  border: var(--border-hairline) solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-3);
+  z-index: 30;
+}
+
+.site-mobile-link {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-body);
+  color: var(--text-strong);
+  text-decoration: none;
+  padding: var(--space-2) var(--space-3);
+}
+
+.site-mobile-link:hover {
+  color: var(--brand);
+}
+
+.site-mobile-cta {
+  align-self: flex-start;
+  margin: var(--space-2) var(--space-3);
+}
+
+/* Breakpoint literal kept in sync with --shell-mobile-max (860px) above. It
+   cannot be a var(): CSS forbids custom properties in a media condition, and
+   @custom-media is not resolved by this build's CSS pipeline (verified in the
+   emitted CSS). One annotated literal per stylesheet. */
+@media (max-width: 860px) {
+  .site-nav {
+    display: none;
+  }
+
+  .site-mobile {
+    display: block;
+  }
+}
+
+/* ---------------- Footer ---------------- */
+.site-footer {
+  background: var(--surface-ink);
+  color: var(--gray-300);
+  padding: var(--space-7) var(--shell-gutter);
+}
+
+.site-footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+}
+
+.site-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.site-footer-lockup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.site-footer-mark {
+  width: var(--space-7);
+  height: var(--space-7);
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.site-footer-wordmark {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h4);
+  letter-spacing: var(--ls-tight);
+  color: var(--white);
+}
+
+.site-footer-tagline {
+  max-width: 46ch;
+  margin: 0;
+}
+
+.site-footer-links {
+  display: flex;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  color: var(--white);
+}
+
+.site-footer-link {
+  color: var(--white);
+  text-decoration: none;
+}
+
+.site-footer-link:hover {
+  color: var(--red-400);
+}
+
+/* ---------------- Skeleton page stub (no page content yet) ---------------- */
+.page-stub {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-8) var(--shell-gutter);
+}
+
+.page-stub h1 {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h2);
+  letter-spacing: var(--ls-tight);
+  color: var(--text-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-nav-link,
+  .site-menu-trigger,
+  .site-cta {
+    transition: none;
+  }
+
+  .site-cta:hover {
+    transform: none;
+  }
+}

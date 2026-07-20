@@ -424,3 +424,270 @@ All 26 refined files remain dash-free. LEARNINGS carries the general rule: a
 content removal, unlike a rewrite, requires naming the file where the removed text
 still lives before removing it; the eligibility drop was the module-description
 failure a second time.
+
+## 2026-07-20 Routing skeleton and site shell
+
+Built the routing skeleton and the site shell ported from
+design/Sitecore Hackathon.dc.html. Structure only, no page content: every page
+body is a stub that names its route.
+
+Routes, 33 in the export, all confirmed against out/ after next build:
+
+- / home, /about/, /first-ever-sitecore-hackathon/ (the 2014 outlier), and the
+  four official-rules pages at their existing URLs (/official-rules/ is 2014,
+  plus -2015, -2016, -2017).
+- One data-driven dynamic route app/[slug]/page.tsx with generateStaticParams
+  reading data/, dynamicParams=false. It emits 12 year pages
+  (/sitecore-hackathon-2015/ through -2026, 2014 excluded because it is the
+  outlier) and 11 winners pages (/sitecore-hackathon-{year}-winning-teams/ for
+  the 11 years with a data/winners file), dispatching on the -winning-teams
+  suffix. Negative checks pass: no /sitecore-hackathon-2014/, no 2014 or 2020
+  winners route.
+- Two interim meta-refresh redirect pages in public/ for the submission strays:
+  /sitecore-hackathon-2016-team-submissions/ and
+  /sitecore-hackathon-2017-submission-videos/, both to the year teams anchor
+  /sitecore-hackathon-{year}/#teams, with a canonical link and a visible
+  fallback link.
+- app/not-found.tsx offers the current year and an inline index of every
+  edition, inside the shell, not a dead end.
+
+Shell: lib/site.ts reads phase and currentYear from data/site.json (committed
+config, no env, no date math). lib/content.ts derives the route and nav set
+from what exists in data/ via fs at build time. components/site/SiteHeader.tsx
+(client) is the sticky header: Logo linked home, Home, About, a Hackathons
+dropdown listing editions newest first with per-year Teams and Winners links,
+and a phase CTA. components/site/SiteFooter.tsx (server) is the ink footer.
+Every internal link is a next/link Link, the one external link carries
+rel="noopener noreferrer". app/site-shell.css holds the styling, tokens only
+for color, a few shell-only layout values centralized and flagged.
+
+The design's onClick-span navigation, the dropdown external archive link, and
+the footer Code of conduct link are all dropped or corrected.
+
+Corrections to prompt assumptions, both flagged during planning and confirmed:
+the five brand PNGs were not in public/brand/ (they were in design/assets/); I
+copied them there so the Logo resolves off-home. The 2020 links.submissionVideos
+value is a real external YouTube playlist, not a stray internal path, so it was
+left untouched and gets no route.
+
+Interim, pending a decision that is the developer's: the redirect method. A
+static export has no server, so Next.js redirects() do not apply, and real
+redirects are a host feature (Netlify _redirects, vercel.json, Cloudflare
+rules). The two strays are host-agnostic meta-refresh pages for now, to be
+replaced with a host redirect config once the host is chosen.
+
+Contract for the year-page prompt: the teams section must carry id="teams", or
+the two stray redirects to /sitecore-hackathon-{year}/#teams land on a broken
+fragment.
+
+Gates: typecheck, ESLint (0 errors; 3 pre-existing warnings in scripts/ are
+untouched), Prettier, and next build all pass. The build emits no new warnings.
+The raw-hex adherence rule was proved to bite: a throwaway component with
+"#ff0000" errored, then was removed. Verified in out/ that the header logo
+(/brand/logo-wordmark-ownit.png) and footer mark (/brand/mark-team-white.png)
+both resolve to real files on the non-home /about/ route.
+
+Left: page content for every route (later prompts), and the host redirect
+decision.
+
+## 2026-07-20 Home page
+
+Built the home page by porting the HOME section of the design. Server Component
+throughout; only the kickoff countdown is a client component. Sections in the
+design's order: oxblood hero (badge, split headline with the red second half,
+sub, phase CTAs, countdown on pre, terminal panel), the stats band, the "by the
+community, for the community" oxblood strip, the three-step how-it-works cards,
+and the full-bleed red CTA band. Decomposed into components/home/ (HomeHero with
+an inline HomeTerminal, HeroCountdown, StatsBand, CommunityStrip, HowItWorks,
+HomeCtaBand); app/page.tsx computes the phase-aware hrefs, the stats, and the
+countdown date and passes them down.
+
+Phase-aware throughout, both branches present. currentYear 2026, phase post, so
+the post branch renders: "We owned it in 24 hours", the "See the 2026 winners"
+and "Browse the teams" CTAs, the post terminal lines, and no countdown. The pre
+branch (register CTA, "See who's competing", kickoff countdown, pre terminal
+lines) builds and is correct for 2027.
+
+Stats come from data, not the design's placeholders (the 97 / 25+ / 10+ numbers
+are gone). The band leads with the scale story: 24 hours, 3 per team, then the
+computed team and country counts. Counts are computed from the roster, never
+stored: lib/content.ts editionScale reads the year file and counts teams and the
+distinct set of canonical countries. The home page shows the most recent
+completed edition via statsYear: currentYear in post phase, the latest prior year
+in pre phase (so a mid-signup 2027 would show 2026's scale, not an empty 2027).
+Verified against data: 2026 renders 33 teams, 13 countries.
+
+The pre countdown reads startsAt from the current year's JSON through the same
+typed lib the shell uses (readYear). HeroCountdown degrades to nothing, never
+zeros or negatives: it renders only when startsAt exists and is still ahead, and
+that "still ahead" check runs in the browser at view time, not at build, so a
+static export stays correct after kickoff.
+
+Copy corrections applied: the terminal reads "Theme drops about an hour before
+kickoff" (not "at kickoff"); the stats eyebrow reads "A decade of building,
+together" with no "10+ years"; every string is free of em and en dashes. The
+authored em dashes in the design source were rewritten, not mangled.
+
+Tokens added at the app layer (the vendored token layer must not be edited),
+both for the terminal panel and both flagged in app/home.css:
+
+- --terminal-bg (#140302), the warm near-black terminal surface, darker and
+  warmer than --surface-ink (#1A1A1A), so no existing token matched.
+- --terminal-success (#6FCF7B), a bright terminal green; --success (#2E7D32) is
+  too dark to read on --terminal-bg.
+  The terminal's white-alpha hairlines use color-mix over --white, so they needed
+  no new token. The dramatic terminal shadow maps to --shadow-lg.
+
+The 860px shell breakpoint: verified it cannot be a named custom property inside
+a media condition. CSS forbids var() in a media query, and @custom-media is not
+resolved by this build's Turbopack CSS pipeline (confirmed by inspecting the
+emitted CSS: both the @custom-media declaration and @media (--shell-mobile)
+passed through verbatim, which no browser honors). Kept as one annotated literal
+per stylesheet, each tracking the --shell-mobile-max value documented in
+site-shell.css. See LEARNINGS.
+
+All internal links are next/link Links; the hero and CTA-band navigation buttons
+are token-styled Links, not buttons, matching the shell pattern.
+
+Gates: typecheck, ESLint (0 errors), Prettier, and next build all pass, no new
+warnings. Verified in the export that the post branch renders, the countdown is
+absent, the computed 33/13 stats render, the corrected terminal line is present,
+and the breakpoint resolved to a real 860px media query.
+
+## 2026-07-20 Year page template (all 13 editions)
+
+Built the shared <YearPage> layout and the thirteen per-year content modules.
+The layout in components/year/YearPage.tsx is the single place structure is
+decided: header (badge, title, intro), event details, registration, what-to-
+build, judges, stats, roster (id="teams"), winners link, ranked results,
+requirements, prizes, FAQs. Per-year prose lives in
+components/year/content/Year{YYYY}.tsx filling a small typed contract
+(components/year/YearContent.ts); teams and judges come from
+data/years/{year}.json. Sub-components: EventDetails, RegistrationForm (client),
+JudgeGrid, TeamRoster, YearStats, WinnersLink, YearSection. Both routes render
+it: app/[slug]/page.tsx (year branch) and app/first-ever-sitecore-hackathon (the
+2014 outlier). One stylesheet, app/year-page.css.
+
+Data-driven, gating verified in the export:
+
+- Roster grid holds both ends: 11 TeamCards for 2014, 97 for 2019. Country is a
+  comma-joined string, members are names; the richer JSON is untouched. Absent
+  logo falls back to /brand/badge-hexagon-2020.png. The design's "Roster
+  archived" external-archive empty state is gone; every year has a roster.
+- id="teams" is on the roster section, fulfilling Prompt 3's redirect contract.
+- Judges degrade per field (role, company, photo, linkedin all nullable; photo
+  falls back to initials; the name links to LinkedIn only when present). A
+  zero-judge year renders no section: confirmed present for 2015 and 2024,
+  absent for 2021 to 2023, 2025, 2026.
+- Stats compute team and country counts from the roster, plus 24 hours.
+- Countdown and RegistrationForm are gated to currentYear and pre phase (build
+  time), and further to before-deadline / non-null form id at view time. Phase
+  is post and every registrationFormId is null, so both render nowhere now; the
+  paths are correct for 2027. Confirmed absent on 2014.
+- Winners link shows only where data/winners/{year}.json exists; absent for 2014
+  and 2020.
+
+Per-team write-ups (description and videoUrl, present only 2015 to 2019) are
+surfaced as a separate "What they built" list below the uniform card grid, not
+crammed into the four-column cards. Reasoning: the write-ups are sparse and
+multi-sentence, a narrow card cannot size to them without going ragged, and a
+dedicated list keeps the grid uniform from 11 to 97 teams while giving the prose
+room to read. The list does not render for a year whose teams carry neither
+field, so nothing is invented where the data is absent.
+
+Ranked years preserved as prose, not awards: 2014 keeps the top-three with
+per-judge scores (Heisenberg 77 outscoring the declared winner Team Orange at
+70, Uniques 68), the source's own judge contradiction (CMS Product Team in the
+judging section vs Tim Ward and Alistair Deneys in the results), the "at least
+three members" line, and the module gallery, all verbatim. 2020 keeps XTeam,
+KATSU!, and Already Tired ranked first, second, third, and surfaces the external
+YouTube submission-videos playlist as a link.
+
+The nine regular years (2016, 2018, 2019, 2021 to 2026) were transcribed from
+the already-refined, dash-free scratch prose. The 2017 Hedgehog sponsor block
+and the 2018/2019 sponsor prose are reproduced verbatim as quotes.
+
+Two content flags carried forward verbatim from the scratch for a human to
+resolve, not silently fixed:
+
+- 2021 Deliverables: "Notwithstanding the fact that value full creativity in
+  your submission" has a dropped word; reconstructing it would invent intent.
+- 2024 intro: two printed signup deadlines run together ("6 pm EST February 16,
+  2024 6 pm EST February 23, 2024"); signupDeadline is deliberately null in the
+  JSON.
+
+Registration provider flag: models/Year.ts calls registrationFormId a "JotForm
+id", but the only historical embed in the repo (scratch/html/enter-the-
+hackathon.html) is Wufoo (embed via www.wufoo.com/scripts/embed/form.js).
+RegistrationForm was built as a JotForm iframe per this prompt's instruction.
+Because every id is null it renders nowhere, but the provider and the field's
+meaning need a decision before 2027.
+
+Gates: typecheck, ESLint (0 errors), Prettier, and next build all pass, no new
+warnings. Copy audit clean (no "at kickoff", no "10+ years", no weekend, no
+emoji). Verified in the export: 2014 ranked prose, 2019 grid at 97, id="teams"
+present, no dead external-archive text anywhere.
+
+## 2026-07-20 Registration field made provider-neutral
+
+Closed the registration provider thread. The JotForm reference traced to a
+conversational claim, not the repo; the only historical embed evidence is Wufoo.
+RegistrationForm was made provider-agnostic (takes a full embed URL, assumes no
+host), and the field registrationFormId was renamed to registrationFormUrl with
+full embeddable-URL semantics across the model, the 13 data files (all null, no
+migration), the gating in YearPage, and the generator scripts/extract.mjs. An
+isolated dry run of the extractor (sandbox cwd, repo untouched) confirmed it
+emits registrationFormUrl for all 13 years, so the generator and committed data
+cannot diverge on regeneration. The actual provider is a 2027 decision made
+against a real form. CLAUDE.md and models/Year.ts JotForm wording are flagged in
+LEARNINGS for a human to correct. typecheck, ESLint, Prettier, next build green.
+
+## 2026-07-20 Winners pages (11 award years)
+
+Built the shared <WinnersPage> layout and the 11 per-year winners modules,
+symmetric with the year pages. Renders for the 11 award years only (2015 to 2019,
+2021 to 2026); 2014 and 2020 have no winners file and no route, so they never
+reach here. At --container-narrow. Order: header (badge, title, intro), awards,
+prizes, FAQs, back-link to the year page. components/winners/: WinnersPage,
+AwardsList, WinnersDefaults, WinnersContent, and content/Winners{YYYY}.tsx. The
+[slug] winners branch now renders it (readWinners + readYear for the join).
+
+Awards come from data/winners/{year}.json (flat { category, teamSlug, repoUrl },
+awards only). AwardsList joins teamSlug back to the year roster for the team
+name, and passes index for category numbering (not rank; the one allowed
+exception to the no-index rule). No podium or overall-winner framing. A null
+repoUrl renders category and team with no link, handled by AwardRow.
+
+The winners-page prose is data plus reuse, because migration left the winners
+files awards-only and the winning-team write-ups already live on the year page.
+So per-year prizes are reused from each edition's own year prose (single-sourced,
+correct amount per year), and the intro (per-category rule) is a shared constant.
+The 11 modules carry the per-year badge, title, and the sourced prizes.
+
+FAQs are gated to the current edition only. The participation FAQs answer "how do
+I take part", which only earns its place on the live current-edition winners page;
+a past edition is an archive record, so its winners page drops the FAQs rather
+than invite registration to a finished event. Because they are neither per-year
+nor always-shown, the FAQs live in the layout (WinnersPage renders the shared
+WINNERS_FAQS when year === currentYear), not in the per-year content. Verified:
+2026 shows the FAQs, 2019 and 2015 do not.
+
+Migration-safety pass, verified on the rendered pages:
+
+- teamSlug join resolves for every award in every winners file (data audit and
+  render both clean; unresolved would fall back to showing the slug).
+- No winners file is in the judging-in-progress empty state (every one has
+  awards). The empty-state path is built and correct, it just renders nowhere.
+- Repo-link occurrences match awards minus null repos exactly: 2015 renders 1 of
+  3, 2016 and 2017 render 0 (all null, video-era), 2018 to 2026 render one per
+  award. Null never produces a broken link.
+- Per-year prize amounts render correctly (2019 shows $100, 2026 shows $150).
+
+Notes for review: repo links use the design-system AwardRow, which opens in a new
+tab with rel="noreferrer" (implies noopener per spec, so functionally the
+requested noopener noreferrer); left as the shipped component rather than editing
+a design-system internal. Reusing 2017's prizes surfaces its verbatim Hedgehog
+sponsor block on the 2017 winners page too, kept as 2017's prize story and
+protected third-party text.
+
+Gates: typecheck, ESLint (0 errors), Prettier, next build all green.

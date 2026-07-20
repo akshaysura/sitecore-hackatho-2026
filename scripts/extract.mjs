@@ -594,7 +594,7 @@ async function main() {
       year,
       edition,
       ...parseDates($, year),
-      registrationFormId: null,
+      registrationFormUrl: null,
       links,
       judges: parseJudges($),
       teams,

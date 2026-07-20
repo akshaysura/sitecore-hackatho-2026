@@ -429,3 +429,153 @@ repair), never "whichever refinement happened to be reviewed first". A per-turn
 approval does not make two adjacent years that contradict each other correct; the
 inconsistency is a defect even when each half was individually approved.
 Status: proposed.
+
+### 2026-07-20 Next 16 silently treats a static-prefix bracket folder as literal, not dynamic
+
+The year and winners URLs (/sitecore-hackathon-{year}/ and
+/sitecore-hackathon-{year}-winning-teams/) differ only by suffix, both single
+top-level path segments. The cleaner routing would be two separate entry-point
+folders, app/sitecore-hackathon-[year]/ and
+app/sitecore-hackathon-[year]-winning-teams/, so year and winners pages stay
+independent. This was tried first and verified by build, not assumed.
+
+Result: Next 16.2.10 does not support a static prefix or suffix around a dynamic
+segment, and it fails silently rather than erroring. next build compiled, but
+the export wrote literal directories named sitecore-hackathon-[year] (brackets
+and all) with a single index.html each; generateStaticParams never expanded, and
+no per-year page was produced. A silent wrong output is worse than an error
+because the build looks green.
+
+Forced fallback: a single top-level dynamic route app/[slug]/page.tsx whose
+generateStaticParams merges the year slugs and the winners slugs, dispatching on
+the -winning-teams suffix. dynamicParams=false so only data-derived slugs build.
+This produced the correct 12 year plus 11 winners pages. The single dispatcher
+was version-forced, not chosen; if a future Next version supports static-prefix
+dynamic segments, the two-folder split is the preferred structure. Always verify
+a routing shape by inspecting the export output, not just the build exit code.
+Status: proposed.
+
+### 2026-07-20 Static-export redirects are a host feature; a navigation CTA is a link, not a button
+
+Two shell facts worth promoting. First, next.config output:"export" ignores
+async redirects() (they need a server), so redirects are a host feature and
+differ per host (Netlify _redirects, vercel.json, Cloudflare rules). Until the
+host is chosen, host-agnostic meta-refresh HTML pages in public/ are the interim
+mechanism: they work anywhere and return HTTP 200, not a 301, so they are
+explicitly interim. The redirect target convention here: an old submission-video
+URL lands on the year teams anchor, /sitecore-hackathon-{year}/#teams, which
+creates a build-order contract that the year page must carry id="teams".
+
+Second, the design system Button renders a <button> with an onClick, so a
+navigation CTA cannot use it: a button that navigates is the same accessibility
+defect as the design's onClick spans. The phase CTA is a next/link Link styled
+with design-system tokens to match the primary button. Any future navigation
+that visually wants a button follows this pattern, or the Button component grows
+an href/asChild affordance upstream.
+Status: proposed.
+
+### 2026-07-20 @custom-media is not resolved by the Turbopack CSS pipeline; media-query breakpoints stay literal
+
+Prompt 3 centralized the mobile breakpoint as --shell-mobile-max: 860px in the
+flagged custom-property block, but the @media rule still used a bare 860px,
+because CSS forbids var() inside a media condition. The obvious fix is the
+@custom-media at-rule (@custom-media --shell-mobile (max-width: 860px); then
+@media (--shell-mobile)). It does not work here.
+
+Verified by inspecting the emitted CSS after next build: both the @custom-media
+declaration and @media (--shell-mobile) were passed through verbatim into the
+output chunk, unresolved. No browser implements custom media queries, so the
+responsive rules would have been silently dead. The lesson from Prompt 3 applies
+again: confirm a build behavior by reading the emitted artifact, not by trusting
+that a draft CSS feature is supported.
+
+Resolution: a media-query breakpoint cannot be a named token in this toolchain.
+Keep one literal @media (max-width: 860px) per stylesheet, each annotated to
+track the documented --shell-mobile-max value, so the number is named and
+explained in one place even though the media condition must repeat the literal.
+If the build later enables Lightning CSS custom-media drafts, switch to
+@custom-media and delete the annotations.
+Status: proposed.
+
+### 2026-07-20 registrationFormId is documented as JotForm but the only historical embed is Wufoo
+
+models/Year.ts labels registrationFormId a "JotForm id". The repo's only real
+registration embed, scratch/html/enter-the-hackathon.html, is Wufoo: a JS embed
+via www.wufoo.com/scripts/embed/form.js with userName "sitecorehackathon" and a
+form hash, direct URL pattern sitecorehackathon.wufoo.com/forms/{hash}. There is
+no JotForm anywhere in the repo. The Wufoo embed appears on
+/enter-the-hackathon/ and /scheduling/. Every registrationFormId is null across
+all 13 years, so nothing renders today and the discrepancy is latent.
+
+Resolved by the developer: JotForm traces to a single conversational claim, not
+to anything in the repo, and it was wrong to write it into the schema and the
+prompts. The evidence points to Wufoo. The provider is deliberately left
+undecided: it is a 2027 decision, made when the real form exists, not baked in a
+year early against contradictory evidence. Do not privilege a stated memory over
+the repo evidence you can see.
+
+Actions taken: RegistrationForm is now provider-agnostic, taking a full,
+ready-to-embed form URL (embedUrl) and assuming no provider. The field was
+renamed registrationFormId -> registrationFormUrl (full embed URL semantics)
+across the model, all 13 data files (every value null, zero migration), the
+gating in YearPage, and the generator scripts/extract.mjs. Done while the values
+are null because it is the cheapest it will ever be; waiting until a real value
+exists in 2027, during a live event, is the expensive path. Verified by an
+isolated dry run of the extractor (run against a sandbox cwd so the repo data and
+refined scratch prose were untouched): the generator emits registrationFormUrl
+for all 13 years, so the generator and the committed data cannot silently
+diverge on the next regeneration.
+
+FLAG for a human (this file cannot edit the rule files): CLAUDE.md describes
+registration as JotForm. That wording is a conversational claim not backed by the
+repo and should be corrected to reflect that the provider is undecided and the
+evidence is Wufoo. The models/Year.ts comment is a code comment, not a rule file,
+so it was corrected directly (provider undecided, evidence Wufoo, field is a full
+registrationFormUrl).
+Status: proposed.
+
+### 2026-07-20 Year-page write-ups: surface sparse per-team prose beside the grid, not inside the cards
+
+Descriptions and videos exist for only 99 and 75 teams across the archive,
+concentrated 2015 to 2017, winner-only 2018 to 2019, absent from 2020 on. The
+design's TeamCard is a fixed four-column grid cell with no room for a paragraph.
+Cramming a multi-sentence write-up into a card makes the row ragged (a card with
+prose towers over its bare neighbors) and the prose unreadable in a narrow
+column. The chosen shape keeps the uniform grid as the roster of record (it
+scales cleanly from 11 to 97 teams) and renders a separate "What they built"
+list beneath it, containing only the teams that documented anything. A year with
+no described teams renders no list at all. This treats absence as a real value
+rather than a gap to pad, and it means the conditional per-team element lives
+where the data is and nowhere else.
+Status: proposed.
+
+### 2026-07-20 Verify claims against repo evidence before acting on them
+
+A conversational claim that registration used JotForm was written into the
+schema, CLAUDE.md, and the prompts, but the only registration embed evidence in
+the repo is Wufoo (/enter-the-hackathon/, /scheduling/). The developer confirmed
+the JotForm reference was their error and said plainly: do not privilege a stated
+memory over the evidence you can see.
+
+The lesson: when a stated fact drives code (a provider, an API, a config key, a
+number), check the repo for corroboration first. If the evidence contradicts the
+claim, flag the conflict rather than complying, and prefer an evidence-anchored
+or provider-neutral implementation when a detail is unverified and the decision
+can be deferred. Knowledge like this belongs here in LEARNINGS, in the repo, so
+it travels with the code and passes through the human-promotion gate, not in any
+out-of-repo or session-level memory.
+Status: proposed.
+
+### 2026-07-20 AwardRow's rel="noreferrer" already satisfies the external-link requirement
+
+The winners-page repo links open in a new tab through the design-system AwardRow,
+which sets rel="noreferrer", not the rel="noopener noreferrer" the front-end
+standard and the Prompt 6 wording name. This is not a gap and must not be
+"fixed": per the HTML spec, noreferrer implies noopener and is strictly stronger,
+severing window.opener AND suppressing the referrer. The security property is
+already present. Adding noopener would mean editing a vendored design-system
+internal to match a string, not a behavior, and the prompt wording was the
+imprecise part. Leave AwardRow as shipped. Elsewhere in the app (footer, header),
+app-authored external links use the full rel="noopener noreferrer" per the
+standard; only the DS AwardRow uses the equivalent noreferrer.
+Status: proposed.
