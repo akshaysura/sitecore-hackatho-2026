@@ -100,7 +100,17 @@ Dash rewrites (em/en dashes removed by restructuring):
   dash, and the CLAUDE.md voice example) to two sentences, "... judgy here. We
   are judges, after all."
 
-Mechanical copyedits (one correct target, no judgment): none this year.
+Mechanical copyedits: Correction (Prompt 9): this entry previously read "none
+this year", which was FALSE. The standard house-style reword was in fact applied,
+fact-preserving throughout: "are required to submit ... as part of their entry
+submission" to "must submit ... as part of their entry"; "shall be based" to
+"must be based"; "Due to the complexity" to "Because of the complexity"; "no
+submissions for Commerce" to "no Commerce submissions"; and the prizes line
+"showcase your company logo and/or your team photo" to "company logo or your team
+photo" (organizer showcase copy in Prizes, not requirements; "or" narrows no
+permission). Every date, amount, and version was left exactly as the source has
+them. A false "none" log entry is a defect in its own right, since the audit's
+validity depends on the logs being accurate.
 
 Reconstructions: none.
 

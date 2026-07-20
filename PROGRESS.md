@@ -691,3 +691,113 @@ sponsor block on the 2017 winners page too, kept as 2017's prize story and
 protected third-party text.
 
 Gates: typecheck, ESLint (0 errors), Prettier, next build all green.
+
+## 2026-07-20 Prompt 9 Part A: provenance audit, and a restored 2014 content loss
+
+Ran a full provenance audit: every year and winners page diffed against the
+frozen raw dumps (scratch/**/*.raw.md), home/about/framing/metadata audited for
+facts against the data and CLAUDE.md. UNSOURCED (invented content): none. The one
+flag (the 2020 YouTube playlist URL, absent from the .raw.md prose dump) was
+verified to trace to the frozen raw HTML scrape and committed data, so it is
+sourced, not invented. Governance corrections: none were triggered in any year's
+prose, because the raw dumps already carried the corrected "24 hours" and "an
+hour before" values.
+
+One content LOSS found and fixed (the sixth instance of the pattern, caught the
+same way: rendered page diffed against the frozen raw). The 2014 "Ideas suggested
+for the hackathon" list had dropped two items at the raw-to-refined step:
+
+- "Open source API for sharing personalization info between sites without
+  compromising PII"
+- "A Sitecore plug-in/tool to help with WCAG 2.0 AA compliance"
+  Both restored verbatim from scratch/2014/year-page.raw.md, in their raw-order
+  positions, which also put "Best Developer Productivity Tool" and "Best Chat
+  Module" back where the raw has them (the refinement had drifted them to the end).
+  The rendered ideas list now matches the raw dump's distinct list exactly: 23
+  items, raw order, no duplicate (the one sanctioned duplicate removal of "Best
+  Sitecore Rocks Plugin" stands). Verified by extracting the rendered ul and
+  diffing against the raw: 23 = 23, no duplicates. Gates green.
+
+Two change-log accuracy corrections (no content reverted). First, corrected the
+scope of the "and/or" to "or" normalization: it is NOT uniform across 2018-2026
+as first reported. The affected years are 2018, 2019, 2020, 2021, 2022, 2024 (six);
+2023, 2025, 2026 kept "and/or" verbatim (a cosmetic inconsistency, flagged, not
+acted on per "do not revert"). Every affected instance is the identical prizes
+line "We will showcase your company logo or your team photo", organizer showcase
+copy in Prizes, not requirements text, so "or" narrows no team permission; none
+needs a requirement-level flag. 2019's second "and/or" ("xConnect and/or Universal
+Tracker", an idea) was preserved verbatim. Logged retroactively in each affected
+year's change log (2020 had no change-log section, so one was added). Second, 2021's
+change log falsely said "Mechanical copyedits: none this year"; corrected to record
+the actual fact-preserving reword (must submit, must be based, Because of the
+complexity, no Commerce submissions, and the and/or normalization), all verified
+raw-to-module. A false "none" log is a defect in its own right because the audit's
+validity depends on log accuracy.
+
+## 2026-07-20 Migration safety: Vercel static-export deploy, redirects, metadata, sitemap
+
+Prepared cutover to Vercel (output:export, trailingSlash:true, production domain
+sitecorehackathon.org, same domain WordPress is on today, so all redirects are
+same-domain path-to-path).
+
+Base URL constant: lib/site-url.ts exports SITE_URL = process.env.SITE_URL ??
+"https://sitecorehackathon.org" (bare non-www, no trailing slash) plus
+absoluteUrl(). One place for the origin. Committed default is production; a
+staging deploy sets the SITE_URL env var and go-live removes it. Verified the
+swap: building with SITE_URL set flips every sitemap loc, canonical, and the
+robots sitemap ref to the staging origin in one change.
+
+Redirects: verified the Vercel mechanism against current docs rather than
+assuming (see LEARNINGS). vercel.json redirects support real 301s
+(statusCode:301) and are the mechanism for a static export, since output:export
+drops next.config redirects(). Authored vercel.json with seven 301s (statusCode:301):
+
+- /sitecore-hackathon-2016-team-submissions/ -> /sitecore-hackathon-2016/#teams
+- /sitecore-hackathon-2017-submission-videos/ -> /sitecore-hackathon-2017/#teams
+- /sitecore-hackathon-2020-winning-teams/ -> /sitecore-hackathon-2020/ (an old
+  WordPress winners URL with no new route, since 2020 is a prose-only ranked year)
+- /enter-the-hackathon/ -> / (old registration page)
+- /scheduling/ -> / (a defunct 2015 date-picking poll)
+- /judge-nomination/ -> / (old judge nomination form)
+- /mailing-list/ -> / (deliberate retirement of the old newsletter signup; no
+  newsletter is carried to the new site)
+  Removed the two interim public/ meta-refresh pages. HARD cutover gate: confirm on
+  the staging deploy that ALL SEVEN 301s actually fire with the right Location
+  (Vercel's Next-vs-static handling of vercel.json redirects is the one piece the
+  docs left ambiguous) before the domain is pointed at Vercel; fallback is
+  framework:null or re-adding meta-refresh. www to non-www is a Vercel dashboard
+  domain setting, not vercel.json.
+
+URL-preservation audit, final state (zero open items). Of the 40 WordPress URLs
+in scratch/html:
+
+- 29 preserved at the same path: home, the 2014 outlier, the four official-rules
+  pages, the 12 year pages (2015 to 2026), and the 11 winners pages.
+- 7 redirected (the seven 301s above).
+- 4 deliberate WordPress-cruft drops that 404 by design: /sample-page/,
+  /hello-world/, /author/akshaysuragmail-com/, /category/uncategorized/.
+  Nothing else 404s. Verified: the sitemap stays at exactly 30 canonical routes
+  after adding the redirects (sources never enter the sitemap), and none of the
+  seven redirect sources collides with a generated route. (/about/ is a net-new
+  page with no old URL.)
+
+Metadata: metadataBase set to SITE_URL in the root layout, with a title template,
+default OG and Twitter card. lib/metadata.ts pageMetadata() gives every content
+page a title, description, a bare non-www absolute canonical, Open Graph, and
+Twitter card. Year and winners pages derive theirs from data via generateMetadata
+(the year description carries the computed team and country counts, e.g. 2019: 97
+teams from 26 countries). Home, about, the 2014 outlier, and the four rules pages
+each get specific metadata. OG image is the brand wordmark for now: it loads and
+is not broken, but at 4000x894 it is not the 1.91:1 (1200x630) card ratio and
+will letterbox. A purpose-built social card is a flagged design TODO.
+
+sitemap.xml and robots.txt: app/sitemap.ts and app/robots.ts (both
+force-static, required under output:export), absolute on the base constant. The
+sitemap lists the 30 canonical routes only, no redirect sources, no dropped
+cruft, no 404. Verified the export emits both and that no our-domain www appears.
+
+Registration embed is moot: all 13 registrationFormUrl are null, RegistrationForm
+renders nowhere, so no embed is in the static export and there is no CSP concern
+now. No analytics tag added, per instruction.
+
+Gates: typecheck, ESLint (0 errors), Prettier, next build all green.

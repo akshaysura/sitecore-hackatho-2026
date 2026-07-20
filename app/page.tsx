@@ -14,6 +14,15 @@ import {
   yearHref,
 } from "@/lib/content";
 import { getSite } from "@/lib/site";
+import { pageMetadata } from "@/lib/metadata";
+
+export const metadata = pageMetadata({
+  title: "Sitecore Hackathon",
+  description:
+    "The Sitecore Hackathon is a free, annual, 24-hour online competition for Sitecore developers worldwide. Sign up a team while an edition is open, or explore every edition since 2014.",
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   const { phase, currentYear } = getSite();

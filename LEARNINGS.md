@@ -579,3 +579,59 @@ imprecise part. Leave AwardRow as shipped. Elsewhere in the app (footer, header)
 app-authored external links use the full rel="noopener noreferrer" per the
 standard; only the DS AwardRow uses the equivalent noreferrer.
 Status: proposed.
+
+### 2026-07-20 Redirects for a Next output:export site on Vercel: vercel.json, verified on staging
+
+Checked current Vercel docs rather than assuming. Findings:
+
+- vercel.json "redirects" support a real 301 via statusCode:301, and 308 via
+  permanent:true. They are evaluated at build and deployed to the CDN edge.
+- next.config.js redirects() are Next's framework-native path, but output:export
+  drops them (a Next limitation: they need a server). So that path is
+  unavailable to this project. That is why the interim redirects were
+  meta-refresh HTML.
+- The Vercel "Configuration Redirects" doc says, for Next.js, "you do not need
+  to use vercel.json; use next.config.js instead." It does NOT say vercel.json
+  redirects are ignored for Next, and for the "other"/static case it names
+  vercel.json as the mechanism. So there is residual ambiguity about whether
+  Vercel, detecting the project as Next.js, applies vercel.json redirects when
+  the build is a static export.
+
+Decision, not silently picked: use vercel.json with statusCode:301 for the real
+301s, and VERIFY on the staging deployment (curl each redirect source, confirm a
+301 with the right Location) before production cutover. If staging shows they do
+not fire, the fallbacks are (a) set "framework": null in vercel.json so Vercel
+treats it as a static "other" build that uses vercel.json redirects, or (b)
+re-add the meta-refresh pages. The staging deploy is the empirical test; do not
+treat the docs as a guarantee for this exact case.
+
+Two more platform facts:
+
+- Metadata routes (app/sitemap.ts, app/robots.ts) require
+  export const dynamic = "force-static" under output:export, or the build fails
+  with "export const dynamic ... not configured".
+- www to non-www is a Vercel dashboard domain setting (add both domains, set the
+  apex as primary, redirect www to it), NOT vercel.json. The redirect config and
+  the domain config live in different places.
+  Status: proposed.
+
+### 2026-07-20 The real defect is an unlogged deletion: it leaves no trace and passes every gate
+
+The 2014 ideas list lost two items (an open-source-API idea and a WCAG-compliance
+idea) at the raw-to-refined step. The change log recorded only the sanctioned
+duplicate removal, not these two. That silent deletion is the actual defect, not
+the missing content itself: a content removal with no change-log entry is
+invisible to every mechanical gate (lint, typecheck, build, dash, adherence all
+pass) and reads as "complete" when it is not. It surfaced only through a full
+rendered-page-against-frozen-raw provenance diff, the same method that caught the
+five earlier content-loss instances.
+
+The rule (CLAUDE.md already states the principle; this is the enforcement): every
+content deletion at ANY pipeline step, raw to refined to component, must leave a
+logged trace that names what was dropped and where the removed text still lives.
+An unlogged deletion cannot be distinguished from an oversight and is only
+detectable by re-diffing the whole rendered surface against the raw dumps. Treat
+"the change log accounts for every raw-to-render difference, additions AND
+deletions" as the provenance invariant, and re-run the rendered-vs-raw diff
+whenever prose is refined. This was the sixth instance of the pattern.
+Status: proposed.

@@ -81,6 +81,10 @@ Mechanical copyedits: "idea(s)" to "ideas"; "8PM EST" spaced to "8 PM EST";
 headings to sentence case. No date, number, version, or name changed. Sitecore
 10.2, the 2-3 minute video (a hyphen, not a dash, left as written), one to two
 pages, $200 per member, $600 per team, and the 10 day window all preserved.
+Retroactive log (Prompt 9): the prizes line "showcase your company logo and/or
+your team photo" was normalized to "company logo or your team photo". Organizer
+showcase copy in Prizes, not requirements; "or" narrows no permission, fact
+unchanged.
 
 Reconstructions: none.
 

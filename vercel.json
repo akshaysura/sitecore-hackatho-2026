@@ -1,0 +1,40 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/sitecore-hackathon-2016-team-submissions/",
+      "destination": "/sitecore-hackathon-2016/#teams",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitecore-hackathon-2017-submission-videos/",
+      "destination": "/sitecore-hackathon-2017/#teams",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitecore-hackathon-2020-winning-teams/",
+      "destination": "/sitecore-hackathon-2020/",
+      "statusCode": 301
+    },
+    {
+      "source": "/enter-the-hackathon/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/scheduling/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/judge-nomination/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/mailing-list/",
+      "destination": "/",
+      "statusCode": 301
+    }
+  ]
+}

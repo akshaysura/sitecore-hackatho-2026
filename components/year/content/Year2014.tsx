@@ -51,6 +51,13 @@ export const content2014: YearContent = {
             <li>Coolest Module using Item Buckets</li>
             <li>Best use of SPEAK</li>
             <li>Best Sitecore Rocks Plugin</li>
+            <li>
+              Open source API for sharing personalization info between sites
+              without compromising PII
+            </li>
+            <li>A Sitecore plug-in/tool to help with WCAG 2.0 AA compliance</li>
+            <li>Best Developer Productivity Tool</li>
+            <li>Best Chat Module</li>
             <li>Best Media Library Enhancement</li>
             <li>Index non Sitecore content in SC 7.x</li>
             <li>Best extension to the Page Editor</li>
@@ -59,8 +66,6 @@ export const content2014: YearContent = {
             <li>Sitecore WebForms Kickstarter</li>
             <li>Best new Sitecore field</li>
             <li>Best content import module, a GUI with an extendable API</li>
-            <li>Best Developer Productivity Tool</li>
-            <li>Best Chat Module</li>
           </ul>
         </div>
       </YearSection>

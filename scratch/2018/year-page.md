@@ -81,7 +81,11 @@ inside the parentheses; "this years Hackathon" corrected to "this year's
 Hackathon"; the all-caps "FREE" set to sentence case "free". The Community Judges
 and Sitecore judge lines, the country list, the team roster, and the stats (74
 teams, 25 countries, 28 entries) were dropped as data (data/years/2018.json),
-which also removed the trailing per-judge en dashes ("Name -").
+which also removed the trailing per-judge en dashes ("Name -"). Retroactive log
+(Prompt 9): the prizes line "showcase your company logo and/or your team photo"
+was normalized to "company logo or your team photo". This is organizer showcase
+copy in Prizes, not requirements text, so "or" narrows no team permission and the
+fact is unchanged.
 
 Reconstructions: none.
 

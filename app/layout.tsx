@@ -7,6 +7,7 @@ import "./site-shell.css";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { getSite } from "@/lib/site";
+import { SITE_URL } from "@/lib/site-url";
 import {
   buildEditions,
   hasWinners,
@@ -29,9 +30,22 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sitecore Hackathon",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Sitecore Hackathon",
+    template: "%s | Sitecore Hackathon",
+  },
   description:
     "The Sitecore Hackathon is a free, annual, 24-hour online competition for Sitecore developers worldwide.",
+  openGraph: {
+    type: "website",
+    siteName: "Sitecore Hackathon",
+    images: [{ url: "/brand/logo-wordmark-ownit.png" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/brand/logo-wordmark-ownit.png"],
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

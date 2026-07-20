@@ -79,6 +79,11 @@ module bullet, which repeated it verbatim; the bonus prose lost its exclamation
 mark and "FREE" was lowercased to "free" per sentence-case voice; "€350 per each
 member" to "€350 per member". Numbers, names, dates, and amounts were left
 exactly as the source has them, including the "1 / 1 / 2" license counts.
+Retroactive log (Prompt 9): the prizes line "showcase your company logo and/or
+your team photo" was normalized to "company logo or your team photo" (organizer
+showcase copy in Prizes, not requirements; "or" narrows no permission, fact
+unchanged). The idea "Best use of xConnect and/or Universal Tracker" kept its
+"and/or" verbatim and was not touched.
 
 Reconstructions: none.
 

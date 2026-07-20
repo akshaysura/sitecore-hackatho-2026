@@ -92,7 +92,10 @@ Mechanical copyedits: the run-together "Cleanliness of code Clear documentation
 Adherence to Sitecore best practices (Helix)" was split into its three bullet
 items; likewise the two readme deliverables were split into two bullets. Sentence
 case applied to the "Sitecore Setup", "Deliverables", "Code", and "Documentation"
-lead labels. No date, number, name, or rule changed.
+lead labels. No date, number, name, or rule changed. Retroactive log (Prompt 9):
+the prizes line "showcase your company logo and/or your team photo" was normalized
+to "company logo or your team photo". Organizer showcase copy in Prizes, not
+requirements; "or" narrows no permission, fact unchanged.
 
 Reconstructions: none.
 

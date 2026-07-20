@@ -58,3 +58,20 @@ addresses on file no later than 10 days after the winning team is announced. If
 Amazon gift cards are not available in the region, alternate arrangements will be
 made. We will showcase your company logo or your team photo on this website. No
 purchase necessary. Must 21 years or older at time of entry.
+
+## Change log
+
+This is the first change-log section for 2020; the year previously carried only
+the header note ("Dash sentences were rewritten. Flags are marked FLAG."), with
+no itemized log.
+
+Dash rewrites: the intro "24 hours - starting ... -" bracket was split into two
+sentences (per the header note).
+
+Mechanical copyedits, retroactive log (Prompt 9): the prizes line "showcase your
+company logo and/or your team photo" was normalized to "company logo or your team
+photo". Organizer showcase copy in Prizes, not requirements; "or" narrows no team
+permission and the fact is unchanged. "Must 21 years or older" was kept verbatim.
+
+Flags (not fixed): the garbled "at the SUGCON EU 2020 on in Budapest" was
+rewritten to "at SUGCON EU 2020 in Budapest" (marked FLAG inline above).
