@@ -1456,3 +1456,25 @@ One metadata layer pass.
 
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no dashes.
+
+### 2026-07-21 Winners awards are now a description list (dl), not div soup
+
+Winners awards render as a semantic description list per the audit: dl for the set,
+dt = category, dd = winning team plus repo. A dl, never an ol, because per-category
+awards are unordered, not a ranked 1st/2nd/3rd. App layer: AwardsList container div
+-> dl. Vendored (authorized edit, logged in LEARNINGS for regeneration
+reapplication): AwardRow rebuilt to dt/dd, repo moved inside the dd with rel fixed
+to "noopener noreferrer", the category number aria-hidden (display ordering only,
+still sourced from the index prop), inline styles moved to app-layer
+winners-page.css and the hover to CSS so AwardRow dropped "use client".
+
+Verified on the built 2024 winners page: dl (not ol), 2 dt + 2 dd, number
+aria-hidden, repo inside dd with rel="noopener noreferrer", no stray
+rel="noreferrer". Axe via Lighthouse a11y (local build): definition-list and dlitem
+pass, link-name passes; only remaining failure is color-contrast (the known brand
+tradeoff, a separate audit item). Score 96, unchanged, because the old div soup was
+an AEO/semantic gap, not an axe error, so there was no violation to clear; the win
+is the machine-readable category-to-team structure and the rel fix.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes.

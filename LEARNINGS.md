@@ -992,3 +992,42 @@ Structured-data build surfaced three things worth recording.
   zero-country editions, but the meta description itself should get the same
   countryCount > 0 guard. Same class as the visible country stat hidden earlier.
   Status: proposed.
+
+### 2026-07-21 Authorized vendored edit: AwardRow rebuilt as a description-list group
+
+The winners awards rendered as div soup: AwardsList wrapped AwardRow components in a
+plain div, and each AwardRow (vendored) was a flex div holding a number span and
+nested divs for category and team, with the repo link a sibling. No list, no
+term/value pairing, categories not headings. An answer engine could not read
+"category X to team Y" from it, and axe validated no list semantics because there
+were none.
+
+Fix, semantic-list per the audit: the set is a description list (dl), each award a
+group (div) with dt = category and dd = winning team plus repo. A dl, never an ol,
+because per-category awards are unordered, not a ranked 1st/2nd/3rd. Split across
+layers: AwardsList (app) changed its container div to dl; the item-level dt/dd live
+inside AwardRow, so that was the authorized vendored edit.
+
+The AwardRow rewrite (components/design-system/brand/AwardRow.js), for reapplication
+at the next design-system regeneration:
+
+- category div -> dt, team div -> dd, repo <a> moved inside the dd (it is that
+  winner's repo), number span marked aria-hidden (display ordering only, never a
+  rank; still sourced from the index prop, which stays, so the number tracks the
+  data rather than DOM order).
+- repo link rel fixed from "noreferrer" to "noopener noreferrer".
+- inline styles removed and moved to app-layer winners-page.css (.winners-award*),
+  matching the rest of the app; the hover became a CSS :hover, so AwardRow no longer
+  needs useState and dropped "use client" (it is now a plain render component). The
+  index/category/team/repoUrl prop interface is unchanged.
+  If the regenerated bundle reintroduces the div-soup AwardRow with inline styles and
+  useState hover, reapply this: dt/dd semantics, repo in dd, aria-hidden number, the
+  rel fix, and the move to app-layer CSS. No fork.
+
+Verified from the built HTML and axe (Lighthouse a11y): dl not ol, dt/dd valid
+(definition-list and dlitem audits pass), number aria-hidden, repo inside dd with
+rel="noopener noreferrer", no stray rel="noreferrer". Honest note: the winners a11y
+score is unchanged at 96 because the div soup was never an axe ERROR, it was an
+AEO/semantic deficiency, so there was no axe violation to clear. The payoff is the
+valid description-list structure an answer engine can read, plus the rel fix.
+Status: proposed.

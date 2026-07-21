@@ -36,7 +36,7 @@ export function AwardsList({ awards, teams, year }: AwardsListProps) {
   const nameBySlug = new Map(teams.map((team) => [team.slug, team.name]));
 
   return (
-    <div className="winners-awards">
+    <dl className="winners-awards">
       {awards.map((award, index) => (
         <AwardRow
           key={award.category}
@@ -46,6 +46,6 @@ export function AwardsList({ awards, teams, year }: AwardsListProps) {
           repoUrl={award.repoUrl}
         />
       ))}
-    </div>
+    </dl>
   );
 }
