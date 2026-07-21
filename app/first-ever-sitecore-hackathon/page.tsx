@@ -1,7 +1,13 @@
 import "../year-page.css";
+import { JsonLd } from "@/components/JsonLd";
 import { contentByYear } from "@/components/year/content";
 import { YearPage } from "@/components/year/YearPage";
 import { editionScale, hasWinners, readYear } from "@/lib/content";
+import {
+  eventSchema,
+  participationFaqSchema,
+  yearBreadcrumbSchema,
+} from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/metadata";
 import { getSite } from "@/lib/site";
 
@@ -21,14 +27,27 @@ export const metadata = pageMetadata({
 // edition; 2014 has no winners file, so its ranked results render as prose.
 export default function FirstEverHackathonPage() {
   const { phase, currentYear } = getSite();
+  const yearData = readYear(2014);
+  const content = contentByYear[2014];
+  // eventSchema returns null for 2014 (startsAt is null): no Event rather than a
+  // fabricated date. FAQPage and Breadcrumb still apply.
+  const event = eventSchema(yearData);
+  const graph = [
+    ...(event ? [event] : []),
+    ...(content.faqs == null ? [participationFaqSchema()] : []),
+    yearBreadcrumbSchema(2014),
+  ];
 
   return (
-    <YearPage
-      year={readYear(2014)}
-      content={contentByYear[2014]}
-      phase={phase}
-      currentYear={currentYear}
-      hasWinners={hasWinners(2014)}
-    />
+    <>
+      <JsonLd graph={graph} />
+      <YearPage
+        year={yearData}
+        content={content}
+        phase={phase}
+        currentYear={currentYear}
+        hasWinners={hasWinners(2014)}
+      />
+    </>
   );
 }

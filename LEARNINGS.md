@@ -965,3 +965,30 @@ zero country stat (absent, not zero) rather than showing "0 countries". This is 
 one place a zero-count is expected and correct, distinct from the country-count
 overcounts found in CLAUDE.md's stated figures (see the 2024/2025 entry).
 Status: proposed.
+
+### 2026-07-21 JSON-LD decisions: 2014 no Event, FAQ single-sourced, and a found meta-description bug
+
+Structured-data build surfaced three things worth recording.
+
+- 2014 gets no Event schema. Its startsAt/endsAt are deliberately null (the source
+  never stated a precise timestamp) and Google's Event rich result requires
+  startDate. eventSchema returns null for a null startsAt rather than fabricating a
+  date from the prose, which would be a second source and a Rule-2 invented fact.
+  If 2014 should ever carry an Event, populate startsAt/endsAt in 2014.json from the
+  migrated window prose first, as a deliberate data task.
+- FAQ single-sourcing: the four participation FAQs were JSX in ParticipationFaqs.tsx.
+  For FAQPage schema they were extracted to PARTICIPATION_FAQ_ITEMS (plain q/a
+  strings); the accordion now renders from that array and the schema builds from it,
+  so the schema text is byte-identical to the visible answer by construction. Google
+  requires FAQPage schema to match visible content; the schema is also gated on the
+  same visibility condition as the accordion (year pages always; winners only when
+  current), not a separate flag that could drift.
+- FOUND, then FIXED 2026-07-21 (metadata pass): the year-page meta description in
+  app/[slug]/page.tsx generateMetadata reads "{teamCount} teams from {countryCount}
+  countries", which prints "36 teams from 0 countries" for 2015. The absent-not-zero
+  fix reached the visible country stat and the 2014 outlier description but not this
+  generateMetadata. 2015 is the only page affected (2014 has its own teams-only
+  description). The Event schema sidesteps it with a teams-only description for
+  zero-country editions, but the meta description itself should get the same
+  countryCount > 0 guard. Same class as the visible country stat hidden earlier.
+  Status: proposed.

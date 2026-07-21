@@ -1378,3 +1378,81 @@ derivable from a roster, plus "Must be 21 years or older" in verbatim year prose
 
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no dashes.
+
+### 2026-07-21 Structured data (JSON-LD) across the site
+
+Added build-time JSON-LD (static export, ships in the prerendered HTML via a
+<script type="application/ld+json"> rendered by components/JsonLd.tsx; builders in
+lib/jsonld.ts, all URLs through absoluteUrl). Everything derives from the year data
+and site.json; nothing hand-typed but the schema scaffolding.
+
+- Organization + WebSite: site-wide in app/layout.tsx. Organization carries name,
+  url, logo, description, founder Person (Akshay Sura, sameAs = his LinkedIn from
+  site.json, nothing synthesized), sameAs = GitHub org. WebSite declares the site
+  name (so engines render "Sitecore Hackathon", not the domain), publisher -> Org,
+  no SearchAction (no site search).
+- Event per edition (year pages): name, startDate/endDate from startsAt/endsAt,
+  OnlineEventAttendanceMode, VirtualLocation (year page url, an approximation of a
+  venue that was GitHub + the window), organizer -> Org, data-derived description.
+  The description is correct for a zero-country edition: 2015 reads "36 teams built
+  ..." not "from 0 countries" (absent, not zero), even though the year meta
+  description still has that 0-country bug (separate, see LEARNINGS).
+- 2014 gets NO Event: startsAt is deliberately null and Google requires startDate,
+  so eventSchema returns null rather than fabricating a date. 2014 still gets
+  Organization, WebSite, FAQPage, Breadcrumb.
+- FAQPage: from the shared PARTICIPATION_FAQ_ITEMS array (extracted so the accordion
+  and the schema are one source). Gated on the exact same condition as the visible
+  accordion: every year page (content.faqs == null), and the winners page only when
+  showFaqs (year === currentYear). Verified: 2024 past-winners has no FAQPage, 2026
+  current-winners does.
+- BreadcrumbList only where a real parent-child path exists: year (Home > year) and
+  winners (Home > year > Winners). Home, About, rules pages carry none.
+
+Verified from the built HTML: every script @context ok and JSON-parses; 2017 has
+Org+WebSite+Event+FAQPage+Breadcrumb; 2014 has no Event; 2024 winners has no
+FAQPage, 2026 winners does; and every FAQPage Q and A is found verbatim in the
+visible accordion HTML (byte-identical, the point of the single-source array).
+Rich Results Test validation is a manual post-deploy check (needs the live URL).
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes.
+
+### 2026-07-21 Structured-data sign-off confirmations + post-cutover checklist
+
+Confirmed against the built HTML: the Event's organizer is an @id-only reference
+({"@id":".../#organization"}) to the one full Organization object on the page (from
+the layout), so there is exactly one Organization per page and no conflicting
+duplicate. The winners pages carry no Event by decision (Event is built only in the
+year branch), and their Breadcrumb position-2 parent points at the year page, which
+holds the Event, so it is reachable via hierarchy. Created
+docs/POST-CUTOVER-CHECKLIST.md with the Google Rich Results Test as the final,
+live-URL-only validation (build-time JSON.parse proves valid JSON, not Google
+acceptance), plus the og:image / canonical / sitemap resolution checks that only
+apply once production points at this build. The 2014-no-Event and FAQ-single-source
+decisions are logged in LEARNINGS.
+
+### 2026-07-21 Metadata pass: home title, year-description zero-country guard, About trim
+
+One metadata layer pass.
+
+- Home title/og:title were the generic "Sitecore Hackathon" (the SEO miss). Now
+  "Sitecore Hackathon: a free, annual 24-hour online competition" (62 chars),
+  stating what it is in search results. og:title follows via pageMetadata.
+- Year meta descriptions carried the zero-country bug: 2015 read "36 teams from 0
+  countries". Extracted editionScaleSentence(year) in lib/content.ts with the
+  absent-not-zero guard (teams-only when countryCount is 0) and used it in both the
+  [slug] year description and the Event schema, so meta and schema are one source.
+  2015 now reads "The 2015 Sitecore Hackathon: 36 teams built Sitecore modules in
+  one 24-hour window. Meet the teams and the judges." No "0 countries", no dangling
+  "from countries". Non-zero years (2017 = "92 teams from 25 countries") unchanged.
+- 2014 outlier description was already teams-only ("the 11 teams") and correct; no
+  change. The premise that 2014 said "0 countries" was slightly off; only 2015 did.
+- About description trimmed 205 -> 159 chars (was over the ~160 snippet limit),
+  keeping the facts: free, annual, 24-hour, Akshay Sura, community-judged,
+  independent of Sitecore.
+- Enumerated the rest: winners descriptions ("Winners of the {year}..., named per
+  category") are year-derived and fine; the four rules pages have unique
+  year-specific descriptions; no page has a missing description.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes.

@@ -4,8 +4,10 @@ import { Lato, JetBrains_Mono } from "next/font/google";
 import "../styles/design-system/styles.css";
 import "./fonts.css";
 import "./site-shell.css";
+import { JsonLd } from "@/components/JsonLd";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { organizationSchema, webSiteSchema } from "@/lib/jsonld";
 import { getSite } from "@/lib/site";
 import { SITE_URL } from "@/lib/site-url";
 import {
@@ -62,6 +64,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${lato.variable} ${jetBrainsMono.variable}`}>
       <body>
+        <JsonLd graph={[organizationSchema(), webSiteSchema()]} />
         <SiteHeader
           phase={site.phase}
           currentYear={site.currentYear}

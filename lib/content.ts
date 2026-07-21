@@ -83,6 +83,18 @@ export function editionScale(year: number): {
   return { teamCount: teams.length, countryCount: countries.size };
 }
 
+/** One sentence stating an edition's scale, for meta descriptions and the Event
+ *  schema (single source, so they cannot drift). Country count is absent, not
+ *  zero: an edition that captured no countries (2015) reads teams-only rather
+ *  than "from 0 countries", the same rule as the visible stat and the About
+ *  table. 2014 does not use this; its outlier page has its own description. */
+export function editionScaleSentence(year: number): string {
+  const { teamCount, countryCount } = editionScale(year);
+  return countryCount > 0
+    ? `${teamCount} teams from ${countryCount} countries built Sitecore modules in one 24-hour window.`
+    : `${teamCount} teams built Sitecore modules in one 24-hour window.`;
+}
+
 /** The edition whose scale numbers the home page shows: the most recent
  *  completed edition. In post phase that is the current year; in pre phase the
  *  current edition has not run yet, so it is the latest year before it. */
