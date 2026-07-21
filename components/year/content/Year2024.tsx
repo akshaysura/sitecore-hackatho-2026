@@ -1,3 +1,4 @@
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -36,24 +37,24 @@ export const content2024: YearContent = {
           2nd, 2024, at 8 PM EST.
         </p>
         <p>
-          <strong>Sitecore setup.</strong> The choice is yours as to how you
-          install Sitecore locally for the Hackathon. There is no requirement on
-          whether you set up with Docker, SIF/SIA, Sifon, SIFless, SIM, or
-          [insert creative approach]. We do however require that the
-          installation steps are simple, few, and require no magic to get your
-          submission working. We encourage you to perform a fresh install and
-          follow your own documentation to ensure that no steps are missed. It
-          would be unwise to try any of these installation methods for the first
-          time on the day of the Hackathon, because so much can go wrong. Do
-          what you know well and invest as much time as you can to be creative
-          working on your solution.
+          <Lead>Sitecore setup.</Lead>The choice is yours as to how you install
+          Sitecore locally for the Hackathon. There is no requirement on whether
+          you set up with Docker, SIF/SIA, Sifon, SIFless, SIM, or [insert
+          creative approach]. We do however require that the installation steps
+          are simple, few, and require no magic to get your submission working.
+          We encourage you to perform a fresh install and follow your own
+          documentation to ensure that no steps are missed. It would be unwise
+          to try any of these installation methods for the first time on the day
+          of the Hackathon, because so much can go wrong. Do what you know well
+          and invest as much time as you can to be creative working on your
+          solution.
         </p>
         <p>
-          <strong>Deliverables.</strong> Please read carefully and thoroughly to
+          <Lead>Deliverables.</Lead>Please read carefully and thoroughly to
           ensure you have not missed any of the requirements.
         </p>
         <p>
-          <strong>Code.</strong> Notwithstanding the fact that we value full
+          <Lead>Code.</Lead>Notwithstanding the fact that we value full
           creativity in your submission, we are going to be judgy here (we are
           judges, after all). Once your code is pushed to GitHub, we will look
           for the following with no exceptions:
@@ -64,7 +65,7 @@ export const content2024: YearContent = {
           <li>Adherence to Sitecore best practices (Helix)</li>
         </ul>
         <p>
-          <strong>Documentation.</strong> The documentation requirements are
+          <Lead>Documentation.</Lead>The documentation requirements are
           extremely important. If the judges are unable to get your Hackathon
           project running then we can&apos;t count it as complete. Here are the
           items we expect to be included, which must be pushed to the GitHub

@@ -155,7 +155,7 @@
         {
           "name": "Ray A",
           "twitter": "https://twitter.com/ashby_ray",
-          "linkedin": "http://www.linkedin.com/in/rayashby"
+          "linkedin": "https://www.linkedin.com/in/rayashby"
         }
       ],
       "logo": null,
@@ -193,7 +193,7 @@
         {
           "name": "Matt S",
           "twitter": "https://twitter.com/allanonk4",
-          "linkedin": "http://www.linkedin.com/pub/matthew-schultz/0/1b6/a6/"
+          "linkedin": "https://www.linkedin.com/pub/matthew-schultz/0/1b6/a6/"
         },
         {
           "name": "Sanjeev G",
@@ -203,7 +203,7 @@
         {
           "name": "Duane B",
           "twitter": "https://twitter.com/DuaneBoudreau",
-          "linkedin": "http://ca.linkedin.com/in/duaneboudreau/"
+          "linkedin": "https://ca.linkedin.com/in/duaneboudreau/"
         }
       ],
       "logo": null,
@@ -278,7 +278,20 @@
         }
       ],
       "logo": null,
-      "description": "Packman. The target audience of this module are Sitecore developers who want to keep track of Item and Template changes while working on new features. It enables you to automatically track those changes and add additional Items manually to the process. At the end of your work, you can generate an Item Package which contains all those changes without having to go into the Package Designer and remember which Items you touched. All of this without leaving the Content Editor!"
+      "description": "Packman. The target audience of this module are Sitecore developers who want to keep track of Item and Template changes while working on new features. It enables you to automatically track those changes and add additional Items manually to the process. At the end of your work, you can generate an Item Package which contains all those changes without having to go into the Package Designer and remember which Items you touched. All of this without leaving the Content Editor!",
+      "descriptionLinks": [
+        {
+          "url": "https://marketplace.sitecore.net/Modules/Sitecore_PackMan.aspx",
+          "label": "Sitecore PackMan in Marketplace"
+        },
+        {
+          "url": "http://sitecore.unic.com/2015/02/09/sitecore-hackathon-2015",
+          "label": "Sitecore Hackathon 2015 Blog Post"
+        }
+      ],
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=xjS5xvIT_Kc&feature=youtu.be"
+      ]
     },
     {
       "slug": "three-pints-of-ale",
@@ -479,7 +492,21 @@
         }
       ],
       "logo": null,
-      "description": "Azure Media Services. The Azure Media Services for Sitecore module brings the encoding and adaptive streaming capabilities of Azure to the Sitecore platform. Video content is managed entirely from the familiar Sitecore interface while in the background Azure media encoding transforms your video assets into formats suitable for viewing on desktop and mobile devices. Azure Media Services for Sitecore generates both ‘HLS’ and ‘Smooth Streaming’ video formats. These adaptive streaming technologies provide the optimal experience on all modern mobile platforms, dynamically reducing or increasing the video bitrate according to the device’s connection quality. Users on the move may switch from WiFi, to 4G, to a low strength 3G signal without any interruption to their viewing experience, yet also receive the highest quality video possible when bandwidth allows."
+      "description": "Azure Media Services. The Azure Media Services for Sitecore module brings the encoding and adaptive streaming capabilities of Azure to the Sitecore platform. Video content is managed entirely from the familiar Sitecore interface while in the background Azure media encoding transforms your video assets into formats suitable for viewing on desktop and mobile devices. Azure Media Services for Sitecore generates both ‘HLS’ and ‘Smooth Streaming’ video formats. These adaptive streaming technologies provide the optimal experience on all modern mobile platforms, dynamically reducing or increasing the video bitrate according to the device’s connection quality. Users on the move may switch from WiFi, to 4G, to a low strength 3G signal without any interruption to their viewing experience, yet also receive the highest quality video possible when bandwidth allows.",
+      "descriptionLinks": [
+        {
+          "url": "https://marketplace.sitecore.net/Modules/Azure_Media_Services_for_Sitecore.aspx?sc_lang=en",
+          "label": "AZURE MEDIA SERVICES FOR SITECORE in Marketplace"
+        },
+        {
+          "url": "http://www.sequence.co.uk/blog/sitecore-hackathon-2015/",
+          "label": "Team Bazinga! enters Sitecore Hackathon"
+        },
+        {
+          "url": "http://www.sequence.co.uk/blog/sitecore-hackathon-2015-and-how-we-won/",
+          "label": "Sitecore Hackathon 2015 And How We Won"
+        }
+      ]
     },
     {
       "slug": "wls",
@@ -711,7 +738,7 @@
         {
           "name": "Richard S",
           "twitter": "https://twitter.com/rich_seal",
-          "linkedin": "http://www.linkedin.com/in/richardseal"
+          "linkedin": "https://www.linkedin.com/in/richardseal"
         },
         {
           "name": "Ben L",
@@ -829,7 +856,7 @@
         {
           "name": "Daniil R",
           "twitter": null,
-          "linkedin": "http://www.linkedin.com/pub/daniil-rashchupkin/38/9b7/a94"
+          "linkedin": "https://www.linkedin.com/pub/daniil-rashchupkin/38/9b7/a94"
         },
         {
           "name": "Alexey V",

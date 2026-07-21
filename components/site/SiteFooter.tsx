@@ -29,11 +29,8 @@ export function SiteFooter({ currentWinnersHref }: SiteFooterProps) {
             rel="noopener noreferrer"
             className="site-footer-link"
           >
-            GitHub org
+            GitHub
           </a>
-          <Link href="/about/" className="site-footer-link">
-            About
-          </Link>
           <Link href={currentWinnersHref} className="site-footer-link">
             Past winners
           </Link>

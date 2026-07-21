@@ -1,3 +1,4 @@
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -46,7 +47,7 @@ export const content2022: YearContent = {
           </p>
           <ul>
             <li>
-              <strong>Sitecore setup.</strong> The choice is yours as to how you
+              <Lead>Sitecore setup.</Lead>The choice is yours as to how you
               install Sitecore locally for the Hackathon. There is no
               requirement on whether you set up with Docker, SIF/SIA, Sifon,
               SIFless, SIM, or some other creative approach. We do require that
@@ -74,14 +75,14 @@ export const content2022: YearContent = {
           </p>
           <ul>
             <li>
-              <strong>Code.</strong> Notwithstanding the fact that value full
+              <Lead>Code.</Lead>Notwithstanding the fact that value full
               creativity in your submission, we are going to be judgy here. We
               are judges, after all. Once your code is pushed to GitHub, we look
               for the following with no exceptions: cleanliness of code, clear
               documentation, and adherence to Sitecore best practices (Helix).
             </li>
             <li>
-              <strong>Documentation.</strong> The documentation requirements are
+              <Lead>Documentation.</Lead>The documentation requirements are
               extremely important. If the judges are unable to get your
               Hackathon project running, then we cannot count it as complete.
               Push these to the GitHub repo readme: a short YouTube video (2-3

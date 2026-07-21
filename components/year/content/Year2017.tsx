@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -23,25 +24,25 @@ export const content2017: YearContent = {
       <div className="year-prose">
         <ul>
           <li>
-            <strong>Azure PaaS Module.</strong> Sitecore on Azure Web Apps opens
-            a whole world of potential. It is up to you to create a module that
+            <Lead>Azure PaaS Module.</Lead>Sitecore on Azure Web Apps opens a
+            whole world of potential. It is up to you to create a module that
             can help you and others in any way possible.
           </li>
           <li>
-            <strong>Sitecore Experience Accelerator.</strong> With its
-            components based architecture, SXA is the ideal candidate for a
-            module. Give your creativity a boost and try to develop a module
-            that can be used in conjunction with SXA.
+            <Lead>Sitecore Experience Accelerator.</Lead>With its components
+            based architecture, SXA is the ideal candidate for a module. Give
+            your creativity a boost and try to develop a module that can be used
+            in conjunction with SXA.
           </li>
           <li>
-            <strong>Habitat.</strong> If you are a Sitecore developer you must
-            have heard of Habitat. There are numerous ways Habitat can be used
-            and extended. Do you have an idea on missing functionality? This is
-            your moment to shine and share your Habitat module.
+            <Lead>Habitat.</Lead>If you are a Sitecore developer you must have
+            heard of Habitat. There are numerous ways Habitat can be used and
+            extended. Do you have an idea on missing functionality? This is your
+            moment to shine and share your Habitat module.
           </li>
           <li>
-            <strong>Data Exchange Framework.</strong> Sitecore has always been
-            used to integrate with various other systems. Now the Data Exchange
+            <Lead>Data Exchange Framework.</Lead>Sitecore has always been used
+            to integrate with various other systems. Now the Data Exchange
             Framework provides a framework that takes care of all the
             scaffolding and allows you to focus on the actual integration. Go
             wild and create an integration that helps you and others.

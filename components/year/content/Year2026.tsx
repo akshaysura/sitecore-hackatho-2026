@@ -1,3 +1,4 @@
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -25,7 +26,7 @@ export const content2026: YearContent = {
           of the requirements.
         </p>
         <p>
-          <strong>Code.</strong> Notwithstanding the fact that we value full
+          <Lead>Code.</Lead>Notwithstanding the fact that we value full
           creativity in your submission, we are going to be judgy here. We are
           judges, after all. Once your code is pushed to GitHub, we will look
           for the following with no exceptions:
@@ -36,7 +37,7 @@ export const content2026: YearContent = {
           <li>Adherence to Sitecore best practices (Helix)</li>
         </ul>
         <p>
-          <strong>Documentation.</strong> The documentation requirements are
+          <Lead>Documentation.</Lead>The documentation requirements are
           extremely important. If the judges are unable to get your Hackathon
           project running then we can&apos;t count it as complete. Here are
           items we expect to be included which must be pushed to the GitHub repo

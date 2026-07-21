@@ -60,6 +60,17 @@ export function YearPage({
 
       <YearStats year={year.year} submissionCount={year.submissionCount} />
 
+      {year.links.photos ? (
+        <a
+          className="year-photos-link"
+          href={year.links.photos}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Photos from the {year.year} Hackathon
+        </a>
+      ) : null}
+
       <TeamRoster teams={year.teams} />
 
       {hasWinners ? <WinnersLink year={year.year} /> : null}

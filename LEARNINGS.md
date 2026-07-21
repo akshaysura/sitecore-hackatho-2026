@@ -728,3 +728,64 @@ capability the schema always required, and doing it now against real data beats
 deferring to a regeneration with no date. Recorded so it does not later read as a
 vendoring-rule violation. If a future design-system regeneration reintroduces the
 string[] members prop, this change is on the list to reapply.
+
+### 2026-07-20 SWC drops the space after </strong> when the text node has an entity; use <Lead>
+
+Visual QA (Claude in Chrome) caught a defect invisible to every text-based check:
+on six pages a bold label was glued to the next word ("Team Admin/B.Added",
+"Documentation.The..."). Root cause: Next's SWC JSX compiler drops the leading
+whitespace of a text node that immediately follows </strong> WHEN that text node
+contains an HTML entity (&apos;). Same "Documentation. The..." text renders with a
+space on 2021/2022 ("cannot", no entity) and glued on 2023-2026 ("can't" ->
+&apos;). The space is present in source AND normal built markup inspection is
+unreliable, so this is only catchable by looking at the rendered page.
+The `{" "}` workaround does not survive: Prettier collapses an inline `{" "}` back
+to a plain space, which SWC then re-drops. The two tools fight.
+Fix: a structural component components/year/Lead.tsx that renders
+<strong>{children}</strong>{" "} and owns its trailing space, so the consuming
+prose is <Lead>Label.</Lead>Text with no bare </strong>-to-textnode boundary for
+SWC to collapse and no gap for Prettier to normalize. Zero apostrophes touched
+(the verbatim 2014 outlier is protected). Applied to the seven broken leads;
+verified in the browser that the space renders. The pattern should be used for
+every "<strong>Label.</strong> Text" lead-in going forward; the remaining plain
+<strong> leads work today only because their text carries no entity, so they are
+latent risk and are candidates to convert to <Lead>. Might belong in
+CODING-STANDARDS-FRONTEND.md as a required pattern.
+Status: proposed. Lesson: at least one rendered-page pass is mandatory before a
+release; text and markup checks cannot see a compiler whitespace collapse.
+
+### 2026-07-20 Lead is now the enforced pattern for bold lead-ins (sweep complete)
+
+Follow-up to the SWC whitespace defect: swept ALL 33 remaining
+"<strong>Label.</strong> Text" lead-ins across the year content modules to
+<Lead>. There is now zero bare <strong> in the content; every lead-in owns its
+trailing space through the component, so the </strong>-to-textnode boundary that
+SWC collapses cannot exist. The bug is extinct, not dormant: a future edit adding
+an apostrophe near a bold label can no longer reintroduce it. Verified the sweep
+changed prose in zero files (tags-stripped comparison, imports excluded) and left
+every &apos; untouched, then confirmed in the rendered browser on multiple pages
+and both contexts (<p> and <li>): 2014, 2016, 2017, 2020, 2023, 2024, 2025, 2026.
+Coding standard to promote into CODING-STANDARDS-FRONTEND.md: a bold lead-in label
+followed by descriptive text uses <Lead>Label.</Lead>Text, never
+<strong>Label.</strong> Text. Rationale in the prior entry (SWC drops the space
+after </strong> when the following text node holds an HTML entity; Prettier
+collapses the {" "} workaround; only removing the boundary fixes it). Inline
+<strong> emphasis mid-sentence is unaffected and stays <strong> (there were none
+in the content). A lint rule forbidding "<strong>...</strong> " lead-ins in
+content modules would make the standard self-enforcing.
+Status: proposed.
+
+### 2026-07-21 On the About page, judging criteria must trace to the published rules
+
+The About page asserted a seven-item judging framework that traced to a
+paraphrase introduced in conversation at project start, not to any source. This
+is the JotForm-class error (a conversational claim treated as fact) and About is
+where it is most dangerous, because it is the only content surface with no raw
+dump to diff against. The check that caught it: fetch the official-rules pages and
+compare. Reality: 2014 rules published four scored criteria; 2015+ rules say each
+panel uses its own criteria; modern requirements list what judges look for. Lesson,
+worth a line in the About/provenance discipline: any judging-criteria claim on the
+site must quote or clearly paraphrase the official rules or the year requirements,
+and where the event never published a fixed set, say so and mark the dimensions
+illustrative. Do not let a plausible framework survive because it sounds right.
+Status: proposed.

@@ -18,7 +18,7 @@ const STEPS: Step[] = [
   {
     num: "03",
     title: "Build and push",
-    body: "You've got 24 hours. Push your source to the Sitecore Hackathon GitHub org so the whole community can build on it.",
+    body: "You've got 24 hours. Push your source to the Sitecore Hackathon GitHub so the whole community can build on it.",
   },
 ];
 

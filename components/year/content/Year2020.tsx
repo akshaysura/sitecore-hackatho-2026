@@ -1,3 +1,4 @@
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -27,18 +28,18 @@ export const content2020: YearContent = {
       <div className="year-prose">
         <ul>
           <li>
-            <strong>Sitecore Meetup Website.</strong> In recent events the
-            Meetup.com site began charging for registering and hosting meetings,
-            along with other features that used to be free. Many of the Sitecore
-            User Groups rely on Meetup.
+            <Lead>Sitecore Meetup Website.</Lead>In recent events the Meetup.com
+            site began charging for registering and hosting meetings, along with
+            other features that used to be free. Many of the Sitecore User
+            Groups rely on Meetup.
           </li>
           <li>
-            <strong>Sitecore Marketplace Website.</strong> The Marketplace was
-            once the destination where popular modules were showcased to the
+            <Lead>Sitecore Marketplace Website.</Lead>The Marketplace was once
+            the destination where popular modules were showcased to the
             community. Consider the ways modules can be shared and installed.
           </li>
           <li>
-            <strong>Sitecore Hackathon Website.</strong> This idea is sooo meta.
+            <Lead>Sitecore Hackathon Website.</Lead>This idea is sooo meta.
             Several years have passed with the current version, and it is in
             need of a refresh.
           </li>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -129,7 +130,7 @@ export const content2014: YearContent = {
       <YearSection title="Modules submitted">
         <div className="year-prose">
           <p>
-            <strong>Grifter Ink.</strong> The people responsible for approving
+            <Lead>Grifter Ink.</Lead>The people responsible for approving
             Sitecore workflow items are often managers who do not spend their
             days in the Sitecore Content Editor, and they can be unfamiliar with
             everything it offers. The GrifterInk.SmartWorkflowEmail module lets
@@ -139,9 +140,9 @@ export const content2014: YearContent = {
             workflow command, with total customization by the author or admin.
           </p>
           <p>
-            <strong>Team Orange.</strong> Tools for visualizing content
-            dependencies within Sitecore, so that when you edit content you can
-            see which pages use it.{" "}
+            <Lead>Team Orange.</Lead>Tools for visualizing content dependencies
+            within Sitecore, so that when you edit content you can see which
+            pages use it.{" "}
             <a
               href="https://github.com/team-orange/sitecore-content-usage-tools"
               target="_blank"
@@ -152,16 +153,16 @@ export const content2014: YearContent = {
             .
           </p>
           <p>
-            <strong>Team Admin/B.</strong> Added an Add Item button to the
-            Sitecore Multilist field, so an author can create related content
-            without searching the content tree for the right location. When the
-            author clicks Add This, the module presents a control to enter an
-            item name and select an item type from a dropdown populated from
-            Insert Options. The new item is created in the field&apos;s data
-            source location and opened in a nested tab for further editing.
+            <Lead>Team Admin/B.</Lead>Added an Add Item button to the Sitecore
+            Multilist field, so an author can create related content without
+            searching the content tree for the right location. When the author
+            clicks Add This, the module presents a control to enter an item name
+            and select an item type from a dropdown populated from Insert
+            Options. The new item is created in the field&apos;s data source
+            location and opened in a nested tab for further editing.
           </p>
           <p>
-            <strong>Team Awesome.</strong> A chat application for use inside the
+            <Lead>Team Awesome.</Lead>A chat application for use inside the
             content editor, to help editors collaborate while they produce
             content. It broadcasts messages between editors in a SPEAK
             application using SignalR, and opens from an icon in the tray. When
@@ -169,27 +170,27 @@ export const content2014: YearContent = {
             message in the content editor even when the app is not running.
           </p>
           <p>
-            <strong>The Dream Corps.</strong> Our entry was an attempt at a
-            feature several clients have asked for over the years: letting
-            content editors download a spreadsheet of Sitecore items in CSV
-            format, edit them as a group, and upload them back to Sitecore. The
-            proof of concept lets an editor select a set of items from a
-            specific template, choose the fields to download, and download all
-            items under /sitecore/content of that template type to CSV. The file
-            can then be edited and uploaded back to update the items. The
-            concept was to let users upload an entire site of content via CSV,
-            which could speed up work like content entry where clients often
-            already have their data in spreadsheets.
+            <Lead>The Dream Corps.</Lead>Our entry was an attempt at a feature
+            several clients have asked for over the years: letting content
+            editors download a spreadsheet of Sitecore items in CSV format, edit
+            them as a group, and upload them back to Sitecore. The proof of
+            concept lets an editor select a set of items from a specific
+            template, choose the fields to download, and download all items
+            under /sitecore/content of that template type to CSV. The file can
+            then be edited and uploaded back to update the items. The concept
+            was to let users upload an entire site of content via CSV, which
+            could speed up work like content entry where clients often already
+            have their data in spreadsheets.
           </p>
           <p>
-            <strong>Team General Direction.</strong> The concept is to let
-            workflows notify editors in real time. The notifications appear
-            within Sitecore or as a tray notification on the Windows desktop. To
-            do this we built a workflow action, a Sitecore application, and a
-            WPF tray notification app.
+            <Lead>Team General Direction.</Lead>The concept is to let workflows
+            notify editors in real time. The notifications appear within
+            Sitecore or as a tray notification on the Windows desktop. To do
+            this we built a workflow action, a Sitecore application, and a WPF
+            tray notification app.
           </p>
           <p>
-            <strong>Team Heisenberg.</strong> Workflow improvements: a SPEAK
+            <Lead>Team Heisenberg.</Lead>Workflow improvements: a SPEAK
             application that maps items to users based on the last person to
             move the item through workflow within a time frame. A custom search
             view on the Bucket Pane shows the user workflow history for each
@@ -210,26 +211,33 @@ export const content2014: YearContent = {
             .
           </p>
           <p>
-            <strong>Uniques.</strong> The module gives content authors the
-            ability to view many different types of references on an item in the
-            Content Editor. Through simple providers and configuration it is
-            highly extendable.{" "}
+            <Lead>Uniques.</Lead>The module gives content authors the ability to
+            view many different types of references on an item in the Content
+            Editor. Through simple providers and configuration it is highly
+            extendable.{" "}
             <a
               href="https://github.com/unic/SitecoreReferenception"
               target="_blank"
               rel="noopener noreferrer"
             >
               GitHub project
+            </a>{" "}
+            and{" "}
+            <a
+              href="http://marketplace.sitecore.net/en/Modules/Referenception.aspx"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Sitecore Marketplace
             </a>
             .
           </p>
           <p>
-            <strong>3PT.</strong> Sitecore Super Search and Replace: our entry
-            lets content editors run an advanced search for content items and
-            export them in XML format to be edited en masse in tools like
-            Microsoft Excel, then re-imported into Sitecore. We plan to extend
-            this so advanced find and replace works directly within the Sitecore
-            client.
+            <Lead>3PT.</Lead>Sitecore Super Search and Replace: our entry lets
+            content editors run an advanced search for content items and export
+            them in XML format to be edited en masse in tools like Microsoft
+            Excel, then re-imported into Sitecore. We plan to extend this so
+            advanced find and replace works directly within the Sitecore client.
           </p>
         </div>
       </YearSection>

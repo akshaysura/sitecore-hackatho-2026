@@ -1,3 +1,4 @@
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -78,7 +79,7 @@ export const content2021: YearContent = {
             any of the requirements.
           </p>
           <p>
-            <strong>The module.</strong> Since installing your module should be
+            <Lead>The module.</Lead>Since installing your module should be
             simple, we recommend one of these approaches:
           </p>
           <ul>
@@ -95,7 +96,7 @@ export const content2021: YearContent = {
             </li>
           </ul>
           <p>
-            <strong>Code.</strong> Notwithstanding the fact that value full
+            <Lead>Code.</Lead>Notwithstanding the fact that value full
             creativity in your submission, we are going to be judgy here. We are
             judges, after all. Once your code is pushed to GitHub, we will look
             for the following, with no exceptions:
@@ -106,7 +107,7 @@ export const content2021: YearContent = {
             <li>Adherence to Sitecore best practices (Helix).</li>
           </ul>
           <p>
-            <strong>Documentation.</strong> The documentation requirements are
+            <Lead>Documentation.</Lead>The documentation requirements are
             extremely important. If the judges cannot get your Hackathon project
             running, we cannot count it as complete. Here is what we expect,
             pushed to the GitHub repo in the readme:

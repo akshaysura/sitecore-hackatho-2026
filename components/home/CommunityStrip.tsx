@@ -18,7 +18,7 @@ export function CommunityStrip({ aboutHref }: CommunityStripProps) {
             By the community, for the community.
           </span>{" "}
           The Sitecore Hackathon is organized, judged, and built by Sitecore
-          developers around the world. Not by Sitecore, the company.{" "}
+          developers around the world.{" "}
           <Link href={aboutHref} className="home-community-link">
             Read the brief &#8594;
           </Link>

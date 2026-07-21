@@ -996,3 +996,127 @@ for member socials) pending the TeamCard design review.
 Notes: gates green (typecheck, ESLint 0 errors, Prettier, next build). Data
 migration preserved descriptions and key order; a helper that git-checkouts the
 data files reverted submissionCount twice mid-run (see LEARNINGS).
+
+### 2026-07-20 Phase A tail + Phase B: deferred restores, member socials, photos
+
+Done: closed out the recovery. Phase A tail (all char-for-char vs live):
+2014 Sitecore Marketplace link restored on the Uniques write-up; 2016 Habitat
+clause restored from live (it was absent from the raw dump, a scrape-era loss),
+wiki link on "Sitecore Habitat", the dead old-site zip deliberately not restored.
+New Team.descriptionLinks field ({url,label}[], sparse) carries the five 2015
+winner-writeup links: Uniques (2), Bazinga (3), rendered after the description.
+A sixth dropped link surfaced, Uniques' PackMan YouTube video, recovered into
+Uniques.videoUrls.
+Phase B: TeamCard evolved (authorized upstream edit) so members is now
+{name,twitter?,linkedin?}[]; renders name plus small LinkedIn/Twitter icon links
+where a social exists, name only where none. Tokenized (var(--fs-small), --space
+tokens; SVG geometry stays unitless), icons keyboard-reachable with app-layer
+focus-visible, external links secured, aria-labels carry member name and platform.
+index.d.ts gives TeamCard an explicit typed signature. Verified in the build:
+2017 "Jon U" renders both icon links with correct hrefs and aria-labels; 2021
+members with no socials render name only. Finding 2: a "Photos from the {year}
+Hackathon" external link renders for the eight years with links.photos (2019-2026),
+placed after the year stats.
+Left: nothing outstanding for the recovery. Gates green (typecheck, ESLint 0
+errors, Prettier, next build).
+Notes: descriptionLinks kept the fix proportionate; description stays a plain
+string, no rich-HTML or markdown surface for five records.
+
+### 2026-07-20 TeamCard pre-render checks: one-social + malformed social scan
+
+Done: the two checks before carrying TeamCard across all 817 teams.
+(1) One-social members render exactly one icon: verified in the build, Martin D
+(2016, Twitter only) shows one Twitter icon, Nicole D (2017, LinkedIn only) shows
+one LinkedIn icon. The two conditionals are independent, the middle case the Jon U
+sample skipped is correct.
+(2) Malformed social scan across all 2057 member records (1778 non-null social
+values): NO 404-class values (no bare handles, empty strings, whitespace, or
+relative paths), so href={m.twitter} is safe from the relative-link bug. Found 40
+values using http:// instead of https:// (all twitter.com/linkedin.com, absolute so
+they worked, but the flagged scheme). Normalized all 40 to https in the data,
+scheme only, paths preserved byte-for-byte (the paths already came from live; both
+domains enforce https). Re-scan clean: every non-null social is now a well-formed
+absolute https URL. Verified the change touched only the scheme (0 descriptions
+changed, videoUrls/submissionCount/descriptionLinks all intact).
+Left: nothing. TeamCard is cleared to render across all teams. Phase A and Phase B
+are closed. Gates green (typecheck, ESLint 0 errors, Prettier, next build).
+
+### 2026-07-20 Visual QA pass (Chrome) + SWC whitespace fix
+
+Done: first actual rendered-page QA of the new site (Claude in Chrome), desktop
+1280 and mobile 320. Home (hero, tokenized terminal, stats), header dropdown
+(click/Escape, all editions, 2020/2014 Teams-only), mobile hamburger (opens,
+holds nav, Escape closes), 2017 (92-team grid, member social icons with one-social
+and name-only degradation, Submitted stat, two-video writeups), 2019 (97-team grid
+holds, photos link), 2014 (ranked prose, score discrepancy), winners AwardRows +
+numbering, FAQ accordion expand/collapse, focus rings on Tab. All render and behave
+correctly.
+One defect found and fixed: a bold label glued to the next word on six pages
+("Team Admin/B.Added" 2014, "Customer Demo Site.Showcase" 2016, "Documentation.The"
+2023-2026). SWC drops the space after </strong> when the following text node holds
+an &apos; entity; Prettier collapses the {" "} workaround. Fixed structurally with a
+new components/year/Lead.tsx label component that owns its trailing space, so there
+is no </strong>-to-textnode boundary. Zero apostrophes changed (the verbatim 2014
+outlier untouched). Verified in the browser that all seven now render the space.
+Left: optional follow-up, convert the remaining plain <strong> lead-ins to <Lead>
+so a future apostrophe edit cannot reintroduce the bug (they are fine today). Gates
+green (typecheck, ESLint 0 errors, Prettier, next build).
+
+### 2026-07-20 Sweep: all bold lead-ins converted to <Lead>
+
+Done: converted all 33 remaining <strong>Label.</strong> lead-ins across the year
+content modules to <Lead>, extending the fix for the SWC post-</strong> whitespace
+collapse from the 7 broken instances to every lead-in. Zero <strong> lead-ins
+remain in content. The sweep was mechanical (wrapper swap only): verified prose
+byte-identical in every file (tags-stripped, imports excluded) and every &apos;
+preserved, then verified in the rendered browser on 2014, 2016, 2017, 2020, and
+2023-2026 that each lead label renders its space, in both <p> and <li> contexts.
+The bug class is now structurally impossible in content: no lead-in has a bare
+</strong>-to-textnode boundary for SWC to collapse or Prettier to fight.
+Left: nothing. <Lead> is the go-forward pattern (LEARNINGS proposes it as a coding
+standard, ideally lint-enforced). Gates green (typecheck, ESLint 0 errors,
+Prettier, next build).
+
+### 2026-07-20 About page: built from the design, checked against stated facts
+
+Done: ported the ABOUT structure from the design (intro, community-not-corporate
+Alert, "The brief" four Stats, "How we judge" dimensions, organizer block, phase-
+aware CTA) into app/about/page.tsx + app/about.css, replacing the stub. This is
+the one net-new content surface with no live source and no raw dump, so every
+factual claim traces to CLAUDE.md, the data, or a developer-provided answer; any
+claim tracing to neither was cut, not shipped. Decisions taken with the developer:
+judges grid omitted (data is names-only, current edition has no panel) and the
+"volunteer community judges" sentence kept; judging described as dimensions the
+panel weighs, not a false canonical numbered set; fourth brief stat is 817 total
+teams (sum of every roster, computed); organizer block states only that Akshay
+Sura created and organizes it, no invented title/company/year/photo, with an
+initials monogram flagged as where a real photo goes. The design's two reintroduced
+errors were corrected: theme "at kickoff" -> "about an hour before the clock
+starts"; the organizer bio's "one focused weekend" was not ported at all (the bio
+is the minimal verified version; 24 hours is stated in the intro and brief).
+Verified in the rendered browser at desktop; the 320px capture would not reflow in
+the tool this session, but the responsive CSS mirrors the patterns verified at
+320px on the home page. Gates green (typecheck, ESLint 0 errors, Prettier, next
+build, no dashes, no banned vocabulary).
+Left: developer to add, if wanted, a verified organizer photo and any verified bio
+detail; the judges grid stays omitted unless a named set with real fields is
+provided.
+
+### 2026-07-21 About judging section re-sourced to the official rules
+
+Done: the seven judging "dimensions" on About traced to a conversational
+paraphrase from the project's start, not to anything published, a JotForm-class
+error on the one page with no raw dump to catch it. Checked them against the four
+official-rules pages (fetched live and cached) and the year requirements. Finding:
+the event never published a single fixed set. 2014's official rules scored entries
+on exactly four criteria (Quality of Code, Creativity, Performance, Ease of Install
+and Configuration, with points). From 2015 the rules state each judging panel uses
+its own criteria. The modern year requirements list what judges look for:
+cleanliness of code, clear documentation, adherence to Sitecore best practices
+(Helix). Re-sourced the section to those published words: dropped "usefulness"
+(published nowhere) and "presentation" (a required deliverable, the video, not a
+stated judging criterion); kept the six that trace (code quality, creativity,
+performance, ease of installation, documentation, Sitecore best practices);
+rewrote the intro to state the real history (four scored criteria in the first
+year, own-criteria per panel from 2015) and to frame the dimensions as
+illustrative, not a fixed checklist. Verified rendered. Gates green.

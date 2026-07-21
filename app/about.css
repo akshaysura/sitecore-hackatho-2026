@@ -1,0 +1,279 @@
+.about-page {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-8) var(--shell-gutter) var(--space-9);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+/* ---------------- Header ---------------- */
+.about-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 68ch;
+}
+
+.about-title {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h1);
+  letter-spacing: var(--ls-tight);
+  color: var(--text-strong);
+  margin: 0;
+  max-width: 20ch;
+}
+
+.about-intro {
+  font-family: var(--font-body);
+  font-size: var(--fs-lead);
+  line-height: 1.6;
+  color: var(--text-body);
+  margin: 0;
+}
+
+.about-alert {
+  max-width: 72ch;
+}
+
+/* ---------------- Sections ---------------- */
+.about-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.about-h2 {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h2);
+  letter-spacing: var(--ls-tight);
+  color: var(--text-strong);
+  margin: 0;
+}
+
+.about-section-intro {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+  max-width: 64ch;
+}
+
+/* ---------------- The brief (stats) ---------------- */
+.about-brief-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-5);
+  margin-top: var(--space-2);
+}
+
+.about-stat-cell {
+  border-top: var(--border-thick) solid var(--brand);
+  padding-top: var(--space-4);
+}
+
+/* ---------------- How we judge (dimensions) ---------------- */
+.about-judging {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-2);
+}
+
+.about-judging-card {
+  background: var(--surface-card);
+  border: var(--border-hairline) solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.about-judging-name {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-h4);
+  color: var(--text-strong);
+}
+
+.about-judging-note {
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.about-judges-note {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+  max-width: 64ch;
+}
+
+/* ---------------- Who runs it (organizer) ---------------- */
+.about-organizer {
+  display: flex;
+  gap: var(--space-5);
+  align-items: flex-start;
+  background: var(--surface-subtle);
+  border: var(--border-hairline) solid var(--border-subtle);
+  border-left: var(--border-thick) solid var(--brand);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+/* Initials monogram, not a photo. A real photo goes here once provided. */
+.about-organizer-avatar {
+  width: var(--space-9);
+  height: var(--space-9);
+  border-radius: var(--radius-circle);
+  flex-shrink: 0;
+  background: var(--brand);
+  color: var(--text-on-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h3);
+}
+
+.about-organizer-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.about-organizer-name {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h3);
+  color: var(--text-strong);
+}
+
+.about-organizer-role {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-caption);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.about-organizer-bio {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+  max-width: 62ch;
+}
+
+/* ---------------- CTA band ---------------- */
+.about-cta-band {
+  background: var(--surface-ink);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-7);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.about-cta-title {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-black);
+  font-size: var(--fs-h2);
+  margin: 0 0 var(--space-2);
+}
+
+.about-cta-sub {
+  font-family: var(--font-body);
+  font-size: var(--fs-lead);
+  color: var(--gray-300);
+  margin: 0;
+  max-width: 52ch;
+}
+
+.about-cta-actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+/* CTA links styled as buttons, never a <button> for navigation. */
+.about-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-body);
+  line-height: 1;
+  letter-spacing: var(--ls-tight);
+  border-radius: var(--radius-pill);
+  padding: var(--space-4) var(--space-6);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background var(--dur-fast) var(--ease-standard),
+    transform var(--dur-fast) var(--ease-standard);
+}
+
+.about-cta:hover {
+  transform: translateY(-1px);
+}
+
+.about-cta:focus-visible {
+  outline: var(--border-thick) solid var(--white);
+  outline-offset: 3px;
+}
+
+.about-cta-primary {
+  background: var(--brand);
+  color: var(--text-on-brand);
+  border: var(--border-thick) solid var(--brand);
+}
+
+.about-cta-primary:hover {
+  background: var(--brand-hover);
+  border-color: var(--brand-hover);
+}
+
+.about-cta-ghost {
+  background: transparent;
+  color: var(--white);
+  border: var(--border-thick) solid
+    color-mix(in srgb, var(--white) 40%, transparent);
+}
+
+.about-cta-ghost:hover {
+  background: color-mix(in srgb, var(--white) 12%, transparent);
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 720px) {
+  .about-brief-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .about-organizer {
+    flex-direction: column;
+  }
+  .about-cta-band {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

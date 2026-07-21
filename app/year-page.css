@@ -310,6 +310,59 @@
   color: var(--link-hover);
 }
 
+.year-writeup-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  align-self: flex-start;
+}
+
+.year-writeup-links a {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  color: var(--link);
+  text-decoration: none;
+}
+
+.year-writeup-links a:hover {
+  color: var(--link-hover);
+}
+
+/* Member social icons inside the vendored TeamCard. Focus-visible cannot live in
+   the component's inline styles, so it is defined here at the app layer. */
+.team-member-social {
+  color: var(--link);
+  display: inline-flex;
+  line-height: 0;
+}
+
+.team-member-social:hover {
+  color: var(--link-hover);
+}
+
+.team-member-social:focus-visible {
+  outline: var(--border-thick) solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.year-photos-link {
+  align-self: center;
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  color: var(--link);
+  text-decoration: none;
+}
+
+.year-photos-link:hover {
+  color: var(--link-hover);
+}
+
 /* ---------------- Winners link ---------------- */
 .year-winners-link {
   display: inline-flex;
@@ -335,6 +388,8 @@
 .year-prose a:focus-visible,
 .year-judge-name a:focus-visible,
 .year-writeup-video:focus-visible,
+.year-writeup-links a:focus-visible,
+.year-photos-link:focus-visible,
 .year-winners-link:focus-visible {
   outline: var(--border-thick) solid var(--focus-ring);
   outline-offset: 2px;

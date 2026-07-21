@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -23,19 +24,19 @@ export const content2016: YearContent = {
       <div className="year-prose">
         <ul>
           <li>
-            <strong>New Habitat Feature.</strong> Create a new feature module
-            for the Habitat website exhibiting a clearly defined business
-            objective. The feature must have visible renderings on the public
-            facing website and can optionally extend the Sitecore editing
-            interfaces. Your feature must use the Habitat website to showcase
-            the feature and use the marketing features and Sitecore xDB. Your
-            video presentation must include a brief description of the business
-            objective and use case, followed by an introduction to the actual
-            implementation and functionality.
+            <Lead>New Habitat Feature.</Lead>Create a new feature module for the
+            Habitat website exhibiting a clearly defined business objective. The
+            feature must have visible renderings on the public facing website
+            and can optionally extend the Sitecore editing interfaces. Your
+            feature must use the Habitat website to showcase the feature and use
+            the marketing features and Sitecore xDB. Your video presentation
+            must include a brief description of the business objective and use
+            case, followed by an introduction to the actual implementation and
+            functionality.
           </li>
           <li>
-            <strong>3rd Party System Integration.</strong> Create an integration
-            to a 3rd party system in the Habitat example site. The solution can
+            <Lead>3rd Party System Integration.</Lead>Create an integration to a
+            3rd party system in the Habitat example site. The solution can
             contain one or more new modules or can extend or customize the
             existing Habitat modules. During your video presentation, please
             introduce the 3rd party system including the purpose and use case of
@@ -43,16 +44,15 @@ export const content2016: YearContent = {
             implementation and functionality.
           </li>
           <li>
-            <strong>Customer Demo Site.</strong> Showcase a customized customer
-            demo site built on Habitat. A customer wants to hire you or your
-            company to build their new Sitecore website, but they want you to
-            prove your qualifications by building a POC of their new website and
-            do a demo on it using the personalization features of Sitecore. The
-            POC must be based on the Habitat example site. The video
-            presentation should be an introduction to the company you are
-            demoing for and their requirements, followed by the actual demo you
-            would do in front of the customer&apos;s marketing director and
-            team.
+            <Lead>Customer Demo Site.</Lead>Showcase a customized customer demo
+            site built on Habitat. A customer wants to hire you or your company
+            to build their new Sitecore website, but they want you to prove your
+            qualifications by building a POC of their new website and do a demo
+            on it using the personalization features of Sitecore. The POC must
+            be based on the Habitat example site. The video presentation should
+            be an introduction to the company you are demoing for and their
+            requirements, followed by the actual demo you would do in front of
+            the customer&apos;s marketing director and team.
           </li>
         </ul>
       </div>
@@ -75,7 +75,15 @@ export const content2016: YearContent = {
             >
               Sitecore 8.1 rev. 151207 (Update-1)
             </a>{" "}
-            running on Habitat 1.0.0.319.
+            running on Habitat 1.0.0.319. Click here for more info on{" "}
+            <a
+              href="https://github.com/Sitecore/habitat/wiki"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Sitecore Habitat
+            </a>
+            .
           </li>
           <li>A Sitecore 8.1 module install package.</li>
           <li>

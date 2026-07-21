@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Lead } from "../Lead";
 import { YearSection } from "../YearSection";
 import type { YearContent } from "../YearContent";
 
@@ -28,20 +29,20 @@ export const content2015: YearContent = {
         </p>
         <ul>
           <li>
-            <strong>Best Sitecore Integration Module.</strong> Integration is
-            key, and the whole world is open and ready to be integrated. Get
-            creative and integrate with services, programs, devices, or
-            combinations. Let Sitecore work together with anything non Sitecore
-            and create something beyond your imagination.
+            <Lead>Best Sitecore Integration Module.</Lead>Integration is key,
+            and the whole world is open and ready to be integrated. Get creative
+            and integrate with services, programs, devices, or combinations. Let
+            Sitecore work together with anything non Sitecore and create
+            something beyond your imagination.
           </li>
           <li>
-            <strong>Best Business User Experience Module.</strong> Why not help
-            our beloved business users with a better experience? Help your
-            content editor, workflow manager, or marketer do an even better job.
-            This is your moment to shine and make their life a bit easier.
+            <Lead>Best Business User Experience Module.</Lead>Why not help our
+            beloved business users with a better experience? Help your content
+            editor, workflow manager, or marketer do an even better job. This is
+            your moment to shine and make their life a bit easier.
           </li>
           <li>
-            <strong>Best Development Experience Module.</strong> Developers,
+            <Lead>Best Development Experience Module.</Lead>Developers,
             developers, developers. It is all about developers. As a developer
             you can never have enough tools or accelerator kits to make your
             work easier. Create anything that will help you. This is your
