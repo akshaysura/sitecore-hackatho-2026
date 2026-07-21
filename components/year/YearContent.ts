@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 // The per-year content contract. The shared <YearPage> owns structure and order;
 // each year fills these prose slots. Every slot except intro is authored with
 // the <YearSection> building block so the section heading and spacing stay
-// uniform across all thirteen editions. Optional slots render nothing when a
+// uniform across all editions. Optional slots render nothing when a
 // year does not have them (CLAUDE.md: absence is a real value, not a gap).
 export type YearContent = {
   /** Eyebrow badge, e.g. "March 2017" or "January 2014". */

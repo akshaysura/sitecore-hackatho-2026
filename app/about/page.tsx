@@ -1,7 +1,13 @@
 import "../about.css";
 import Link from "next/link";
 import { Alert, Badge, Stat } from "@/components/design-system";
-import { hasWinners, winnersHref, yearHref } from "@/lib/content";
+import {
+  editionScale,
+  hasWinners,
+  listYearNumbers,
+  winnersHref,
+  yearHref,
+} from "@/lib/content";
 import { getSite } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -11,16 +17,6 @@ export const metadata = pageMetadata({
     "The Sitecore Hackathon is a free, annual, 24-hour online competition, created and organized by Akshay Sura and judged by volunteer community members. It is independent and not run by Sitecore, the company.",
   path: "/about/",
 });
-
-// The brief: four stats, every value traced. 24 hours and max 3 per team are
-// CLAUDE.md facts; 13 editions (2014 to 2026) is CLAUDE.md; 817 is the sum of
-// every roster in data/years, computed, not stored.
-const briefStats = [
-  { value: "24", label: "Hours", sub: "one shared window" },
-  { value: "3", label: "Per team", sub: "developers, max" },
-  { value: "13", label: "Editions", sub: "since 2014" },
-  { value: "817", label: "Teams", sub: "across every edition" },
-];
 
 // How we judge: illustrative dimensions traced to the event's own published
 // words, never asserted as a fixed framework. The official rules set out a
@@ -58,6 +54,35 @@ const judgingDimensions = [
 
 export default function AboutPage() {
   const { phase, currentYear } = getSite();
+
+  // Every edition with its team count, computed from the same roster data the
+  // year pages use (editionScale(year).teamCount is teams.length). Oldest first,
+  // so the table reads as the event's history. listYearNumbers drives the count,
+  // so the lead line and the table both self-update if a year is ever added.
+  const editions = listYearNumbers().map((year) => ({
+    year,
+    href: yearHref(year),
+    teams: editionScale(year).teamCount,
+  }));
+  const editionCount = editions.length;
+  const totalTeams = editions.reduce((sum, edition) => sum + edition.teams, 0);
+
+  // The brief's four stats. 24 hours and max 3 per team are event constants
+  // (CLAUDE.md), the same for every edition and not derivable from a roster.
+  // Editions and total teams ARE derived: the edition count and team total read
+  // from the same computed source as the "By the numbers" table below, so the
+  // whole page has one source of truth for both and they cannot disagree.
+  const briefStats = [
+    { value: "24", label: "Hours", sub: "one shared window" },
+    { value: "3", label: "Per team", sub: "developers, max" },
+    { value: String(editionCount), label: "Editions", sub: "since 2014" },
+    {
+      value: String(totalTeams),
+      label: "Teams",
+      sub: "across every edition",
+    },
+  ];
+
   const isPre = phase === "pre";
   const ctaHref = isPre
     ? yearHref(currentYear)
@@ -133,6 +158,32 @@ export default function AboutPage() {
           They are Sitecore developers who give their time so every team gets a
           fair, thorough read.
         </p>
+      </section>
+
+      <section className="about-section">
+        <h2 className="about-h2">By the numbers</h2>
+        <p className="about-section-intro">
+          More than a decade in, {editionCount} editions have run. Every one is
+          here, with the number of teams that took part.
+        </p>
+        <table className="about-numbers-table">
+          <thead>
+            <tr>
+              <th scope="col">Year</th>
+              <th scope="col">Teams</th>
+            </tr>
+          </thead>
+          <tbody>
+            {editions.map((edition) => (
+              <tr key={edition.year}>
+                <th scope="row">
+                  <Link href={edition.href}>{edition.year}</Link>
+                </th>
+                <td>{edition.teams}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </section>
 
       <section className="about-section">

@@ -1295,3 +1295,86 @@ not zero.
 
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no dashes, no banned vocabulary.
+
+### 2026-07-21 About page: "By the numbers" edition table, fully computed
+
+Added a "By the numbers" section to the About page, between "How we judge" and
+"Who runs it". Nothing hand-typed: every figure traces to the year data at build
+time. listYearNumbers() drives the edition set, editionScale(year).teamCount (the
+same source YearStats uses, teams.length) gives each count, and yearHref(year)
+links each year (the 2014 outlier resolves to /first-ever-sitecore-hackathon/).
+The lead line's edition count is listYearNumbers().length, so the count and the
+table both self-update if a future year is added; framed to match "more than a
+decade" ("More than a decade in, 13 editions have run.").
+
+Table is Year | Teams, one row per edition, oldest first so it reads as the
+event's history and growth arc. Year is a linked row header; the count renders in
+the mono face like the other computed figures. Styling is new .about-numbers-table
+classes in about.css, tokens only (brand-red header rule, hairline row borders,
+--link year links, hover and focus-visible states), responsive via max-width.
+
+Verified in the browser and confirmed the counts match the year pages: 2014=11,
+2015=36, 2019=97 (the peak), 2024=42, and the full column (2016=48, 2017=92,
+2018=74, 2020=82, 2021=95, 2022=64, 2023=91, 2025=52, 2026=33). Totals are
+consistent with the existing brief stats (13 editions, 817 teams).
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes, sentence case
+heading, no emoji.
+
+### 2026-07-21 About brief stats wired to the computed source; hand-typed-number sweep
+
+The brief's two derivable stat cells no longer hold string literals. Editions is
+String(listYearNumbers().length) and Teams is the sum of editionScale(year).teamCount
+across all years, both read from the same computed source as the "By the numbers"
+table, so the whole About page has one source of truth for edition count and total
+teams and they cannot disagree. Deleted the old comment that called 817 "computed"
+when it was a literal, the dangerous kind of false that tells a reader not to check
+a hand-typed number. The remaining two brief literals (24 hours, 3 per team) are
+event constants, the same for every edition and not derivable from a roster, so
+they stay. Proven, not coincidental: no 13/817 literal remains in the source, and
+the build still renders 13 and 817 from the computed path. Verified in the browser.
+
+Sweep of the rest of the site for hardcoded numbers that should be computed:
+
+- Real finding, NOT fixed pending review: app/first-ever-sitecore-hackathon/page.tsx
+  hardcodes "the 11 teams" in its metadata description. Derivable as
+  editionScale(2014).teamCount. Every other year page computes this via
+  generateMetadata in app/[slug]/page.tsx; the 2014 outlier has a static metadata
+  export with the count typed by hand.
+- Minor, comment-only: four files carry "thirteen editions"/"all thirteen" in code
+  comments (ParticipationFaqs, YearContent, YearPage, YearSection). Not rendered;
+  would go stale if a 14th year were added, but no user-facing wrong number.
+- Confirmed already computed (no action): year-page metadata team/country counts
+  (generateMetadata), the home StatsBand team/country counts, and YearStats.
+- Legitimate constants (correctly literal): 24 hours and max 3 per team (event
+  rules, CLAUDE.md), and "Must be 21 years or older" in verbatim year prose.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes.
+
+### 2026-07-21 Last hand-typed count computed; property held: zero hand-typed counts on the site
+
+Wired the 2014 outlier's metadata count to editionScale(2014).teamCount, the same
+computed source every other edition uses. Kept it teams-only: 2014 captured no
+countries, so there is no country clause, no "from 0 countries", no empty fragment.
+Verified the built description reads "the first ever Sitecore Hackathon, held in
+January 2014: the 11 teams, the ranked results, and the modules they built in one
+24-hour window", the 11 computed, reads naturally.
+
+Also changed the four "thirteen editions" / "all thirteen" code comments
+(ParticipationFaqs, YearContent, YearPage, YearSection) to "all editions" /
+"every edition", one word each, no restructure, so a comment does not assert a
+number that goes stale when 2027 exists. Comments are not rendered, so this is
+hygiene, not a data fix.
+
+Property confirmed for deploy: no rendered hand-typed derivable count remains on
+the site. Every team, country, and edition count derives from the year data at
+build time. The only rendered numeric literals left are the two event constants,
+24 hours and max 3 per team, which are the same for every edition and not
+derivable from a roster, plus "Must be 21 years or older" in verbatim year prose
+(a contest rule, provenance-checked, not a count). Design-system Stat.js carries
+"97 teams"/"25+ countries" in a JSDoc example only, not rendered.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes.

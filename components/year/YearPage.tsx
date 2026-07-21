@@ -18,7 +18,7 @@ type YearPageProps = {
   hasWinners: boolean;
 };
 
-// The single place structure is decided. Thirteen editions fill the content
+// The single place structure is decided. All editions fill the content
 // slots; the order and every data-driven section live here so the pages cannot
 // drift. Order: header, event details, registration, winners/photos actions,
 // what-to-build, judges, stats, roster (id="teams"), ranked results,

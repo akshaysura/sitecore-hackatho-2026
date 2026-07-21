@@ -117,6 +117,64 @@
   max-width: 64ch;
 }
 
+/* ---------------- By the numbers (edition table) ---------------- */
+.about-numbers-table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 32rem;
+  margin-top: var(--space-2);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+}
+
+.about-numbers-table th,
+.about-numbers-table td {
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: var(--border-hairline) solid var(--border-subtle);
+}
+
+.about-numbers-table thead th {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-caption);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: var(--border-thick) solid var(--brand);
+}
+
+/* Year is a row header; the team count reads in the mono face like the other
+   computed figures on the site. */
+.about-numbers-table tbody th {
+  font-weight: var(--fw-bold);
+}
+
+.about-numbers-table tbody td {
+  font-family: var(--font-mono);
+  color: var(--text-strong);
+}
+
+.about-numbers-table tbody tr:hover {
+  background: var(--surface-subtle);
+}
+
+.about-numbers-table a {
+  color: var(--link);
+  text-decoration: none;
+  font-weight: var(--fw-bold);
+}
+
+.about-numbers-table a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+.about-numbers-table a:focus-visible {
+  outline: var(--border-thick) solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
 /* ---------------- Who runs it (organizer) ---------------- */
 .about-organizer {
   display: flex;

@@ -8,7 +8,7 @@ type YearSectionProps = {
 };
 
 // The one section wrapper every year-page block uses, so heading style and
-// spacing stay identical across all thirteen editions.
+// spacing stay identical across all editions.
 export function YearSection({
   title,
   id,

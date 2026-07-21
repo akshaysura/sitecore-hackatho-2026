@@ -7,7 +7,7 @@ import { YearSection } from "@/components/year/YearSection";
 // window), not a live registration, so they read correctly on every edition's
 // page, archived or current. Shared by every year page and by the current
 // edition's winners page. A year with its own FAQ content would override this
-// via content.faqs; none does today, so all thirteen use this set.
+// via content.faqs; none does today, so all editions use this set.
 export const PARTICIPATION_FAQS: ReactNode = (
   <YearSection title="FAQs">
     <Accordion>
