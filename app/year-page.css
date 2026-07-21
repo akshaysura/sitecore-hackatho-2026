@@ -350,38 +350,63 @@
   border-radius: var(--radius-sm);
 }
 
-.year-photos-link {
-  align-self: center;
-  font-family: var(--font-brand);
-  font-weight: var(--fw-bold);
-  font-size: var(--fs-small);
-  color: var(--link);
-  text-decoration: none;
+/* ---------------- Header actions (winners / photos) ---------------- */
+/* Paired buttons under the year header and above the roster. The group hugs the
+   left rather than stretching, and wraps to a second row on narrow widths. Both
+   buttons mirror the design system's Button primary/secondary look via tokens:
+   winners is the primary filled destination, photos the secondary outline. */
+.year-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-self: flex-start;
 }
 
-.year-photos-link:hover {
-  color: var(--link-hover);
-}
-
-/* ---------------- Winners link ---------------- */
-.year-winners-link {
+.year-action {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  align-self: flex-start;
   font-family: var(--font-brand);
   font-weight: var(--fw-bold);
   font-size: var(--fs-body);
-  color: var(--text-on-brand);
-  background: var(--brand);
+  border: var(--border-thick) solid transparent;
   border-radius: var(--radius-pill);
   padding: var(--space-3) var(--space-5);
   text-decoration: none;
-  transition: background var(--dur-fast) var(--ease-standard);
+  transition:
+    background var(--dur-fast) var(--ease-standard),
+    transform var(--dur-fast) var(--ease-standard);
 }
 
-.year-winners-link:hover {
+.year-action:hover {
+  transform: translateY(-1px);
+}
+
+.year-action-primary {
+  color: var(--text-on-brand);
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+.year-action-primary:hover {
   background: var(--brand-hover);
+  border-color: var(--brand-hover);
+}
+
+.year-action-secondary {
+  color: var(--brand);
+  background: transparent;
+  border-color: var(--brand);
+}
+
+.year-action-secondary:hover {
+  background: var(--surface-brand-wash);
+}
+
+.year-action-icon {
+  width: 1.1em;
+  height: 1.1em;
+  flex-shrink: 0;
 }
 
 /* ---------------- Focus ---------------- */
@@ -389,8 +414,7 @@
 .year-judge-name a:focus-visible,
 .year-writeup-video:focus-visible,
 .year-writeup-links a:focus-visible,
-.year-photos-link:focus-visible,
-.year-winners-link:focus-visible {
+.year-action:focus-visible {
   outline: var(--border-thick) solid var(--focus-ring);
   outline-offset: 2px;
 }

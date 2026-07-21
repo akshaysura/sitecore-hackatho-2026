@@ -1181,3 +1181,37 @@ human promotes).
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no em or en dashes in changed
 files, no banned vocabulary, copy audit clean.
+
+### 2026-07-21 Winners and Photos promoted to paired buttons under the year header
+
+The winners link was buried at the bottom of the year page under the full roster,
+and the photos link rendered as plain red text that read like body copy. Both are
+now real buttons in a paired group placed directly under the header cluster
+(badge, title, intro, dates, and the conditional registration form) and above the
+what-to-build/judges/stats/roster stack, so they sit above the fold.
+
+New component components/year/YearActions.tsx renders the group. Both buttons are
+conditional and derived from data, no hardcoded year lists: winners shows when
+data/winners/{year}.json exists (the hasWinners prop already passed to YearPage),
+photos shows when links.photos is present. Four cases, all clean: both (2019,
+2021 to 2026) side by side, winners only (2015 to 2018), photos only (2020), and
+neither (2014, the component early-returns null so there is no empty container).
+
+Styling mirrors the design system's Button primary and secondary variants via
+tokens (token-styled Next Link and external anchor, not the DS Button, which is a
+button element and wrong for navigation). Winners is the filled primary; photos is
+the outlined secondary with an inline camera SVG (currentColor, aria-hidden). One
+refinement after review: when photos is the ONLY button (2020), it is promoted to
+the filled primary, because the outline style only earns its place beside a filled
+button and a lone action reads stronger filled. Verified in the browser across all
+four cases.
+
+Removed the old bottom winners link and the plain-text photos link; deleted the
+now-unused components/year/WinnersLink.tsx (no remaining references). CSS: added
+.year-actions and .year-action(-primary/-secondary/-icon) to app/year-page.css,
+removed the superseded .year-winners-link and .year-photos-link blocks, and
+updated the shared focus-visible selector group.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no em or en dashes, no banned
+vocabulary.

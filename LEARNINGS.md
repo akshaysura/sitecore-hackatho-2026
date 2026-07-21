@@ -831,3 +831,66 @@ That example now contradicts the shipped framing copy. A human should update the
 example in CLAUDE.md to the new line, or to another organizer-voice sentence that
 is not the retired one.
 Status: proposed.
+
+### 2026-07-21 CLAUDE.md's stated country counts were inherited from the live site's hand-maintained summaries; the roster is the real source
+
+CLAUDE.md's "facts that must not drift" list carries two country figures: "42
+teams from over 15 countries in 2024" and "52 teams from over 13 countries in
+2025". Both were absorbed from the live site's hand-maintained summary lines
+("Entries from over 15 countries", "Entries from over 13 countries"), not
+computed from the roster. Country counts are computed at render, never stored
+(editionScale in lib/content.ts unions every team's countries array), so a fixed
+number in CLAUDE.md is drift-prone by construction.
+
+Traced every stated team/country figure against the roster data and the live
+page. Findings:
+
+- All six stated TEAM counts are correct and match the roster exactly: 2014=11,
+  2015=36, 2016=48, 2019=97 (and 97 is genuinely the peak: 2021=95, 2017=92),
+  2024=42, 2025=52. No team-count change.
+- 2024 countries: roster computes 13 (Australia, Belarus, Brazil, Canada,
+  Colombia, Denmark, Ecuador, India, Jordan, Poland, UK, USA, Ukraine). Verified
+  team-by-team against the live roster; identical, nothing dropped in extraction.
+  CLAUDE.md and the live summary both say "over 15". The live summary overcounts
+  its own roster. Correct figure: 13.
+- 2025 countries: roster computes exactly 13 (Australia, Brazil, Colombia,
+  Denmark, Ecuador, India, Jordan, Poland, Sweden, UAE, UK, USA, Ukraine).
+  Verified against the live roster (only United Kingdom/UK and United States/USA
+  spelling-variant normalization). CLAUDE.md and the live summary say "over 13";
+  "over" implies 14+, but it is exactly 13. Correct figure: 13.
+
+Corrections to promote into CLAUDE.md's "Known scale" line (Rule 7, human
+promotes; not edited here):
+
+- 2024: "over 15 countries" becomes "13 countries".
+- 2025: "over 13 countries" becomes "13 countries".
+
+Nuance that sharpens the lesson: the live country summaries are unreliable in
+BOTH directions, so the rule is not "the live always overcounts". The live 2016
+line ("15 different countries") matches its roster exactly (15). The live 2019
+line ("over 25 countries", listing 25) is LOWER than its roster, which computes 26. Neither 2016 nor 2019 is a CLAUDE.md claim, so neither needs a correction.
+
+The 2019 roster-26-vs-live-25 gap was then traced in full (team-by-team against
+the fresh live page) to rule out an over-capture, a country invented in the data
+that the live page never assigned. It is not that. The data reproduces the live
+2019 roster exactly: 97 teams both sides, zero name gaps, zero per-team country
+mismatches, and the 26-country union is identical (only cosmetic differences:
+the live page spells Brazil as "Brasil" and carries accented team names). The
+26th country is Switzerland, carried by exactly one team, sCHackers, and the
+live roster lists that team as "sCHackers - Switzerland". So the data is right.
+What undercounts is the live page's own numbered SUMMARY list of 25 countries,
+which omitted Switzerland even though sCHackers appears on the same page's
+roster. This is the same defect class as 2024 (the live summary disagrees with
+its own roster) in the opposite direction, and it confirms the direction test:
+an over-capture would have been a country in the data not on the live roster; a
+live undercount is a country on the live roster missing from the live summary.
+2019 is the second kind. No data change.
+
+Lesson: CLAUDE.md's "facts that must not drift" treated the live site's stated
+summary numbers as ground truth, but for anything the app computes from the
+roster (team and country counts), the roster data IS the source and a stated
+summary is just another hand-maintained claim that can be wrong. Where a stated
+summary and its own roster disagree, the roster wins. Consider whether these
+computed figures belong in CLAUDE.md as fixed numbers at all, or should be stated
+as "computed from the roster" so they cannot drift from the data again.
+Status: proposed.

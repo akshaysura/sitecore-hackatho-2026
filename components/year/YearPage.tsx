@@ -6,7 +6,7 @@ import { EventDetails } from "./EventDetails";
 import { JudgeGrid } from "./JudgeGrid";
 import { RegistrationForm } from "./RegistrationForm";
 import { TeamRoster } from "./TeamRoster";
-import { WinnersLink } from "./WinnersLink";
+import { YearActions } from "./YearActions";
 import type { YearContent } from "./YearContent";
 import { YearStats } from "./YearStats";
 
@@ -20,9 +20,10 @@ type YearPageProps = {
 
 // The single place structure is decided. Thirteen editions fill the content
 // slots; the order and every data-driven section live here so the pages cannot
-// drift. Order matches the template spec: header, event details, registration,
-// what-to-build, judges, stats, roster (id="teams"), winners link, ranked
-// results, requirements, prizes, FAQs.
+// drift. Order: header, event details, registration, winners/photos actions,
+// what-to-build, judges, stats, roster (id="teams"), ranked results,
+// requirements, prizes, FAQs. The winners and photos links are paired buttons
+// under the header (YearActions), not buried below the roster.
 export function YearPage({
   year,
   content,
@@ -55,26 +56,19 @@ export function YearPage({
         />
       ) : null}
 
+      <YearActions
+        year={year.year}
+        hasWinners={hasWinners}
+        photosUrl={year.links.photos}
+      />
+
       {content.build}
 
       <JudgeGrid judges={year.judges} />
 
       <YearStats year={year.year} submissionCount={year.submissionCount} />
 
-      {year.links.photos ? (
-        <a
-          className="year-photos-link"
-          href={year.links.photos}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Photos from the {year.year} Hackathon
-        </a>
-      ) : null}
-
       <TeamRoster teams={year.teams} />
-
-      {hasWinners ? <WinnersLink year={year.year} /> : null}
 
       {content.results}
       {content.requirements}
