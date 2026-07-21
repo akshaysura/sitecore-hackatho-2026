@@ -1273,3 +1273,25 @@ and the home/about winners CTA is untouched, so YearActions on 2014 (no group) a
 
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no dashes, no banned vocabulary.
+
+### 2026-07-21 Country stat hidden when zero (absent, not zero), confirmed against live
+
+Two year pages showed "0 Countries": 2014 (first-ever) and 2015. Investigated
+before hiding. Both years' data has every team with an empty countries array
+(key present, array empty), so the computed count is genuinely 0, not a display
+bug. Checked both against the live pages: neither the live 2015 page nor the live
+2014 page carries any per-team country or location data. So the zeros are correct,
+not an extraction gap, nothing to recover. The two earliest editions simply never
+captured countries (consistent with 2014's several deliberately-null fields).
+
+Fix: the country stat now hides when the count is zero, general (countryCount > 0),
+not hardcoded to 2014/2015, so it is correct if it ever applies to another edition.
+Applied in both places the stat renders: YearStats (year pages) and the home
+StatsBand (app/page.tsx, for the scale edition). Team count still shows; only the
+country stat is omitted when zero. Verified in the browser: 2015 shows 36 Teams and
+24 Hours with no Countries stat; 2016 still shows 48 Teams, 15 Countries, 24 Hours;
+2026 unchanged. Same sparse/absent discipline as the rest of the archive: absent,
+not zero.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes, no banned vocabulary.

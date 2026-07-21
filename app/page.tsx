@@ -40,12 +40,22 @@ export default function HomePage() {
   const startsAt = readYear(currentYear).startsAt;
 
   // Lead with the scale story: the window, the team-size cap, then the computed
-  // roster and country counts.
+  // roster and country counts. The country stat is absent, not zero: if the scale
+  // edition never captured per-team countries (the earliest editions did not), it
+  // is omitted rather than shown as "0".
   const stats = [
     { value: "24", label: "Hours", sub: "one shared window" },
     { value: "3", label: "Per team", sub: "developers, max" },
     { value: String(teamCount), label: "Teams", sub: `${scaleYear} edition` },
-    { value: String(countryCount), label: "Countries", sub: "represented" },
+    ...(countryCount > 0
+      ? [
+          {
+            value: String(countryCount),
+            label: "Countries",
+            sub: "represented",
+          },
+        ]
+      : []),
   ];
 
   return (

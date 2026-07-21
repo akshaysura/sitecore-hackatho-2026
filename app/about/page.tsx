@@ -86,10 +86,9 @@ export default function AboutPage() {
         </p>
         <div className="about-alert">
           <Alert tone="brand" title="A community event, not a corporate one">
-            The Sitecore Hackathon is independent and community-run. It is not
-            organized or owned by Sitecore, the company. We build on their
-            platform and appreciate the support. The community sets the brief,
-            the community judges, and the community owns the results.
+            The Sitecore Hackathon is independent and community-run. We build on
+            the Sitecore platform and appreciate the support. The community sets
+            the brief, the community judges, and the community owns the results.
           </Alert>
         </div>
       </header>

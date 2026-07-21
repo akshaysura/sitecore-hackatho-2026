@@ -951,3 +951,17 @@ either. The ranked prose-only years are identified by a results section in their
 content (rankedResultYears in components/year/content/index.ts), not a hardcoded
 year list.
 Status: proposed.
+
+### 2026-07-21 2014 and 2015 genuinely have no country data; the empty arrays are correct
+
+Confirmed against the live site: neither the live 2015 page nor the live 2014
+(first-ever) page carries any per-team country or location data. Every team in
+data/years/2014.json and 2015.json has countries: [] (empty array, key present),
+and that matches the source, it is not an extraction loss. The two earliest
+editions never captured countries. Do NOT "recover" country data for 2014 or 2015;
+there is nothing on the live site to recover, and inventing it would violate Rule 2.
+The computed country count for these years is legitimately 0, and the UI hides a
+zero country stat (absent, not zero) rather than showing "0 countries". This is the
+one place a zero-count is expected and correct, distinct from the country-count
+overcounts found in CLAUDE.md's stated figures (see the 2024/2025 entry).
+Status: proposed.
