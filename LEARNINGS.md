@@ -789,3 +789,45 @@ site must quote or clearly paraphrase the official rules or the year requirement
 and where the event never published a fixed set, say so and mark the dimensions
 illustrative. Do not let a plausible framework survive because it sounds right.
 Status: proposed.
+
+### 2026-07-21 Authorized vendored edit: TeamCard logo objectFit cover to contain
+
+Team logos were cropped in the roster: TeamCard.js sizes the logo img to
+width/height 100% of a 1:1 square with objectFit: cover, so any non-square logo
+lost its edges. "The Sitecore Redemption" (a tall circular badge with a wordmark
+below) had "REDEMPTION" sliced off at the card bottom. The fix is objectFit
+contain: the whole logo is scaled to fit inside the square and letterboxed, with
+no crop. Centering was already handled by the container (display flex,
+alignItems/justifyContent center) and object-position defaults to center, so the
+change is one line. The fallback hexagon badge is unaffected: it renders at 62%
+width with height auto, an intrinsic-ratio box where objectFit has no effect.
+
+This is a deliberate edit to a vendored, recovered design-system file
+(components/design-system/brand/TeamCard.js), taken on the authorized-edit path
+rather than forked into an app-layer copy, per the standing instruction to fix
+vendored source in place and log it. REAPPLICATION NOTE for the next
+design-system regeneration: TeamCard's logo image must ship with
+objectFit: "contain", not "cover". If the regenerated bundle reintroduces cover,
+reapply this change. Verified in the browser on 2026 (mixed real logos and
+fallback badges): the Redemption wordmark is fully visible, Sitecore Quest is
+fully contained, and equal row heights (align-items: stretch) are preserved.
+Status: proposed.
+
+### 2026-07-21 CLAUDE.md voice example still quotes the retired judgy line
+
+The site's framing copy used "We are going to be judgy here, we are judges after
+all" as a brand-voice line. Per the developer's ruling this turn, the two framing
+occurrences (the winners-page intro and the About page) were replaced with "We
+read every submission closely. Our judges give their time to do it right." The
+six OTHER occurrences in the year content modules (2021 to 2026) were left
+verbatim, because there they are migrated third-party requirements text, not our
+framing, and softening the event's own words to a tonal preference is exactly the
+error this project refuses elsewhere.
+
+Governance flag (Rule 7, not self-editing CLAUDE.md): CLAUDE.md's Voice section,
+under "First person plural for organizers", still gives "We are going to be
+judgy here, we are judges after all" as the worked example of organizer voice.
+That example now contradicts the shipped framing copy. A human should update the
+example in CLAUDE.md to the new line, or to another organizer-voice sentence that
+is not the retired one.
+Status: proposed.

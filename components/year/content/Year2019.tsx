@@ -7,15 +7,23 @@ export const content2019: YearContent = {
   intro: (
     <p>
       The 2019 Sitecore Hackathon is a free, online, community driven event
-      organized by Akshay Sura and supported by Sitecore. (Shout out to Pieter
-      and Mark.) Teams that have signed up by 6 pm EST on February 15, 2019 have
-      the opportunity to take part. Eligible teams will have 24 hours to build
-      and submit a Sitecore module that best implements the idea for the
-      Hackathon, as determined by our panel of judges. The window runs from
-      Friday March 1st 2019 at 8 PM EST to Saturday March 2nd 2019 at 8 PM EST.
-      The ideas will be announced an hour before the Hackathon starts on March
-      1st. We chose the date so that the announcements could be made at SUGCON
-      EU 2019 on April 4th 2019 in London.
+      organized by{" "}
+      <a
+        href="https://www.linkedin.com/in/akshaysura/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Akshay Sura
+      </a>{" "}
+      and supported by Sitecore. (Shout out to Pieter and Mark.) Teams that have
+      signed up by 6 pm EST on February 15, 2019 have the opportunity to take
+      part. Eligible teams will have 24 hours to build and submit a Sitecore
+      module that best implements the idea for the Hackathon, as determined by
+      our panel of judges. The window runs from Friday March 1st 2019 at 8 PM
+      EST to Saturday March 2nd 2019 at 8 PM EST. The ideas will be announced an
+      hour before the Hackathon starts on March 1st. We chose the date so that
+      the announcements could be made at SUGCON EU 2019 on April 4th 2019 in
+      London.
     </p>
   ),
   build: (

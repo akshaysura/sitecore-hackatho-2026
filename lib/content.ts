@@ -105,6 +105,38 @@ export function winnersRouteParams(): { year: string }[] {
   return listWinnerYears().map((year) => ({ year: String(year) }));
 }
 
+const MONTH_NAMES = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+
+// The navigation label is the edition's month and year, read from the stored EST
+// date string rather than new Date, which would shift the month across the
+// timezone boundary for late-in-the-month dates. startsAt is the source. The
+// only year without one is 2014 (deliberately null); it falls back to its signup
+// month, which is January, matching the content badge and the event's actual
+// January 2014 date, then to the bare year if no date exists at all. The event
+// moved to March in 2017; 2015 and 2016 were January and 2020 was February, so
+// the month is genuinely per-year and must come from the data.
+function editionLabel(year: number): string {
+  const y = readYear(year);
+  const iso = y.startsAt ?? y.signupDeadline;
+  if (iso) {
+    return `${MONTH_NAMES[Number(iso.slice(5, 7)) - 1]} ${year}`;
+  }
+  return String(year);
+}
+
 /** Editions newest first, for the header dropdown, mobile nav, and 404 index. */
 export function buildEditions(currentYear: number): Edition[] {
   const winners = new Set(listWinnerYears());
@@ -112,6 +144,7 @@ export function buildEditions(currentYear: number): Edition[] {
     .sort((a, b) => b - a)
     .map((year) => ({
       year,
+      label: editionLabel(year),
       href: yearHref(year),
       hasWinners: winners.has(year),
       winnersHref: winnersHref(year),

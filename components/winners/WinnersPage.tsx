@@ -5,7 +5,7 @@ import type { Award } from "@/models/Award";
 import type { Team } from "@/models/Team";
 import { AwardsList } from "./AwardsList";
 import type { WinnersContent } from "./WinnersContent";
-import { WINNERS_FAQS } from "./WinnersDefaults";
+import { PARTICIPATION_FAQS } from "@/components/ParticipationFaqs";
 
 type WinnersPageProps = {
   year: number;
@@ -42,7 +42,7 @@ export function WinnersPage({
       <AwardsList awards={awards} teams={teams} year={year} />
 
       {content.prizes}
-      {showFaqs ? WINNERS_FAQS : null}
+      {showFaqs ? PARTICIPATION_FAQS : null}
 
       <Link href={yearHref(year)} className="winners-back">
         See the {year} teams

@@ -8,14 +8,21 @@ export const content2026: YearContent = {
   intro: (
     <p>
       The 2026 Sitecore Hackathon is a free online community-driven event
-      organized by Akshay Sura and supported by community judges. Teams that
-      have signed up by 6 pm EST February 20, 2026 will have the opportunity to
-      participate in the contest. Eligible teams will have 24 hours to build and
-      submit a Sitecore module best implementing the idea for the Hackathon, as
-      determined by our panel of judges. The window runs from Friday, March 6th,
-      2026, at 8 PM EST to Saturday, March 7th, 2026, at 8 PM EST. The idea(s)
-      will be announced an hour before the Hackathon starts on Friday, March
-      6th, 2026, at 8 PM EST.
+      organized by{" "}
+      <a
+        href="https://www.linkedin.com/in/akshaysura/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Akshay Sura
+      </a>{" "}
+      and supported by community judges. Teams that have signed up by 6 pm EST
+      February 20, 2026 will have the opportunity to participate in the contest.
+      Eligible teams will have 24 hours to build and submit a Sitecore module
+      best implementing the idea for the Hackathon, as determined by our panel
+      of judges. The window runs from Friday, March 6th, 2026, at 8 PM EST to
+      Saturday, March 7th, 2026, at 8 PM EST. The idea(s) will be announced an
+      hour before the Hackathon starts on Friday, March 6th, 2026, at 8 PM EST.
     </p>
   ),
   requirements: (

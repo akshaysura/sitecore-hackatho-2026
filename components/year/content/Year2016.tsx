@@ -9,14 +9,21 @@ export const content2016: YearContent = {
   intro: (
     <p>
       The 2016 Sitecore Hackathon is a free, online, community driven event
-      organized by Akshay Sura and supported by Sitecore. (Shout out to Pieter
-      and Mark.) Teams that have signed up by 6 pm EST on January 18, 2016 have
-      the opportunity to take part. Eligible teams will have 24 hours to build
-      and submit a Sitecore module that best implements the idea for the
-      Hackathon, as determined by our panel of judges. The window runs from
-      Friday January 29th 2016 at 8 PM EST to Saturday January 30th 2016 at 8 PM
-      EST. The ideas will be announced an hour before the Hackathon starts on
-      January 29th.
+      organized by{" "}
+      <a
+        href="https://www.linkedin.com/in/akshaysura/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Akshay Sura
+      </a>{" "}
+      and supported by Sitecore. (Shout out to Pieter and Mark.) Teams that have
+      signed up by 6 pm EST on January 18, 2016 have the opportunity to take
+      part. Eligible teams will have 24 hours to build and submit a Sitecore
+      module that best implements the idea for the Hackathon, as determined by
+      our panel of judges. The window runs from Friday January 29th 2016 at 8 PM
+      EST to Saturday January 30th 2016 at 8 PM EST. The ideas will be announced
+      an hour before the Hackathon starts on January 29th.
     </p>
   ),
   build: (

@@ -1,4 +1,5 @@
 import { Badge } from "@/components/design-system";
+import { PARTICIPATION_FAQS } from "@/components/ParticipationFaqs";
 import type { Phase } from "@/models/Phase";
 import type { Year } from "@/models/Year";
 import { EventDetails } from "./EventDetails";
@@ -78,7 +79,7 @@ export function YearPage({
       {content.results}
       {content.requirements}
       {content.prizes}
-      {content.faqs}
+      {content.faqs ?? PARTICIPATION_FAQS}
     </main>
   );
 }

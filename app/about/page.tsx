@@ -114,11 +114,12 @@ export default function AboutPage() {
       <section className="about-section">
         <h2 className="about-h2">How we judge</h2>
         <p className="about-section-intro">
-          We are going to be judgy here. We are judges, after all. How the
-          scoring works has shifted across editions: the first year&apos;s rules
-          set out four scored criteria, and from 2015 the rules let each panel
-          weigh entries against its own. These are the kinds of things that have
-          counted over the years, not a fixed checklist:
+          We read every submission closely. Our judges give their time to do it
+          right. How the scoring works has shifted across editions: the first
+          year&apos;s rules set out four scored criteria, and from 2015 the
+          rules let each panel weigh entries against its own. These are the
+          kinds of things that have counted over the years, not a fixed
+          checklist:
         </p>
         <div className="about-judging">
           {judgingDimensions.map((dimension) => (

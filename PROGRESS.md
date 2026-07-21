@@ -1120,3 +1120,64 @@ performance, ease of installation, documentation, Sitecore best practices);
 rewrote the intro to state the real history (four scored criteria in the first
 year, own-criteria per panel from 2015) and to frame the dimensions as
 illustrative, not a fixed checklist. Verified rendered. Gates green.
+
+### 2026-07-21 Visual QA pass: header, roster cards, year-page FAQs, judging voice
+
+Four fixes from a visual QA pass, each planned and gated before writing.
+
+A. SiteHeader (app layer).
+
+- A1: removed hover-to-open from the Hackathons dropdown. Deleted the
+  onMouseEnter/onMouseLeave on the .site-menu div; kept click, Enter, Space,
+  Escape, outside-click, and blur-out. Escape still returns focus to the trigger.
+  Verified in the browser: hover only tints the trigger, the menu opens on click
+  and keyboard, Escape closes it.
+- A2: dropdown labels are now the edition's month and year, derived from the event
+  date, not "Sitecore Hackathon {year}". Added a label field to models/Edition.ts
+  and editionLabel() in lib/content.ts, reading the month from the stored EST date
+  STRING (iso.slice) to avoid a new Date() timezone month-shift. 2014's startsAt is
+  null, so it falls back to signupDeadline and reads "January 2014" (the badge's
+  real value), not bare "2014". Verified the full 13-edition list: Jan 2014/2015/
+  2016, March from 2017 on, February 2020. Only 2014 uses the fallback.
+- A3: fixed nav-link vs CTA-pill vertical alignment. Removed a transparent
+  border-bottom and its padding-bottom from .site-nav-link (dead space that lifted
+  the text links above the pill's center). Tokens only. Verified centered.
+
+B. Roster cards (data-driven layer + one vendored edit).
+
+- B1: equal card heights per row from align-items: stretch on .year-roster-grid
+  alone. No TeamCard change needed. Verified a mixed row (2-line title, 1/2/3
+  members) shares one bottom edge.
+- B2: logo crop fixed. Vendored components/design-system/brand/TeamCard.js changed
+  objectFit cover to contain so logos letterbox instead of crop. Authorized
+  vendored edit, logged in LEARNINGS with a reapplication note for the next
+  design-system regeneration. Verified "The Sitecore Redemption" wordmark is no
+  longer sliced off; fallback hexagon badges unaffected; row heights preserved.
+
+C. Year-page FAQs and Deliverables/Prizes formatting.
+
+- C1: the four participation FAQs now render on every year page. Extracted them
+  from WinnersDefaults into components/ParticipationFaqs.tsx (PARTICIPATION_FAQS),
+  shared by year pages (content.faqs ?? PARTICIPATION_FAQS) and the current
+  edition's winners page. Present tense and general on purpose. Verified from the
+  static export: all 13 year pages carry them, current winners still shows them,
+  past winners still omits them (showFaqs gate unchanged).
+- C2: assessed 2018 and 2019 (the only years with zero Lead lead-ins). Restructured
+  ZERO years. The bold lead-in pattern reflects the 2021 to 2026 source, which
+  presented deliverables as labeled items ("Code.", "Documentation.", "Sitecore
+  setup."). 2018 and 2019's source presented requirements as flat descriptive
+  bullets with no such labels (confirmed against the raw dumps and the rendered
+  page). Adding lead-ins there would fabricate structure the source never had and
+  break the byte-identical constraint. They already match prod.
+
+D. Judging voice line. Replaced "We are going to be judgy here, we are judges
+after all" in the TWO framing occurrences (winners-page intro, About) with "We
+read every submission closely. Our judges give their time to do it right." The six
+occurrences in the 2021 to 2026 year content modules were left verbatim: there the
+line is migrated third-party requirements text, not our framing. Flagged in
+LEARNINGS that CLAUDE.md's Voice example still quotes the retired line (Rule 7,
+human promotes).
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no em or en dashes in changed
+files, no banned vocabulary, copy audit clean.

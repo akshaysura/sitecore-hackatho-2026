@@ -8,13 +8,21 @@ export const content2025: YearContent = {
   intro: (
     <p>
       The 2025 Sitecore Hackathon is a free, online, community driven event
-      organized by Akshay Sura and supported by community judges. Teams that
-      have signed up by 6 pm EST on February 21, 2025 have the opportunity to
-      take part. Eligible teams will have 24 hours to build and submit a
-      Sitecore module that best implements the idea for the Hackathon, as
-      determined by our panel of judges. The window runs from Friday March 7th
-      2025 at 8 PM EST to Saturday March 8th 2025 at 8 PM EST. The ideas will be
-      announced an hour before the Hackathon starts on March 7th.
+      organized by{" "}
+      <a
+        href="https://www.linkedin.com/in/akshaysura/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Akshay Sura
+      </a>{" "}
+      and supported by community judges. Teams that have signed up by 6 pm EST
+      on February 21, 2025 have the opportunity to take part. Eligible teams
+      will have 24 hours to build and submit a Sitecore module that best
+      implements the idea for the Hackathon, as determined by our panel of
+      judges. The window runs from Friday March 7th 2025 at 8 PM EST to Saturday
+      March 8th 2025 at 8 PM EST. The ideas will be announced an hour before the
+      Hackathon starts on March 7th.
     </p>
   ),
   requirements: (

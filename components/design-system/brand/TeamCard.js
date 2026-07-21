@@ -47,7 +47,7 @@ export function TeamCard({
           style={{
             width: image ? "100%" : "62%",
             height: image ? "100%" : "auto",
-            objectFit: "cover",
+            objectFit: "contain",
           }}
         />
       </div>

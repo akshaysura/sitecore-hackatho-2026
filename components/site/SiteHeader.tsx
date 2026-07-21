@@ -28,9 +28,9 @@ export function SiteHeader({
 
   // Close on Escape and on a click outside either open panel. This is additive
   // to the trigger buttons (click, Enter, Space) and to the desktop dropdown's
-  // blur-out; hover is only one more way to open the desktop dropdown, never the
-  // sole trigger. Escape also returns focus to the trigger that opened the
-  // panel, so keyboard focus is never stranded on a removed node.
+  // blur-out. The dropdown opens on click and keyboard only; there is no hover
+  // trigger. Escape also returns focus to the trigger that opened the panel, so
+  // keyboard focus is never stranded on a removed node.
   useEffect(() => {
     if (!menuOpen && !mobileOpen) return;
 
@@ -79,7 +79,7 @@ export function SiteHeader({
           className="site-menu-year"
           onClick={onNavigate}
         >
-          Sitecore Hackathon {edition.year}
+          {edition.label}
           {edition.isCurrent ? (
             <span className="site-menu-current"> Current</span>
           ) : null}
@@ -126,8 +126,6 @@ export function SiteHeader({
         <div
           className="site-menu"
           ref={menuRef}
-          onMouseEnter={() => setMenuOpen(true)}
-          onMouseLeave={() => setMenuOpen(false)}
           onBlur={(event) => {
             if (!event.currentTarget.contains(event.relatedTarget)) {
               setMenuOpen(false);

@@ -8,14 +8,22 @@ export const content2023: YearContent = {
   intro: (
     <p>
       The 2023 Sitecore Hackathon is a free online community-driven event
-      organized by Akshay Sura and supported by Sitecore. (Shout out to Pieter
-      and Tamas.) Teams that have signed up by 6 pm EST February 17, 2023 will
-      have the opportunity to participate in the contest. Eligible teams will
-      have 24 hours to build and submit a Sitecore module best implementing the
-      idea for the Hackathon, as determined by our panel of judges. The window
-      runs from Friday, March 3rd, 2023, at 8 PM EST to Saturday, March 4th,
-      2023, at 8 PM EST. The ideas will be announced an hour before the
-      Hackathon starts on Friday, March 3rd, 2023.
+      organized by{" "}
+      <a
+        href="https://www.linkedin.com/in/akshaysura/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Akshay Sura
+      </a>{" "}
+      and supported by Sitecore. (Shout out to Pieter and Tamas.) Teams that
+      have signed up by 6 pm EST February 17, 2023 will have the opportunity to
+      participate in the contest. Eligible teams will have 24 hours to build and
+      submit a Sitecore module best implementing the idea for the Hackathon, as
+      determined by our panel of judges. The window runs from Friday, March 3rd,
+      2023, at 8 PM EST to Saturday, March 4th, 2023, at 8 PM EST. The ideas
+      will be announced an hour before the Hackathon starts on Friday, March
+      3rd, 2023.
     </p>
   ),
   build: (

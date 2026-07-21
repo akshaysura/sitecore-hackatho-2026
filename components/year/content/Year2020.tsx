@@ -12,15 +12,23 @@ export const content2020: YearContent = {
   intro: (
     <p>
       The 2020 Sitecore Hackathon is a free, online, community driven event
-      organized by Akshay Sura and supported by Sitecore. (Shout out to Pieter,
-      Mark, and Tamas.) Teams that have signed up by 6 pm EST on February 14,
-      2020 have the opportunity to take part. Eligible teams will have 24 hours
-      to build and submit a Sitecore module that best implements the idea for
-      the Hackathon, as determined by our panel of judges. The window runs from
-      Friday February 28th 2020 at 8 PM EST to Saturday February 29th 2020 at 8
-      PM EST. The ideas will be announced an hour before the Hackathon starts on
-      February 28th. We chose the date so that the announcements could be made
-      at SUGCON EU 2020 in Budapest.
+      organized by{" "}
+      <a
+        href="https://www.linkedin.com/in/akshaysura/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Akshay Sura
+      </a>{" "}
+      and supported by Sitecore. (Shout out to Pieter, Mark, and Tamas.) Teams
+      that have signed up by 6 pm EST on February 14, 2020 have the opportunity
+      to take part. Eligible teams will have 24 hours to build and submit a
+      Sitecore module that best implements the idea for the Hackathon, as
+      determined by our panel of judges. The window runs from Friday February
+      28th 2020 at 8 PM EST to Saturday February 29th 2020 at 8 PM EST. The
+      ideas will be announced an hour before the Hackathon starts on February
+      28th. We chose the date so that the announcements could be made at SUGCON
+      EU 2020 in Budapest.
     </p>
   ),
   build: (

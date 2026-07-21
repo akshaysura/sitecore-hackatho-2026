@@ -8,14 +8,22 @@ export const content2024: YearContent = {
   intro: (
     <p>
       The 2024 Sitecore Hackathon is a free online community-driven event
-      organized by Akshay Sura and supported by community judges. Teams that
-      have signed up by 6 pm EST February 16, 2024 6 pm EST February 23, 2024
-      have the opportunity to take part. Eligible teams will have 24 hours to
-      build and submit a Sitecore module that best implements the idea for the
-      Hackathon, as determined by our panel of judges. The window runs from
-      Friday, March 1st, 2024, at 8 PM EST to Saturday, March 2nd, 2024, at 8 PM
-      EST. The ideas will be announced an hour before the Hackathon starts on
-      Friday, March 1st, 2024, at 8 PM EST.
+      organized by{" "}
+      <a
+        href="https://www.linkedin.com/in/akshaysura/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Akshay Sura
+      </a>{" "}
+      and supported by community judges. Teams that have signed up by{" "}
+      <s>6 pm EST February 16, 2024</s> 6 pm EST February 23, 2024 have the
+      opportunity to take part. Eligible teams will have 24 hours to build and
+      submit a Sitecore module that best implements the idea for the Hackathon,
+      as determined by our panel of judges. The window runs from Friday, March
+      1st, 2024, at 8 PM EST to Saturday, March 2nd, 2024, at 8 PM EST. The
+      ideas will be announced an hour before the Hackathon starts on Friday,
+      March 1st, 2024, at 8 PM EST.
     </p>
   ),
   build: (
