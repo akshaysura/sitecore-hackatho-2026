@@ -13,7 +13,7 @@
     },
     {
       "source": "/sitecore-hackathon-2020-winning-teams/",
-      "destination": "/sitecore-hackathon-2020/",
+      "destination": "/sitecore-hackathon-2020/#results",
       "statusCode": 301
     },
     {

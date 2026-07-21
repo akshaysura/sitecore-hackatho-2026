@@ -56,21 +56,45 @@ export const content2020: YearContent = {
     </YearSection>
   ),
   results: (
-    <YearSection title="Results">
+    <YearSection title="Results" id="results">
       <div className="year-prose">
         <p>
           First place went to XTeam. Their module takes the latest Sitecore 9.3
           components and directs them toward meeting the core needs of the
-          Sitecore Marketplace website with minimal overhead.
+          Sitecore Marketplace website with minimal overhead.{" "}
+          <a
+            href="https://github.com/Sitecore-Hackathon/2020-XTeam"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub project
+          </a>
+          .
         </p>
         <p>
           Second place went to KATSU! Their solution enhances the current
           Marketplace website by letting Sitecore developers and the community
-          install packages directly from the Sitecore instance.
+          install packages directly from the Sitecore instance.{" "}
+          <a
+            href="https://github.com/Sitecore-Hackathon/2020-KATSU"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub project
+          </a>
+          .
         </p>
         <p>
           Third place went to Already Tired. Their repository provides a sample
-          that shows how to structure the Hackathon submissions.
+          that shows how to structure the Hackathon submissions.{" "}
+          <a
+            href="https://github.com/Sitecore-Hackathon/2020-Already-Tired"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub project
+          </a>
+          .
         </p>
         <p>
           <a

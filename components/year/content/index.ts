@@ -29,3 +29,14 @@ export const contentByYear: Record<number, YearContent> = {
   2025: content2025,
   2026: content2026,
 };
+
+// The years whose winners live as ranked prose on the year page rather than a
+// separate winners page. Identified by a results section in the content, not a
+// hardcoded list: the two ranked prose-only editions (2014, 2020) are the only
+// ones with no winners file and a results section. The nav dropdown links these
+// to the year-page #results anchor.
+export const rankedResultYears: ReadonlySet<number> = new Set(
+  Object.entries(contentByYear)
+    .filter(([, content]) => Boolean(content.results))
+    .map(([year]) => Number(year)),
+);

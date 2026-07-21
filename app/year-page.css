@@ -52,6 +52,13 @@
   gap: var(--space-4);
 }
 
+/* An anchored section (for example #results, the target of the old 2020 winners
+   URL) clears the sticky header when scrolled to, so the heading is not hidden
+   underneath it. Same treatment as the roster's #teams anchor. */
+.year-section[id] {
+  scroll-margin-top: var(--header-height);
+}
+
 .year-section-title {
   font-family: var(--font-brand);
   font-weight: var(--fw-black);

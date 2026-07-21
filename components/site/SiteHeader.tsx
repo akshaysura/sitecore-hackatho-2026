@@ -92,7 +92,7 @@ export function SiteHeader({
           >
             Teams
           </Link>
-          {edition.hasWinners ? (
+          {edition.winnersHref ? (
             <Link
               href={edition.winnersHref}
               className="site-menu-winners"

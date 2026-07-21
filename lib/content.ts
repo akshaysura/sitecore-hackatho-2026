@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
+import { rankedResultYears } from "@/components/year/content";
 import type { Edition } from "@/models/Edition";
 import type { Phase } from "@/models/Phase";
 import type { Winners } from "@/models/Winners";
@@ -137,7 +138,13 @@ function editionLabel(year: number): string {
   return String(year);
 }
 
-/** Editions newest first, for the header dropdown, mobile nav, and 404 index. */
+/** Editions newest first, for the header dropdown, mobile nav, and 404 index.
+ *  The nav Winners link resolves per year: a year with a winners file links to
+ *  its winners page; a ranked prose-only year (no file but a results section)
+ *  links to the year-page #results anchor; a year with neither gets null and no
+ *  Winners link. Only the nav uses winnersHref, so this does not affect the
+ *  year-page winners button or the winners-page back-links, which read the
+ *  winners-file check directly. */
 export function buildEditions(currentYear: number): Edition[] {
   const winners = new Set(listWinnerYears());
   return listYearNumbers()
@@ -146,8 +153,11 @@ export function buildEditions(currentYear: number): Edition[] {
       year,
       label: editionLabel(year),
       href: yearHref(year),
-      hasWinners: winners.has(year),
-      winnersHref: winnersHref(year),
+      winnersHref: winners.has(year)
+        ? winnersHref(year)
+        : rankedResultYears.has(year)
+          ? `${yearHref(year)}#results`
+          : null,
       isCurrent: year === currentYear,
     }));
 }

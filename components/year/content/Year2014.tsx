@@ -102,7 +102,7 @@ export const content2014: YearContent = {
           <p>The winner is picked on overall scores from all three judges.</p>
         </div>
       </YearSection>
-      <YearSection title="Results">
+      <YearSection title="Results" id="results">
         <div className="year-prose">
           <p>
             The hackathon was judged by Pieter Brinkman (Sitecore), Tim Ward and

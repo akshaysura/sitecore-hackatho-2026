@@ -1215,3 +1215,61 @@ updated the shared focus-visible selector group.
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no em or en dashes, no banned
 vocabulary.
+
+### 2026-07-21 Recovered 2020 winners repo links; verified 2014 parity; added #results anchor
+
+The live 2020 winners page (a ranked 1st/2nd/3rd list, confirming the prose-only
+classification) linked each ranked team to its GitHub repo, and the migrated
+year-page results prose had dropped those three links. Restored them in
+Year2020.tsx as external links (target _blank, rel noopener noreferrer) matching
+the site's "GitHub project" convention: XTeam, KATSU!, and Already Tired to
+github.com/Sitecore-Hackathon/2020-XTeam, /2020-KATSU, and /2020-Already-Tired.
+Verified all three resolve to real repos before writing.
+
+Checked 2014 (the other ranked prose-only year) the same way: full parity, no fix.
+Its winners content is on the year page (no separate live winners URL; the
+/sitecore-hackathon-2014-winning-teams/ path 404s on the live site), and every
+external link from the captured live page is already in Year2014.tsx.
+
+Anchor: added id="results" to the 2020 Results section and repointed the
+vercel.json 301 from /sitecore-hackathon-2020/ to /sitecore-hackathon-2020/#results,
+with a .year-section[id] scroll-margin-top of --header-height so the heading clears
+the sticky header (same as the #teams anchor). Verified in the browser: a fresh
+load of the #results URL lands on the Results section with the heading clear of the
+header, and the three repo links render. 2014 needs no anchor (no winners-URL
+redirect targets it).
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no em or en dashes, no banned
+vocabulary. The vercel.json redirect is a host-level 301 not exercised by the local
+static serve; verified the destination string and the anchor behavior directly.
+
+### 2026-07-21 Nav dropdown gains Winners links for the two ranked prose-only years
+
+The Hackathons dropdown showed a Winners link only for years with a winners file,
+so 2014 and 2020 (ranked prose-only, no winners page by design) had none. Now a
+year gets a nav Winners link if it has a winners file OR ranked results on its
+year page, derived from data, not a hardcoded 2014/2020 list.
+
+Derivation: components/year/content/index.ts exports rankedResultYears, the set of
+years whose content module defines a results section (Boolean(content.results)).
+Only 2014 and 2020 do, and they are exactly the two without winners files.
+buildEditions resolves each edition's nav winnersHref: winners page for file years,
+${yearHref(year)}#results for ranked-results years, null for neither. SiteHeader
+shows the Winners link when winnersHref is non-null. Edition.hasWinners was removed
+(the boolean collapsed into the nullable href) and winnersHref is now string | null.
+
+Anchors: 2020 already had id="results"; added id="results" to 2014's ranked
+"Results" YearSection. Both get the --header-height scroll offset from the existing
+.year-section[id] rule, so the Winners links land on the results heading clear of
+the sticky header. Verified the rendered dropdown hrefs: 2020 -> /sitecore-hackathon-2020/#results,
+2014 -> /first-ever-sitecore-hackathon/#results, the other eleven -> their
+-winning-teams pages unchanged; all thirteen rows now show Teams and Winners.
+
+Isolation: the change touched only the nav path (buildEditions, Edition, SiteHeader).
+The hasWinners(year) FUNCTION that drives the year-page winners button (YearActions)
+and the home/about winners CTA is untouched, so YearActions on 2014 (no group) and
+2020 (photos-only button) and the winners-page back-links are unchanged.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes, no banned vocabulary.

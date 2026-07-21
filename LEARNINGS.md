@@ -894,3 +894,60 @@ summary and its own roster disagree, the roster wins. Consider whether these
 computed figures belong in CLAUDE.md as fixed numbers at all, or should be stated
 as "computed from the roster" so they cannot drift from the data again.
 Status: proposed.
+
+### 2026-07-21 2020 winners repo links recovered; 2014 has parity; ranked years need a #results anchor
+
+Scrutiny of the two ranked prose-only years (2014 and 2020) against their live
+winners content, prompted by the redirect landing at the page top rather than the
+winners content.
+
+- Live 2020 /sitecore-hackathon-2020-winning-teams/ is a ranked 1st/2nd/3rd list
+  (XTeam, KATSU!, Already Tired), NOT per-category. That confirms the prose-only
+  classification is correct: 2020 is a genuine ranked exception, not a year that
+  should have a winners file. But the migrated year-page results prose had dropped
+  the three per-team GitHub repo links the live page carried. Same recovery class
+  as the module write-ups and the eligibility line: present on the live site,
+  absent from the new one, and the live source vanishes at cutover. Restored the
+  three links (github.com/Sitecore-Hackathon/2020-XTeam, /2020-KATSU,
+  /2020-Already-Tired), verified all three resolve to real repos in the org first,
+  as external links matching the site's existing "GitHub project" convention.
+- 2014, the other ranked prose-only year, was checked the same way and has FULL
+  parity. Its live winners content lived on the year page itself (no separate
+  winners URL: /sitecore-hackathon-2014-winning-teams/ 404s on the live site), and
+  every external link on the captured live page (Heisenberg, Team Orange, and
+  Uniques github plus the Uniques marketplace link) is already carried in
+  Year2014.tsx. No 2014 fix, no 2014 redirect, no 2014 anchor needed.
+- Anchor refinement: the old 2020 winners URL redirected to the year-page top, not
+  the winners content, because there was no fragment to target. Added id="results"
+  to the 2020 Results section and pointed the vercel.json 301 at
+  /sitecore-hackathon-2020/#results, with a .year-section[id] scroll-margin-top of
+  --header-height so the heading clears the sticky header (same treatment the
+  #teams roster anchor already had). General point for any ranked year whose old
+  winners URL redirects to the year page: give the results section an id and target
+  the fragment, so a visitor following the old link lands on the winners content
+  rather than the page top and a scroll.
+  Status: proposed.
+
+### 2026-07-21 Two distinct "has winners" concepts exist; do not conflate them
+
+There are now two separate winners predicates and they mean different things:
+
+- hasWinners(year) FUNCTION in lib/content.ts: does data/winners/{year}.json
+  exist. Drives the year-page winners button (YearActions), the home and about
+  winners CTAs, and the winners route params. This is the "is there a winners
+  PAGE" question.
+- Edition.winnersHref (built by buildEditions, consumed only by SiteHeader): the
+  nav dropdown's Winners destination, which is broader. It is non-null for winners
+  -file years (points to the winners page) AND for ranked prose-only years (2014,
+  2020, points to the year-page #results anchor). This is the "does this edition
+  have winners CONTENT to link to, and where" question.
+
+The distinction matters because a naive change ("make 2014/2020 show winners")
+could flip the shared hasWinners function and accidentally add a winners button to
+those year pages or break the winners-route generation. The safe boundary: the nav
+uses Edition.winnersHref; everything else uses the hasWinners function. When
+touching winners logic, confirm which of the two a consumer reads before changing
+either. The ranked prose-only years are identified by a results section in their
+content (rankedResultYears in components/year/content/index.ts), not a hardcoded
+year list.
+Status: proposed.
