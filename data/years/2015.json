@@ -286,7 +286,8 @@
         },
         {
           "url": "http://sitecore.unic.com/2015/02/09/sitecore-hackathon-2015",
-          "label": "Sitecore Hackathon 2015 Blog Post"
+          "label": "Sitecore Hackathon 2015 Blog Post",
+          "unavailable": true
         }
       ],
       "videoUrls": [
@@ -500,11 +501,13 @@
         },
         {
           "url": "http://www.sequence.co.uk/blog/sitecore-hackathon-2015/",
-          "label": "Team Bazinga! enters Sitecore Hackathon"
+          "label": "Team Bazinga! enters Sitecore Hackathon",
+          "unavailable": true
         },
         {
           "url": "http://www.sequence.co.uk/blog/sitecore-hackathon-2015-and-how-we-won/",
-          "label": "Sitecore Hackathon 2015 And How We Won"
+          "label": "Sitecore Hackathon 2015 And How We Won",
+          "unavailable": true
         }
       ]
     },

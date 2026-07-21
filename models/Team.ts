@@ -20,11 +20,18 @@ export type Team = {
    *  live in the plain-string description (published-module and blog-post links
    *  on the 2015 winners). Each has a url and its verbatim anchor label. Present
    *  only where the write-up carried them, absent otherwise, never null, never
-   *  an empty array. */
-  descriptionLinks?: { url: string; label: string }[];
+   *  an empty array. unavailable marks a link whose target is verifiably gone
+   *  (host dead or removed): the reference is kept and recorded, but rendered as
+   *  non-clickable text so no one clicks into a dead page. */
+  descriptionLinks?: { url: string; label: string; unavailable?: boolean }[];
   /** The team's submission video links, present only where at least one real
    *  video exists. A few teams submitted more than one; order is preserved as it
    *  appeared on the source page. Absent otherwise, never null, never an empty
    *  array, never backfilled. */
   videoUrls?: string[];
+  /** Submission videos whose host is verifiably gone (dead Screencast links).
+   *  The URL is kept as a record that the team submitted a video there, but it
+   *  is rendered as non-clickable text, not a live link into a dead page.
+   *  Sparse, same as videoUrls. */
+  unavailableVideoUrls?: string[];
 };

@@ -1190,7 +1190,7 @@
       ],
       "logo": null,
       "description": "Azure CDN Asset Sitecore on Azure Web Apps opens a whole world of potential, it’s up to you to create a module that can help you and others in any way possible.",
-      "videoUrls": ["https://www.screencast.com/t/tP606Sxf"]
+      "unavailableVideoUrls": ["https://www.screencast.com/t/tP606Sxf"]
     },
     {
       "slug": "sitecore-lovers",

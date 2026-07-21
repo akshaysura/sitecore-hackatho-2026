@@ -339,6 +339,16 @@
   color: var(--link-hover);
 }
 
+/* A reference to work published somewhere now gone (dead host or removed repo):
+   recorded, not a live link, so no one clicks into a 404. Muted, non-clickable,
+   in the same brand face as the write-up links/videos it sits among. */
+.year-writeup-unavailable {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  color: var(--text-muted);
+}
+
 /* Member social icons inside the vendored TeamCard. Focus-visible cannot live in
    the component's inline styles, so it is defined here at the app layer. */
 /* The icon stays 14px but the tap area is padded out to the 24px WCAG 2.2

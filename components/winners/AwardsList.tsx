@@ -44,6 +44,7 @@ export function AwardsList({ awards, teams, year }: AwardsListProps) {
           category={award.category}
           team={nameBySlug.get(award.teamSlug) ?? award.teamSlug}
           repoUrl={award.repoUrl}
+          repoUnavailable={award.repoUnavailable}
         />
       ))}
     </dl>

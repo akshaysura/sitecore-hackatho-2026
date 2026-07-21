@@ -68,8 +68,10 @@ because the site is a historical record and the numbers are the story.
   (Meetup, Marketplace, Hackathon) were build options teams chose from, not
   award categories; published accounts conflate the two.
 - Known scale: 11 teams in 2014, 36 in 2015, 48 in 2016, moved to a March
-  schedule from 2017, peak of 97 teams in 2019, 42 teams from over 15
-  countries in 2024, 52 teams from over 13 countries in 2025.
+  schedule from 2017, peak of 97 teams in 2019, 42 teams from 13 countries in
+  2024, 52 teams from 13 countries in 2025. Country counts are computed from
+  the roster data, not copied from the live site's summary lines, which are
+  hand-maintained and unreliable in both directions.
 
 If a number is not in this file or in the JSON data, do not state it. Say the
 data does not cover it.
@@ -92,8 +94,7 @@ Peer to peer, warm, and a little cheeky. Developers talking to developers.
 Confident and encouraging, never corporate.
 
 - Second person for participants. "You receive that year's theme."
-- First person plural for organizers. "We are going to be judgy here, we are
-  judges after all."
+- First person plural for organizers. "We read every submission closely. Our judges give their time to do it right."
 - Sentence case for headings and body. Uppercase only for short labels and
   eyebrows.
 - Procedural copy (entry requirements, deliverables) is imperative, numbered,

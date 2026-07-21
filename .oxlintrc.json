@@ -53,8 +53,8 @@
         "message": "<Alert> tone must be one of 'info' | 'brand' | 'success' | 'warning' | 'danger'."
       },
       {
-        "selector": "JSXOpeningElement[name.name='AwardRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:category|team|repoUrl|index|key|ref|className|style|children)$/]",
-        "message": "<AwardRow> doesn't accept that prop. Declared props: category, team, repoUrl, index."
+        "selector": "JSXOpeningElement[name.name='AwardRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:category|team|repoUrl|repoUnavailable|index|key|ref|className|style|children)$/]",
+        "message": "<AwardRow> doesn't accept that prop. Declared props: category, team, repoUrl, repoUnavailable, index."
       },
       {
         "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:tone|variant|size|children|key|ref|className|style|children)$/]",

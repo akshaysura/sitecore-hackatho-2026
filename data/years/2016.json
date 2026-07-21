@@ -1049,7 +1049,7 @@
       ],
       "logo": null,
       "description": "Rendering Mover for Habitat. In the Sitecore 8.0 Experience Editor it was only possible to add renderings to the Final Layout. If you wanted to change the Shared Layout you had to use the Presentation Details. This meant that an author usually added a specific rendering for each language manually. In Sitecore 8.1 it’s possible to add renderings to the shared Layout from the Experience Editor.",
-      "videoUrls": ["http://www.screencast.com/t/N0KphiTKq8A"]
+      "unavailableVideoUrls": ["http://www.screencast.com/t/N0KphiTKq8A"]
     },
     {
       "slug": "ocelotes",

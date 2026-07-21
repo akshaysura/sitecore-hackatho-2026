@@ -1500,3 +1500,37 @@ exhibits it.
 
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no dashes.
+
+### 2026-07-21 Dead external links: 1 recovered, 6 recorded-not-rendered, audit tail closed
+
+Classified every flagged dead/non-200 external link (org vs external location,
+each rechecked at least twice), then handled per case. No reference deleted.
+
+- MOVED (1): the 2021 "Starter Kit" link pointed at Boilerplate/blob/main/
+  STARTERKIT_INSTRUCTIONS.md (renamed; repo alive on main). Repointed to the repo
+  root github.com/Sitecore-Hackathon/Boilerplate (verified 200, description "show
+  how to structure the Hackathon submissions", the starter kit the prose names).
+- GONE (6), recorded not rendered: Team Admin/B's 2015 winner repo (Velir, gone,
+  no org fallback since 2015 predates per-team org repos), the Unic 2015 blog and
+  two Sequence/Team-Bazinga 2015 blogs (hosts dead/unreachable), and the 2016
+  SwissExperienceFactory + 2017 SapeAztec Screencast videos (404). Each keeps its
+  reference and label but renders as non-clickable muted text with "(no longer
+  available)", no live href into a dead page. The 2017 live sibling video
+  (r8K4AJei3, Sitecore Lovers) stays a link.
+- FALSE POSITIVE: brimit.com (curl 000 was a sandbox TLS failure; WebFetch loads
+  the live site). goo.gl photo albums all live. No action.
+
+Implementation, data-driven: descriptionLinks gained an optional unavailable flag,
+Team gained unavailableVideoUrls, Award gained repoUnavailable; TeamRoster and
+AwardRow render the unavailable state as muted non-clickable text. AwardRow was a
+further authorized vendored edit (added the repoUnavailable prop), and its prop
+declaration in .oxlintrc.json was updated to match (logged for reapplication).
+Data marked in 2015/2016/2017 year files and winners/2015.
+
+Verified in the built HTML: all 7 changed links. Boilerplate is a live <a> to a
+200 target; the six gone links are non-clickable spans with zero remaining dead
+hrefs; live neighbors (marketplace links, the r8K4AJei3 video) untouched. Data
+audit: JSON valid, every winners teamSlug still resolves.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes.

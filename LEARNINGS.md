@@ -1073,3 +1073,40 @@ would drop its client boundary too and fully address this; it was out of scope f
 accessibility pass and is left as a follow-up. Regeneration note: if the bundle is
 regenerated, the hover-as-CSS treatment (and the "use client" removal) must be
 reapplied to AwardRow, and can be extended to TeamCard. Status: proposed.
+
+### 2026-07-21 "Recorded not rendered" for dead links: keep the reference, drop the live href
+
+When an external link a team's work was published at is verifiably gone, the
+reference is real content and must not be deleted (same discipline as never
+dropping migrated content). The pattern established: a data flag marks the link
+dead, and the component renders it as non-clickable muted text with "(no longer
+available)" rather than a live <a href> into a 404. The URL stays in the data as
+the record; only the clickability is removed.
+
+Representations (all sparse, absent when not dead):
+
+- descriptionLinks: { url, label, unavailable?: boolean }.
+- Team.unavailableVideoUrls?: string[] (parallel to videoUrls, so the 73 live
+  videos keep the plain string[] shape and are not migrated for two dead ones).
+- Award.repoUnavailable?: boolean (keeps repoUrl as the record).
+
+Renderers: TeamRoster (descriptionLinks + videos) and the vendored AwardRow (repo).
+Do NOT set the dead URL to null, which would drop the reference entirely; that
+loses the fact the work existed there.
+
+Vendored-edit addendum (append to the AwardRow entry): AwardRow gained a
+repoUnavailable prop this pass, and its prop declaration in .oxlintrc.json was
+updated to include it (the adherence rule enforces the declared prop set). At
+regeneration, reapply both: the repoUnavailable rendering in AwardRow AND
+repoUnavailable in the AwardRow prop allow-list in .oxlintrc.json. A component
+interface change must update its adherence declaration or lint errors.
+
+Method note for dead-link audits: a curl 000 is not "dead" on its own. Three of
+the flagged links were sandbox failures, not gone: brimit.com (TLS handshake fails
+in curl but WebFetch loads the live site). Distinguish DNS-does-not-resolve
+(ENOTFOUND, genuinely gone, e.g. sitecore.unic.com) from connection/TLS failures
+(site up, tool blocked). Check DNS, try a second tool, and for GitHub repos follow
+redirects (a renamed repo 301s; a deleted one 404s) and check the org before
+calling an org repo gone. Early-year repos are external (personal/team accounts)
+with no org fallback, which is where the only real loss was.
+Status: proposed.

@@ -4,8 +4,10 @@
  * category is the term (dt), the winning team and its repo are the value (dd).
  * The category number is display ordering only, aria-hidden so it is never read
  * as a rank. Styling lives in the app layer (winners-page.css .winners-award*).
+ * repoUnavailable renders the repo reference as non-clickable text when the repo
+ * is verifiably gone (kept as a record, not a live link into a 404).
  */
-export function AwardRow({ category, team, repoUrl, index }) {
+export function AwardRow({ category, team, repoUrl, repoUnavailable, index }) {
   return (
     <div className="winners-award">
       <dt className="winners-award-category">
@@ -18,16 +20,21 @@ export function AwardRow({ category, team, repoUrl, index }) {
       </dt>
       <dd className="winners-award-team">
         {team}
-        {repoUrl && (
-          <a
-            className="winners-award-repo"
-            href={repoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {"</> GitHub Repo"}
-          </a>
-        )}
+        {repoUrl &&
+          (repoUnavailable ? (
+            <span className="winners-award-repo winners-award-repo-dead">
+              {"</> GitHub Repo (no longer available)"}
+            </span>
+          ) : (
+            <a
+              className="winners-award-repo"
+              href={repoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {"</> GitHub Repo"}
+            </a>
+          ))}
       </dd>
     </div>
   );

@@ -119,6 +119,14 @@
   outline-offset: 2px;
 }
 
+/* The winning entry's repo is verifiably gone: kept as a record but rendered as
+   non-clickable muted text, no border/pill, so it does not read as a live link. */
+.winners-award-repo-dead {
+  border: none;
+  padding: 0;
+  color: var(--text-muted);
+}
+
 /* Empty state: a winners file with no awards yet. No edition is in this state
    today, but the path renders correctly if one ever is. */
 .winners-empty {

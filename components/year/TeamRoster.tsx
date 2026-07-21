@@ -22,7 +22,11 @@ const BADGE_FALLBACK = "/brand/badge-hexagon-2020.png";
 // where the data is absent.
 export function TeamRoster({ teams }: TeamRosterProps) {
   const writeups = teams.filter(
-    (team) => team.description || team.descriptionLinks || team.videoUrls,
+    (team) =>
+      team.description ||
+      team.descriptionLinks ||
+      team.videoUrls ||
+      team.unavailableVideoUrls,
   );
 
   return (
@@ -51,22 +55,30 @@ export function TeamRoster({ teams }: TeamRosterProps) {
               ) : null}
               {team.descriptionLinks ? (
                 <ul className="year-writeup-links">
-                  {team.descriptionLinks.map((link) => (
-                    <li key={link.url}>
-                      <a
-                        href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        {link.label}
-                      </a>
-                    </li>
-                  ))}
+                  {team.descriptionLinks.map((link) =>
+                    link.unavailable ? (
+                      <li key={link.url}>
+                        <span className="year-writeup-unavailable">
+                          {link.label} (no longer available)
+                        </span>
+                      </li>
+                    ) : (
+                      <li key={link.url}>
+                        <a
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {link.label}
+                        </a>
+                      </li>
+                    ),
+                  )}
                 </ul>
               ) : null}
-              {team.videoUrls ? (
+              {team.videoUrls || team.unavailableVideoUrls ? (
                 <div className="year-writeup-videos">
-                  {team.videoUrls.map((url, index) => (
+                  {(team.videoUrls ?? []).map((url, index) => (
                     <a
                       key={url}
                       className="year-writeup-video"
@@ -78,6 +90,14 @@ export function TeamRoster({ teams }: TeamRosterProps) {
                         ? "Watch the demo"
                         : "Watch the second video"}
                     </a>
+                  ))}
+                  {(team.unavailableVideoUrls ?? []).map((url) => (
+                    <span
+                      key={url}
+                      className="year-writeup-video year-writeup-unavailable"
+                    >
+                      Watch the demo (no longer available)
+                    </span>
                   ))}
                 </div>
               ) : null}

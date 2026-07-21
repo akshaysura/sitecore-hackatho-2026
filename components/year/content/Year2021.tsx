@@ -68,7 +68,7 @@ export const content2021: YearContent = {
             being creative on your solution. For those with prior Docker
             experience, we have provided a{" "}
             <a
-              href="https://github.com/Sitecore-Hackathon/Boilerplate/blob/main/STARTERKIT_INSTRUCTIONS.md"
+              href="https://github.com/Sitecore-Hackathon/Boilerplate"
               target="_blank"
               rel="noopener noreferrer"
             >
