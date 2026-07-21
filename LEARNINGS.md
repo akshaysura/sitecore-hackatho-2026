@@ -1031,3 +1031,45 @@ score is unchanged at 96 because the div soup was never an axe ERROR, it was an
 AEO/semantic deficiency, so there was no axe violation to clear. The payoff is the
 valid description-list structure an answer engine can read, plus the rel fix.
 Status: proposed.
+
+### 2026-07-21 Accessibility: team-card country label contrast (vendored) + roster touch targets
+
+Two audit accessibility fixes on the roster, same visual layer.
+
+- Team-card country label (vendored TeamCard.js) was brand red on white at 11px =
+  4.27:1, failing AA. Changed to var(--text-muted) (gray-600), the same fix already
+  applied to the year-detail-label and year-judge-company caption labels. This was
+  the only remaining real color-contrast defect (dark-on-light). Authorized vendored
+  edit, reapply at regeneration: the country label uses --text-muted, not --brand.
+- Roster social icons (LinkedIn/Twitter) were a 14px tap area, below the WCAG 2.2
+  24px target-size minimum, the mobile touch-target failure. Fixed at the app layer
+  (year-page.css .team-member-social): min-width/min-height var(--space-5) (24px) and
+  center the icon, which stays 14px. No vendored edit needed.
+- White-on-red buttons and badges (white on --brand, 4.28:1) are LEFT AS-IS by
+  decision: it is the accepted brand tradeoff, and the only fix is a darker brand red,
+  which is a brand change we are not making. Kept flagged.
+
+Verified with axe (Lighthouse a11y, local build) on the 2017 roster: score 92 -> 96,
+target-size now PASS. Honest read of color-contrast: it still shows FAIL because the
+audit is all-or-nothing and the accepted white-on-red remains, but the failing NODES
+are now ONLY white-on-red (the badge/eyebrow and the primary CTA); the red-on-white
+country label is gone from the set. So the +4 to the a11y score came from the
+touch-target fix, not the country label, and a11y is capped at 96 until white-on-red
+changes, which by decision it will not. Status: proposed.
+
+### 2026-07-21 Upstream: recovered vendored components use useState for hover, forcing a client boundary
+
+A pattern in the recovered design-system components: they implement hover with
+useState + onMouseEnter/onMouseLeave, which requires "use client" and ships a client
+component for what is pure presentation. AwardRow and TeamCard both did this. CSS
+:hover does the same job with no client boundary.
+
+Status: PARTIALLY ADDRESSED. AwardRow was converted this session (its repo-link hover
+moved to CSS :hover, inline styles moved to app-layer CSS, and it dropped "use client"
+to become a plain render component; see the AwardRow vendored-edit entry). TeamCard
+still exhibits it: its card-lift hover (box-shadow + translateY) is still a useState
+hover, so TeamCard remains "use client". Converting TeamCard's hover to CSS :hover
+would drop its client boundary too and fully address this; it was out of scope for the
+accessibility pass and is left as a follow-up. Regeneration note: if the bundle is
+regenerated, the hover-as-CSS treatment (and the "use client" removal) must be
+reapplied to AwardRow, and can be extended to TeamCard. Status: proposed.

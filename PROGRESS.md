@@ -1478,3 +1478,25 @@ is the machine-readable category-to-team structure and the rel fix.
 
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no dashes.
+
+### 2026-07-21 Accessibility pass: country-label contrast + roster touch targets
+
+- Team-card country label (vendored TeamCard.js): brand red on white at 11px (4.27:1,
+  fails AA) changed to var(--text-muted), matching the year-detail-label/judge-company
+  fix. Authorized vendored edit, logged for regeneration.
+- Roster social icons: tap area grown to the WCAG 2.2 24px minimum
+  (year-page.css .team-member-social, min-width/height var(--space-5), icon stays
+  14px, centered). App-layer, no vendored edit.
+- White-on-red buttons/badges (4.28:1): left as-is by decision, the accepted brand
+  tradeoff, kept flagged. The only fix would be a darker brand red (a brand change).
+
+Verified with axe (Lighthouse a11y, local build) on 2017: score 92 -> 96, target-size
+PASS. color-contrast still shows FAIL (all-or-nothing audit) but the failing nodes are
+now ONLY white-on-red (badge + primary CTA); the red-on-white country label is gone.
+The +4 came from the touch-target fix; a11y is capped at 96 by the accepted
+white-on-red. Also logged an upstream item: recovered components use JS-hover forcing
+a client boundary; AwardRow addressed it (dropped "use client"), TeamCard still
+exhibits it.
+
+Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
+clean, build exports 35 routes with no new warnings, no dashes.

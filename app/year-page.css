@@ -341,9 +341,16 @@
 
 /* Member social icons inside the vendored TeamCard. Focus-visible cannot live in
    the component's inline styles, so it is defined here at the app layer. */
+/* The icon stays 14px but the tap area is padded out to the 24px WCAG 2.2
+   target-size minimum (the roster's small social icons were the mobile
+   touch-target failure). Centered so the icon does not shift. */
 .team-member-social {
   color: var(--link);
   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--space-5);
+  min-height: var(--space-5);
   line-height: 0;
 }
 

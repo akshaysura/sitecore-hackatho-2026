@@ -72,7 +72,10 @@ export function TeamCard({
               fontSize: "11px",
               letterSpacing: "0.1em",
               textTransform: "uppercase",
-              color: "var(--brand)",
+              // Muted-text token, not brand red: red on white at 11px is 4.27:1
+              // and fails AA. Same fix as the year-detail-label and judge-company
+              // caption labels.
+              color: "var(--text-muted)",
               marginBottom: "10px",
             }}
           >
