@@ -1110,3 +1110,13 @@ redirects (a renamed repo 301s; a deleted one 404s) and check the org before
 calling an org repo gone. Early-year repos are external (personal/team accounts)
 with no org fallback, which is where the only real loss was.
 Status: proposed.
+
+## 2026-07-22 Verify raw served HTML before acting on social-debugger output
+
+The Facebook sharing debugger's constructed-properties table displayed
+twitter fields under an og:temporal:twitter:* label, which read like a
+sitewide tag malformation. The served HTML was correct all along; the label
+was the debugger's own rendering. Third-party inspector displays (Facebook
+debugger, card validators, SEO tools) reformat and relabel what they scrape.
+Before changing metadata code, curl the deployed page and read the raw meta
+tags; treat inspector output as a pointer, never as the observation itself.

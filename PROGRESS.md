@@ -1559,3 +1559,46 @@ unchanged by this fix (none of those sizes were touched), so it is
 pre-existing, not a regression. Candidate follow-up: shrink --shell-gutter or
 the logo below a narrow breakpoint. Gates: ESLint 0 errors (3 pre-existing
 script warnings), typecheck clean, Prettier clean, build exports 35 routes.
+
+## 2026-07-22 Post-cutover production verification (report only, no changes)
+
+Done: verified the production domain end to end. All seven vercel.json
+redirects return 301 with correct Location on sitecorehackathon.org. Rich
+Results Test: all three sample pages crawl clean with zero errors; Breadcrumbs
+valid everywhere; 2014 emits no Event by design; the winners-page FAQPage
+matches its visible accordion. Schema.org validator: 2024 page 0 errors, 0
+warnings across BreadcrumbList, WebSite, Event, FAQPage. Metadata: per-page
+titles, descriptions, canonicals, og:url all correct absolute apex URLs;
+og:image resolves 200. Sitemap has exactly 30 apex URLs with no redirect
+sources; robots.txt allows all and points at the sitemap. Crawl of all 30
+pages found 108 unique internal paths, every one 200 or clean 301; the six
+recorded dead references render as non-clickable spans; anchor targets exist.
+Fonts are self-hosted at runtime with zero googleapis requests. Lighthouse:
+home 97/96/100/100, 2017 page 90/96/100/100, winners 95/96/100/100
+(perf/a11y/bp/seo).
+
+Left: two decisions. (1) www to apex redirects with 307, not 301; likely the
+Vercel domain-redirect setting. (2) Rich Results Test does not list the Event
+markup even though it validates clean; community threads show the same for
+past-dated events and Google does not document the behavior. Both reported,
+neither changed.
+
+Notes: a11y 96 is the accepted white-on-red contrast cap. Perf 90 on the 2017
+page is the known unoptimized-image cost. Function-invocation count is only
+visible in the Vercel dashboard; headers (server Vercel, x-vercel-cache HIT,
+etag) are consistent with static CDN delivery.
+
+## 2026-07-22 Twitter metadata phantom finding closed, no action
+
+Done: investigated a reported sitewide og:temporal:twitter:* malformation
+before editing. The deployed HTML is correct on all page types: top-level
+twitter:card, twitter:title, twitter:description, and twitter:image tags,
+with the absolute /brand/ image URL matching og:image, generated sitewide by
+pageMetadata() in lib/metadata.ts. Zero og:temporal occurrences across all 30
+crawled production pages. The observation was the Facebook debugger's own
+constructed-properties display artifact, not the served markup. Closed as
+verified correct, nothing changed, nothing deployed.
+
+Left: nothing from this item.
+
+Notes: the raw-source check before editing is what caught it. See LEARNINGS.
