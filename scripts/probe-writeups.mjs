@@ -13,7 +13,8 @@ function joinTeam(lead, roster) {
   const cNoTeam = c.replace(/^team/, "");
   for (const t of roster) {
     const tc = compact(t.slug);
-    if (c === tc || cNoTeam === tc || c === tc.replace(/^team/, "")) return t.slug;
+    if (c === tc || cNoTeam === tc || c === tc.replace(/^team/, ""))
+      return t.slug;
   }
   return null;
 }
@@ -38,14 +39,27 @@ const SOURCES = (y) => {
     [`scratch/html/sitecore-hackathon-${y}.html`, "year"],
     [`scratch/html/sitecore-hackathon-${y}-winning-teams.html`, "winners"],
   ];
-  if (y === 2015) s.push([`scratch/html/first-ever-sitecore-hackathon.html`, "n/a"]);
-  if (y === 2016) s.push([`scratch/html/sitecore-hackathon-2016-team-submissions.html`, "submissions"]);
-  if (y === 2017) s.push([`scratch/html/sitecore-hackathon-2017-submission-videos.html`, "submission-videos"]);
+  if (y === 2015)
+    s.push([`scratch/html/first-ever-sitecore-hackathon.html`, "n/a"]);
+  if (y === 2016)
+    s.push([
+      `scratch/html/sitecore-hackathon-2016-team-submissions.html`,
+      "submissions",
+    ]);
+  if (y === 2017)
+    s.push([
+      `scratch/html/sitecore-hackathon-2017-submission-videos.html`,
+      "submission-videos",
+    ]);
   return s;
 };
 
-for (const year of [2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]) {
-  const roster = JSON.parse(readFileSync(`data/years/${year}.json`, "utf8")).teams;
+for (const year of [
+  2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026,
+]) {
+  const roster = JSON.parse(
+    readFileSync(`data/years/${year}.json`, "utf8"),
+  ).teams;
   const perSource = [];
   const joinedSlugs = new Map(); // slug -> count
   const misses = [];
@@ -61,10 +75,16 @@ for (const year of [2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 
         misses.push(`${label}:${lead}`);
       }
     }
-    if (leads.length) perSource.push(`${label}=${leads.length}(join ${joined})`);
+    if (leads.length)
+      perSource.push(`${label}=${leads.length}(join ${joined})`);
   }
   const multi = [...joinedSlugs.entries()].filter(([, n]) => n > 1);
-  console.warn(`\n${year}: ${roster.length} teams | sources: ${perSource.join(", ") || "none"}`);
-  console.warn(`   distinct teams with a write-up: ${joinedSlugs.size} | teams with >1: ${multi.length} | unjoined leads: ${misses.length}`);
-  if (misses.length && misses.length <= 25) misses.forEach((m) => console.warn(`      unjoined: ${m}`));
+  console.warn(
+    `\n${year}: ${roster.length} teams | sources: ${perSource.join(", ") || "none"}`,
+  );
+  console.warn(
+    `   distinct teams with a write-up: ${joinedSlugs.size} | teams with >1: ${multi.length} | unjoined leads: ${misses.length}`,
+  );
+  if (misses.length && misses.length <= 25)
+    misses.forEach((m) => console.warn(`      unjoined: ${m}`));
 }

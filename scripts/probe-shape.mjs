@@ -28,4 +28,6 @@ root.children().each((_, el) => {
   console.log(`[${tag}] strong="${strong.slice(0, 55)}" | ${txt}`);
   if (links.length) console.log(`      links: ${links.join("  ")}`);
 });
-console.log(`\n(${n} blocks shown; entry-content children: ${root.children().length})`);
+console.log(
+  `\n(${n} blocks shown; entry-content children: ${root.children().length})`,
+);
