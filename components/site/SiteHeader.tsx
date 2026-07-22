@@ -107,107 +107,109 @@ export function SiteHeader({
 
   return (
     <header className="site-header">
-      <Link
-        href="/"
-        className="site-logo-link"
-        aria-label="Sitecore Hackathon home"
-      >
-        <Logo src="/brand/logo-wordmark-ownit.png" height={48} />
-      </Link>
-
-      <nav className="site-nav" aria-label="Primary">
-        <Link href="/" className="site-nav-link">
-          Home
-        </Link>
-        <Link href="/about/" className="site-nav-link">
-          About
-        </Link>
-
-        <div
-          className="site-menu"
-          ref={menuRef}
-          onBlur={(event) => {
-            if (!event.currentTarget.contains(event.relatedTarget)) {
-              setMenuOpen(false);
-            }
-          }}
+      <div className="site-header-inner">
+        <Link
+          href="/"
+          className="site-logo-link"
+          aria-label="Sitecore Hackathon home"
         >
+          <Logo src="/brand/logo-wordmark-ownit.png" height={48} />
+        </Link>
+
+        <nav className="site-nav" aria-label="Primary">
+          <Link href="/" className="site-nav-link">
+            Home
+          </Link>
+          <Link href="/about/" className="site-nav-link">
+            About
+          </Link>
+
+          <div
+            className="site-menu"
+            ref={menuRef}
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) {
+                setMenuOpen(false);
+              }
+            }}
+          >
+            <button
+              type="button"
+              className="site-menu-trigger"
+              ref={menuTriggerRef}
+              aria-expanded={menuOpen}
+              aria-controls="hackathons-menu"
+              aria-haspopup="true"
+              onClick={() => setMenuOpen((open) => !open)}
+            >
+              Hackathons{" "}
+              <span aria-hidden="true" className="site-menu-caret">
+                &#9662;
+              </span>
+            </button>
+            {menuOpen ? (
+              <div
+                id="hackathons-menu"
+                className="site-menu-panel"
+                aria-label="Browse past editions"
+              >
+                <p className="site-menu-heading">Browse past editions</p>
+                <ul className="site-menu-list">
+                  {editionRows(() => setMenuOpen(false))}
+                </ul>
+              </div>
+            ) : null}
+          </div>
+
+          <Link href={currentCtaHref} className="site-cta">
+            {ctaLabel}
+          </Link>
+        </nav>
+
+        <div className="site-mobile" ref={mobileRef}>
           <button
             type="button"
-            className="site-menu-trigger"
-            ref={menuTriggerRef}
-            aria-expanded={menuOpen}
-            aria-controls="hackathons-menu"
-            aria-haspopup="true"
-            onClick={() => setMenuOpen((open) => !open)}
+            className="site-hamburger"
+            ref={hamburgerRef}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-nav"
+            aria-label="Menu"
+            onClick={() => setMobileOpen((open) => !open)}
           >
-            Hackathons{" "}
-            <span aria-hidden="true" className="site-menu-caret">
-              &#9662;
-            </span>
+            <span className="site-hamburger-bar" aria-hidden="true" />
+            <span className="site-hamburger-bar" aria-hidden="true" />
+            <span className="site-hamburger-bar" aria-hidden="true" />
           </button>
-          {menuOpen ? (
-            <div
-              id="hackathons-menu"
-              className="site-menu-panel"
-              aria-label="Browse past editions"
-            >
+          {mobileOpen ? (
+            <div id="mobile-nav" className="site-mobile-panel">
+              <Link
+                href="/"
+                className="site-mobile-link"
+                onClick={() => setMobileOpen(false)}
+              >
+                Home
+              </Link>
+              <Link
+                href="/about/"
+                className="site-mobile-link"
+                onClick={() => setMobileOpen(false)}
+              >
+                About
+              </Link>
+              <Link
+                href={currentCtaHref}
+                className="site-cta site-mobile-cta"
+                onClick={() => setMobileOpen(false)}
+              >
+                {ctaLabel}
+              </Link>
               <p className="site-menu-heading">Browse past editions</p>
               <ul className="site-menu-list">
-                {editionRows(() => setMenuOpen(false))}
+                {editionRows(() => setMobileOpen(false))}
               </ul>
             </div>
           ) : null}
         </div>
-
-        <Link href={currentCtaHref} className="site-cta">
-          {ctaLabel}
-        </Link>
-      </nav>
-
-      <div className="site-mobile" ref={mobileRef}>
-        <button
-          type="button"
-          className="site-hamburger"
-          ref={hamburgerRef}
-          aria-expanded={mobileOpen}
-          aria-controls="mobile-nav"
-          aria-label="Menu"
-          onClick={() => setMobileOpen((open) => !open)}
-        >
-          <span className="site-hamburger-bar" aria-hidden="true" />
-          <span className="site-hamburger-bar" aria-hidden="true" />
-          <span className="site-hamburger-bar" aria-hidden="true" />
-        </button>
-        {mobileOpen ? (
-          <div id="mobile-nav" className="site-mobile-panel">
-            <Link
-              href="/"
-              className="site-mobile-link"
-              onClick={() => setMobileOpen(false)}
-            >
-              Home
-            </Link>
-            <Link
-              href="/about/"
-              className="site-mobile-link"
-              onClick={() => setMobileOpen(false)}
-            >
-              About
-            </Link>
-            <Link
-              href={currentCtaHref}
-              className="site-cta site-mobile-cta"
-              onClick={() => setMobileOpen(false)}
-            >
-              {ctaLabel}
-            </Link>
-            <p className="site-menu-heading">Browse past editions</p>
-            <ul className="site-menu-list">
-              {editionRows(() => setMobileOpen(false))}
-            </ul>
-          </div>
-        ) : null}
       </div>
     </header>
   );

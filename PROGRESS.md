@@ -1534,3 +1534,28 @@ audit: JSON valid, every winners teamSlug still resolves.
 
 Gates: typecheck clean, ESLint 0 errors (3 pre-existing script warnings), Prettier
 clean, build exports 35 routes with no new warnings, no dashes.
+
+## 2026-07-22 Header aligned to the content container
+
+Done: the header logo and nav sat flush against the viewport edges while the
+footer and page content were constrained to the centered container. Added a
+site-header-inner wrapper in components/site/SiteHeader.tsx and moved the
+flex row (align, space-between) from .site-header onto it in
+app/site-shell.css, with max-width var(--container-max), margin 0 auto, and
+width 100%, mirroring .site-footer-inner. The bar itself stays full-bleed
+(sticky, border, translucent background, --shell-gutter padding). Verified in
+the browser: header logo left edge, footer inner left edge, and nav right
+edge against footer inner right edge match to the pixel at desktop width; the
+collapsed header (below 860px) shows the hamburger, the mobile panel opens
+anchored correctly, and there is no horizontal overflow. Also formatted three
+tracked probe scripts (probe-inline-urls, probe-shape, probe-writeups) whose
+committed versions failed prettier --check; formatting only, no logic change.
+
+Left: push to main for the Vercel production deploy.
+
+Notes: at exactly 320px the header contents measure about 327px (logo 214.76
+plus hamburger 32 plus two 40px gutters), a roughly 7px overflow. That math is
+unchanged by this fix (none of those sizes were touched), so it is
+pre-existing, not a regression. Candidate follow-up: shrink --shell-gutter or
+the logo below a narrow breakpoint. Gates: ESLint 0 errors (3 pre-existing
+script warnings), typecheck clean, Prettier clean, build exports 35 routes.

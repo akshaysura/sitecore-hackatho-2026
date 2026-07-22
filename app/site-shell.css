@@ -24,11 +24,21 @@
   height: var(--header-height);
   display: flex;
   align-items: center;
-  justify-content: space-between;
   padding: 0 var(--shell-gutter);
   border-bottom: var(--border-hairline) solid var(--border-subtle);
   background: color-mix(in srgb, var(--surface-page) 92%, transparent);
   backdrop-filter: saturate(180%) blur(var(--shell-blur));
+}
+
+/* The bar stays full-bleed; the logo-and-nav row is constrained to the same
+   container as the footer and page content so their edges line up. */
+.site-header-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .site-logo-link {
