@@ -87,9 +87,16 @@ export function editionScale(year: number): {
  *  schema (single source, so they cannot drift). Country count is absent, not
  *  zero: an edition that captured no countries (2015) reads teams-only rather
  *  than "from 0 countries", the same rule as the visible stat and the About
- *  table. 2014 does not use this; its outlier page has its own description. */
+ *  table. 2014 does not use this; its outlier page has its own description.
+ *  An edition with an empty roster has not run, so it gets a forward-looking
+ *  line that states no count and claims nothing was built. It has to read both
+ *  on its own (Event description) and after "The {year} Sitecore Hackathon: "
+ *  (year-page meta description). */
 export function editionScaleSentence(year: number): string {
   const { teamCount, countryCount } = editionScale(year);
+  if (teamCount === 0) {
+    return "Teams of up to three developers will have one 24-hour window to build a Sitecore module.";
+  }
   return countryCount > 0
     ? `${teamCount} teams from ${countryCount} countries built Sitecore modules in one 24-hour window.`
     : `${teamCount} teams built Sitecore modules in one 24-hour window.`;

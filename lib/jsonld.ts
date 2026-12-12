@@ -1,5 +1,10 @@
 import { PARTICIPATION_FAQ_ITEMS } from "@/components/ParticipationFaqs";
-import { editionScaleSentence, winnersHref, yearHref } from "@/lib/content";
+import {
+  editionScale,
+  editionScaleSentence,
+  winnersHref,
+  yearHref,
+} from "@/lib/content";
 import { getSite } from "@/lib/site";
 import { absoluteUrl } from "@/lib/site-url";
 import type { Year } from "@/models/Year";
@@ -58,15 +63,19 @@ export function webSiteSchema(): object {
  *  by design: startsAt is deliberately null and Google requires startDate, so no
  *  Event is emitted rather than fabricating a date. VirtualLocation.url points at
  *  the year page as a stand-in; the event ran on GitHub and in-window, so this is
- *  an approximation, not a literal venue. */
+ *  an approximation, not a literal venue. An edition with an empty roster has
+ *  not run yet, so it is marked EventScheduled; completed editions carry no
+ *  eventStatus, unchanged. */
 export function eventSchema(year: Year): object | null {
   if (!year.startsAt) return null;
   const url = absoluteUrl(yearHref(year.year));
+  const isUpcoming = editionScale(year.year).teamCount === 0;
   return {
     "@type": "Event",
     name: `Sitecore Hackathon ${year.year}`,
     startDate: year.startsAt,
     ...(year.endsAt ? { endDate: year.endsAt } : {}),
+    ...(isUpcoming ? { eventStatus: "https://schema.org/EventScheduled" } : {}),
     eventAttendanceMode: "https://schema.org/OnlineEventAttendanceMode",
     location: { "@type": "VirtualLocation", url },
     organizer: { "@id": ORG_ID },
