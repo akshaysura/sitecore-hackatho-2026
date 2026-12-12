@@ -12,6 +12,7 @@ import { content2023 } from "./Year2023";
 import { content2024 } from "./Year2024";
 import { content2025 } from "./Year2025";
 import { content2026 } from "./Year2026";
+import { content2027 } from "./Year2027";
 
 // Per-year prose, keyed by year. The route looks up the module by year number.
 export const contentByYear: Record<number, YearContent> = {
@@ -28,6 +29,7 @@ export const contentByYear: Record<number, YearContent> = {
   2024: content2024,
   2025: content2025,
   2026: content2026,
+  2027: content2027,
 };
 
 // The years whose winners live as ranked prose on the year page rather than a
