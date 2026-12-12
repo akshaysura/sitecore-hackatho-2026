@@ -2,6 +2,7 @@ import "../about.css";
 import Link from "next/link";
 import { Alert, Badge, Stat } from "@/components/design-system";
 import {
+  editionHasRun,
   editionScale,
   hasWinners,
   listYearNumbers,
@@ -59,15 +60,11 @@ export default function AboutPage() {
   // year pages use (editionScale(year).teamCount is teams.length). Oldest first,
   // so the table reads as the event's history. listYearNumbers drives the count,
   // so the lead line and the table both self-update if a year is ever added.
-  // Only editions that have run are counted. That is read from the site flag,
-  // not the roster: an earlier year, or the current year once phase is post. An
-  // upcoming or live edition stays out while its roster fills, and comes in when
-  // it wraps.
+  // Only editions that have run are counted (editionHasRun: the site flag, not
+  // the roster). An upcoming or live edition stays out while its roster fills,
+  // and comes in when it wraps.
   const editions = listYearNumbers()
-    .filter(
-      (year) =>
-        year < currentYear || (year === currentYear && phase === "post"),
-    )
+    .filter(editionHasRun)
     .map((year) => ({
       year,
       href: yearHref(year),

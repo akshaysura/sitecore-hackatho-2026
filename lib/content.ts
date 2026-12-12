@@ -5,6 +5,7 @@ import type { Edition } from "@/models/Edition";
 import type { Phase } from "@/models/Phase";
 import type { Winners } from "@/models/Winners";
 import type { Year } from "@/models/Year";
+import { getSite } from "@/lib/site";
 
 // The route and nav set is derived from what exists in data/, not hardcoded.
 // This runs at build time only (generateStaticParams and Server Components).
@@ -83,20 +84,30 @@ export function editionScale(year: number): {
   return { teamCount: teams.length, countryCount: countries.size };
 }
 
+/** Whether an edition has run, read from the site flag, never the roster or
+ *  the clock: an earlier year, or the current year once phase is post. The
+ *  single definition for counting an edition as history (About) and describing
+ *  it in the past tense (editionScaleSentence, eventSchema). A live edition's
+ *  roster fills while it is still upcoming, so teamCount cannot answer this. */
+export function editionHasRun(year: number): boolean {
+  const { currentYear, phase } = getSite();
+  return year < currentYear || (year === currentYear && phase === "post");
+}
+
 /** One sentence stating an edition's scale, for meta descriptions and the Event
  *  schema (single source, so they cannot drift). Country count is absent, not
  *  zero: an edition that captured no countries (2015) reads teams-only rather
  *  than "from 0 countries", the same rule as the visible stat and the About
  *  table. 2014 does not use this; its outlier page has its own description.
- *  An edition with an empty roster has not run, so it gets a forward-looking
- *  line that states no count and claims nothing was built. It has to read both
- *  on its own (Event description) and after "The {year} Sitecore Hackathon: "
- *  (year-page meta description). */
+ *  An edition that has not run gets a forward-looking line that states no
+ *  count and claims nothing was built, even while its roster fills. It has to
+ *  read both on its own (Event description) and after "The {year} Sitecore
+ *  Hackathon: " (year-page meta description). */
 export function editionScaleSentence(year: number): string {
-  const { teamCount, countryCount } = editionScale(year);
-  if (teamCount === 0) {
+  if (!editionHasRun(year)) {
     return "Teams of up to three developers will have one 24-hour window to build a Sitecore module.";
   }
+  const { teamCount, countryCount } = editionScale(year);
   return countryCount > 0
     ? `${teamCount} teams from ${countryCount} countries built Sitecore modules in one 24-hour window.`
     : `${teamCount} teams built Sitecore modules in one 24-hour window.`;
