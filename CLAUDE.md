@@ -55,7 +55,7 @@ Constitution Rule 2 bans invented facts. In this project that rule has teeth,
 because the site is a historical record and the numbers are the story.
 
 - The event runs for 24 hours. Never a weekend, never two days.
-- More than a decade. Never "twelve years". 2014 to 2026 is thirteen editions.
+- More than a decade. Never "twelve years". 2014 to 2027 spans fourteen editions. 2014 to 2026 are the thirteen completed editions; 2027 is the fourteenth, upcoming until it runs. The About page counts only editions that have run, so it reads thirteen until 2027 wraps.
 - The theme drops shortly before the clock starts, roughly an hour ahead.
   Never "at kickoff", never "revealed at kickoff".
 - Teams are a maximum of three people.
