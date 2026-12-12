@@ -54,7 +54,7 @@ export function HomeHero({
                   See who&apos;s competing
                 </Link>
               </div>
-              <HeroCountdown startsAt={startsAt} />
+              <HeroCountdown startsAt={startsAt} dark />
             </>
           ) : (
             <div className="home-hero-ctas">
