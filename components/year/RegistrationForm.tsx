@@ -34,8 +34,19 @@ type JotFormEmbedProps = { scriptUrl: string };
 // next/script, which appends to the end of the body. React renders no children
 // into this element, so the nodes the script adds are left alone; they are
 // removed on unmount so a return visit builds one fresh frame.
+//
+// The form reports its height on load and when its content changes, but not
+// when the frame's width changes. After a phone rotation the old height stays,
+// and the frame does not scroll, so the end of the form can be cut off. When
+// this element's width settles at a new value, the embed is rebuilt so the form
+// measures itself again. A rebuild clears anything typed into the form; a
+// clipped Submit button is the worse failure. Height-only changes, such as a
+// mobile address bar showing or hiding, do not rebuild it.
+const REBUILD_DELAY_MS = 400;
+
 function JotFormEmbed({ scriptUrl }: JotFormEmbedProps) {
   const hostRef = useRef<HTMLDivElement>(null);
+  const [build, setBuild] = useState(0);
 
   useEffect(() => {
     const host = hostRef.current;
@@ -44,7 +55,27 @@ function JotFormEmbed({ scriptUrl }: JotFormEmbedProps) {
     script.src = scriptUrl;
     host.appendChild(script);
     return () => host.replaceChildren();
-  }, [scriptUrl]);
+  }, [scriptUrl, build]);
+
+  useEffect(() => {
+    const host = hostRef.current;
+    if (!host) return;
+    let width = host.clientWidth;
+    let timer: number | undefined;
+    const observer = new ResizeObserver(() => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        if (host.clientWidth === width) return;
+        width = host.clientWidth;
+        setBuild((count) => count + 1);
+      }, REBUILD_DELAY_MS);
+    });
+    observer.observe(host);
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(timer);
+    };
+  }, []);
 
   return <div ref={hostRef} />;
 }
