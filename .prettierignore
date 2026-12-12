@@ -20,3 +20,6 @@ internal-scripts/
 ai-history/
 CLAUDE.md
 README.md
+
+# Round-loop review and handoff files, written by the reviewer and builder
+.ai/
