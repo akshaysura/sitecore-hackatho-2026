@@ -1633,3 +1633,34 @@ Notes: the roster empty-state copy differs from the suggested "Sign-ups are
 open" because 2027 is not current in this build and its page has no sign-up
 form. One build failed once on a next/font Google resolution error and passed
 on retry with no change.
+
+## 2026-12-12 Phase flip: 2027 live in pre
+
+Done: on branch feature/flip-2027 from main at 6b980f3 (H1 merge, pushed by
+the human). data/site.json flipped to currentYear 2027, phase pre. New
+editionHasRun helper in lib/content.ts (year before currentYear, or
+currentYear in post) now drives editionScaleSentence, eventSchema, and the
+About filter, so a pre edition reads as upcoming even after its first team
+registers (red shown with a throwaway local team, then removed). The year-page
+meta description drops "Meet the teams and the judges." while a roster is
+empty. .ai/ added to .prettierignore. docs/STARTING-A-NEW-EDITION.md added
+from the reviewer draft, with drift fixed (videoUrls, meta gate, iframe note).
+
+Verified in a browser against the built output: the 2027 page shows the JotForm
+form, a countdown to Friday, March 5, 2027, 8 PM EST, 24 Hours and 3 Per team,
+and the "No teams yet" line. Home shows the pre branch with 2026 stats (33
+teams, 13 countries).
+
+Gates: ESLint, typecheck, Prettier (full check), and build green with no
+warnings. Past editions 2014 to 2026: stats, roster, Event JSON-LD, and meta
+description identical before and after (52 extracts). About still reads 13
+editions with an identical table, but its <main> is not identical: the
+existing pre-phase CTA switches to "Register your team". Raised in the
+handoff, since the gate asked for identical.
+
+Left: registration iframe height (the form scrolls inside a 720px frame; the
+resize script needs approval). Reviewer to rule on the About CTA gate.
+Not pushed.
+
+Notes: the 81 to 82 character lines in the runbook come from the draft; docs/
+is outside Prettier.

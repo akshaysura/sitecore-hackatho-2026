@@ -1139,3 +1139,22 @@ drops scripts proves the page body unchanged but says nothing about nav. The
 payload also renumbers its references when anything upstream changes, so a raw
 text diff of it is noisy. To check nav changes, read the serialized editions
 array in the payload, or test buildEditions directly.
+
+## 2026-12-12 autocrlf rewrites committed files to CRLF and fails Prettier
+
+core.autocrlf is true on this machine, and Prettier expects LF. Files that git
+checks out (on a merge, a branch switch, or a pull) land in the working tree
+as CRLF, and `npm run format:check` then fails on files nobody edited. The
+commits are clean LF. `prettier --write` restores LF with no content change,
+but git status keeps listing the files as modified. If this keeps happening,
+add a .gitattributes with `* text=auto eol=lf`; that is a repo-wide change for
+a human to decide.
+
+## 2026-12-12 The JotForm registration form outgrows its fixed frame
+
+RegistrationForm sizes the iframe with the year-register-frame CSS class (720px
+minimum) and does not load JotForm's resize script. The 2027 signup form is
+taller than that and scrolls inside the frame, a nested scroll that is clumsy
+on mobile. A larger fixed height only guesses the provider's form length, which
+changes whenever the form is edited. The real fix is the provider's resize
+script, which is a new external dependency and needs approval.
