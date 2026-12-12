@@ -1189,3 +1189,13 @@ rebuilds the embed on a width change, which also clears any typed input. To
 size inline-styled design-system components on narrow screens, CSS zoom
 works where transform does not: zoom shrinks the layout box too, so the
 element stops overflowing instead of only looking smaller.
+
+## 2026-12-12 The design-system components are typed as AnyComponent
+
+components/design-system/index.d.ts declares Countdown, Badge, Stat, and most
+others as AnyComponent, so TypeScript accepts any props on them. A missing or
+wrong prop (Countdown's `dark`, which decides white or dark digits) compiles
+cleanly. The declared props are only visible in the component source under
+components/design-system/brand and core. Read that source before passing or
+omitting a prop, and check the result in a browser, since the typecheck gate
+cannot catch it.

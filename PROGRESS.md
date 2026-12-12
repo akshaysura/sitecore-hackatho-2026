@@ -1732,3 +1732,31 @@ Left: found while checking, not fixed, already live: the 2027 page countdown
 digits are white on the white page at every width (HeroCountdown always
 passes dark). Raised in the handoff. A rebuild clears anything typed into the
 form. Not pushed.
+
+## 2026-12-12 Visible year-page countdown and a sturdier home countdown rule
+
+Done: on feature/mobile-polish-2027, two commits. HeroCountdown takes a `dark`
+prop (default off) and passes it to Countdown; HomeHero passes it, EventDetails
+does not, so the 2027 page gets Countdown's light-background digits and the
+home hero keeps white ones. HomeHero wraps the countdown in
+.home-hero-countdown, and the 440px zoom rule in app/home.css targets that
+class instead of the "only unclassed div" selector.
+
+Red first: on the round-6 build the 2027 countdown digits computed to
+rgb(255,255,255) with no background behind them at 1280, 440, and 320px; the
+screenshot showed only "Kickoff in", the colons, and the unit labels. After:
+digits rgb(26,26,26), unit labels rgb(102,102,102), legible by eye at desktop
+and 320px, zoom 0.65 at 440 and 320 with no overflow. Home: white digits on
+the oxblood hero; countdown box, hero height, and terminal position identical
+to before at 1280, 441, 440, and 320px. Checked in same-origin frames of those
+widths, as in round 6.
+
+Gates: ESLint, typecheck, Prettier (full), and build green with no warnings.
+No dashes or banned words in the round diff. Built output against the
+round-6 build, with the build ID and four renamed chunks mapped: 413 of 417
+files identical, including every past edition, About, and the 2027 page HTML.
+The other four are the home page's HTML and payloads, identical once the new
+wrapper div and the `dark` prop are taken out. The home CSS chunk differs only
+in the rule's selector.
+
+Left: nothing from this round. Not pushed.
