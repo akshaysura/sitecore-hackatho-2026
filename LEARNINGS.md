@@ -1120,3 +1120,22 @@ was the debugger's own rendering. Third-party inspector displays (Facebook
 debugger, card validators, SEO tools) reformat and relabel what they scrape.
 Before changing metadata code, curl the deployed page and read the raw meta
 tags; treat inspector output as a pointer, never as the observation itself.
+
+## 2026-12-12 A future year's data file leaks into every all-years reader
+
+Adding data/years/{year}.json before the edition runs puts that year into
+everything that calls listYearNumbers: the year route, the nav, the sitemap,
+the 404 edition list, and the About aggregate. Anything that turns the roster
+into a sentence or a count ("0 teams built", "14 editions") then states
+something false. When starting a new edition, check every listYearNumbers and
+editionScale caller, not just the year page. The About filter now uses the
+phase flag. Year-page surfaces use teamCount === 0.
+
+## 2026-12-12 Server HTML diffs do not cover the header edition lists
+
+The header dropdown and the "All editions" list reach the page through the RSC
+flight payload in inline scripts, not the server-rendered HTML. A DOM diff that
+drops scripts proves the page body unchanged but says nothing about nav. The
+payload also renumbers its references when anything upstream changes, so a raw
+text diff of it is noisy. To check nav changes, read the serialized editions
+array in the payload, or test buildEditions directly.

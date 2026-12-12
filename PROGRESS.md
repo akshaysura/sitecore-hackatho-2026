@@ -1602,3 +1602,34 @@ verified correct, nothing changed, nothing deployed.
 Left: nothing from this item.
 
 Notes: the raw-source check before editing is what caught it. See LEARNINGS.
+
+## 2026-12-12 2027 edition added as an upcoming edition (no phase flip)
+
+Done: on branch feature/start-2027, six commits, not pushed. data/years/2027.json
+(edition 14, EST dates, JotForm URL, empty teams and judges). Year2027.tsx prose
+(intro, deliverables, prizes; no build, results, or faqs) registered in the
+content index. Empty-roster handling: YearStats shows 24 Hours and 3 Per team,
+TeamRoster keeps the #teams heading with a "No teams yet" line.
+editionScaleSentence returns a forward-looking line at zero teams, which fixes
+both the Event description and the year-page meta description, and eventSchema
+adds eventStatus EventScheduled at zero teams. About counts only editions that
+have run (year < currentYear, or currentYear in post), so it stays at 13.
+data/site.json untouched: currentYear 2026, phase post.
+
+Gates: ESLint, typecheck, and build green with no warnings; Prettier green on
+all code (only the untracked .ai/ handoff files are flagged). No dashes or
+banned words in the added lines. No-regression: stats, roster, Event JSON-LD,
+and meta description for 2014 to 2026 are identical between the step 3 and
+step 6 builds (52 extracts), and About's <main> is identical to a build from
+before 2027 existed. Rendered server HTML of every existing page is identical
+apart from the 2027 list item on the 404 pages.
+
+Left: reviewer audit of the empty-state copy and the empty-roster sentence. The
+2027 meta description ends "Meet the teams and the judges." with neither yet,
+raised rather than changed. The phase flip, registration form, and home pre
+branch are the later phase-flip task.
+
+Notes: the roster empty-state copy differs from the suggested "Sign-ups are
+open" because 2027 is not current in this build and its page has no sign-up
+form. One build failed once on a next/font Google resolution error and passed
+on retry with no change.
