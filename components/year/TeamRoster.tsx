@@ -20,7 +20,21 @@ const BADGE_FALLBACK = "/brand/badge-hexagon-2020.png";
 // teams (2014) to 97 (2019), and the write-up list simply does not render for a
 // year whose teams carry neither a description nor a video. Nothing is invented
 // where the data is absent.
+//
+// An empty roster (an edition before sign-ups land) keeps the heading and the
+// id="teams" anchor, since the home hero and redirects target it, and shows a
+// short line in place of an empty grid.
 export function TeamRoster({ teams }: TeamRosterProps) {
+  if (teams.length === 0) {
+    return (
+      <YearSection title="The teams" id="teams" className="year-roster">
+        <div className="year-prose">
+          <p>No teams yet. Teams show up here as they sign up.</p>
+        </div>
+      </YearSection>
+    );
+  }
+
   const writeups = teams.filter(
     (team) =>
       team.description ||

@@ -13,8 +13,22 @@ type YearStatsProps = {
 // earliest editions (2014, 2015) never captured per-team countries, and the live
 // pages have none either, so a zero count hides rather than showing "0". Plus the
 // one constant every edition shares: 24 hours.
+//
+// An edition with an empty roster has not had sign-ups yet. "0 Teams" would read
+// as a fact about the event, so it shows the two event constants instead (24
+// hours, max three per team, CLAUDE.md). This branch triggers only at zero teams;
+// every populated edition renders exactly as before.
 export function YearStats({ year, submissionCount }: YearStatsProps) {
   const { teamCount, countryCount } = editionScale(year);
+
+  if (teamCount === 0) {
+    return (
+      <div className="year-stats">
+        <Stat value="24" label="Hours" />
+        <Stat value="3" label="Per team" />
+      </div>
+    );
+  }
 
   return (
     <div className="year-stats">
