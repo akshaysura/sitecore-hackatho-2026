@@ -10,8 +10,8 @@ procedure, with the traps that are not obvious.
 An edition moves through three states, all driven by `data/site.json`:
 
 1. Pre. Registration is open. `phase` is `pre` and `currentYear` is the new
-   year. The year page shows the JotForm and a countdown, and the home page
-   shows its pre branch. The roster is empty, then fills.
+   year. The year page shows the JotForm, and the home page shows its pre
+   branch. The roster is empty, then fills.
 2. The 24-hour window. Teams are added by appending to the `teams` array in
    `data/years/{year}.json`. No page edit. They appear on the roster as they
    land.
@@ -67,9 +67,9 @@ rest. Do not hand-maintain any of it:
 
 - The route `/sitecore-hackathon-{year}/` and its sitemap entry.
 - The header edition dropdown and the 404 edition list (`buildEditions`).
-- The registration form and the hero countdown, which `YearPage` shows only
-  when the edition is current and pre (`showRegistration`).
-- The home pre branch (hero, countdown, register call to action). Its stats read
+- The registration form, which `YearPage` shows only when the edition is
+  current and pre (`showRegistration`).
+- The home pre branch (hero, register call to action). Its stats read
   the latest completed year, so during pre they show last year's numbers.
 - The empty-roster state: `YearStats` shows 24 Hours and 3 Per team instead of
   "0 Teams", and the roster keeps its heading and `id="teams"` with a short "No
