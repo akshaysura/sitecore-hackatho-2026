@@ -1664,3 +1664,40 @@ Not pushed.
 
 Notes: the 81 to 82 character lines in the runbook come from the draft; docs/
 is outside Prettier.
+
+## 2026-12-12 Registration form auto-sizing, and two git hygiene fixes
+
+Done: on feature/flip-2027, continuing the go-live work. RegistrationForm now
+embeds a JotForm form URL with JotForm's standard embed script
+(form.jotform.com/jsform/<id>, the snippet the human supplied). That script
+builds the iframe and resizes it on the form's setHeight messages, so the inner
+scrollbar is gone. It is mounted inside the component, so it loads only where
+RegistrationForm renders: the current edition's page in pre. A non-JotForm URL
+keeps the plain iframe. Hygiene, each its own commit: .gitattributes with
+`* text=auto eol=lf` (git add --renormalize changed no stored file, since every
+text blob was already LF), and ai-history/ untracked with git rm --cached and
+added to .gitignore (the files stay on disk).
+
+Verified in a browser against the built output. Desktop (1200px frame): the
+frame sizes to 1642px, the whole form through Submit shows with no inner
+scrollbar, and the frame grew to 1670 then 1698 as validation messages
+appeared and shrank back to 1642 when they cleared. Nothing was submitted.
+Mobile (390px and 320px frames, fresh loads): sized to 1583px and 1940px, whole
+form visible. The JotForm script and iframe appear on the 2027 page only; home,
+About, official rules, 2014, 2025, and 2026 load nothing from JotForm.
+
+Gates: ESLint, typecheck, Prettier (full), and build green with no warnings.
+No dashes or banned words in the round diff. Built output against the
+pre-round build, with the build ID and the one changed chunk name mapped:
+416 of 417 files identical; the 2027 page differs only in the form markup (the
+iframe becomes an empty mount point). The build after the hygiene commits
+matches the build after the form change exactly.
+
+Left: the frame does not resize when the viewport width changes after load
+(rotating a phone). At 320px after a live shrink from 390px, the bottom of the
+form was cut off inside a no-scroll frame until reload. Without JavaScript the
+page no longer shows the form inline, only the "open in a new tab" link. Both
+raised in the handoff. Not pushed.
+
+Notes: the countdown overflows a 320px viewport by about 43px on the 2027 page
+(the home hero does the same). That existed before this round; not changed.

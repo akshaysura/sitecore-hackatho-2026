@@ -1158,3 +1158,16 @@ taller than that and scrolls inside the frame, a nested scroll that is clumsy
 on mobile. A larger fixed height only guesses the provider's form length, which
 changes whenever the form is edited. The real fix is the provider's resize
 script, which is a new external dependency and needs approval.
+
+## 2026-12-12 JotForm's embed script places its iframe next to its own tag
+
+JotForm's standard embed (`<script src="https://form.jotform.com/jsform/<id>">`)
+creates the form iframe and inserts it right after that script element, or at
+the end of the body if the script sits in the head. next/script injects
+scripts with document.body.appendChild, so loading this script through
+next/script would put the form below the footer. RegistrationForm appends the
+script to its own element in an effect, which React leaves alone because it
+renders no children there, and empties the element on unmount. The script also
+looks up the iframe by the form id for every setHeight message, so only one
+copy of a given form can be on a page. It sizes the frame from the form's own
+messages: it does not resize on a later viewport width change.
