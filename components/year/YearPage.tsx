@@ -45,7 +45,7 @@ export function YearPage({
         <div className="year-intro">{content.intro}</div>
       </header>
 
-      <EventDetails year={year} showCountdown={showRegistration} />
+      <EventDetails year={year} />
 
       {showRegistration ? (
         // registrationFormUrl is null for every edition today. Once a real form

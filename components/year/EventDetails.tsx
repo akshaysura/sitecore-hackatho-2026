@@ -1,10 +1,8 @@
-import { HeroCountdown } from "@/components/home/HeroCountdown";
 import { formatEst } from "@/lib/dates";
 import type { Year } from "@/models/Year";
 
 type EventDetailsProps = {
   year: Year;
-  showCountdown: boolean;
 };
 
 type Detail = {
@@ -16,7 +14,7 @@ type Detail = {
 // Signup deadline, the 24-hour window, and when the theme drops. Dated items
 // come from the year JSON and are skipped when the source did not record them
 // (2014 has only a signup deadline), so the panel never shows an empty slot.
-export function EventDetails({ year, showCountdown }: EventDetailsProps) {
+export function EventDetails({ year }: EventDetailsProps) {
   const signup = formatEst(year.signupDeadline);
   const kickoff = formatEst(year.startsAt);
   const theme = formatEst(year.themeAnnouncedAt);
@@ -46,11 +44,6 @@ export function EventDetails({ year, showCountdown }: EventDetailsProps) {
           </div>
         ))}
       </div>
-      {showCountdown ? (
-        <div className="year-countdown">
-          <HeroCountdown startsAt={year.startsAt} />
-        </div>
-      ) : null}
     </div>
   );
 }
