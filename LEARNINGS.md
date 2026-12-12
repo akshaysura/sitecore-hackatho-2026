@@ -1171,3 +1171,21 @@ renders no children there, and empties the element on unmount. The script also
 looks up the iframe by the form id for every setHeight message, so only one
 copy of a given form can be on a page. It sizes the frame from the form's own
 messages: it does not resize on a later viewport width change.
+
+## 2026-12-12 A countdown that reads right can still be invisible
+
+The round 4 check of the 2027 page read the countdown's text and called it
+correct. The digits were white on a white page: HeroCountdown passes `dark`
+to Countdown on every page, which only suits the oxblood home hero. A DOM or
+text check cannot catch a colour problem. Check a component that is shared
+across a dark and a light surface with a screenshot on each.
+
+## 2026-12-12 The JotForm frame only measures itself once per width
+
+JotForm's form posts setHeight on load and when its content changes (for
+example validation messages), but not when its frame is resized. A rotation
+leaves the old height in a frame with scrolling off. RegistrationForm now
+rebuilds the embed on a width change, which also clears any typed input. To
+size inline-styled design-system components on narrow screens, CSS zoom
+works where transform does not: zoom shrinks the layout box too, so the
+element stops overflowing instead of only looking smaller.

@@ -1701,3 +1701,34 @@ raised in the handoff. Not pushed.
 
 Notes: the countdown overflows a 320px viewport by about 43px on the 2027 page
 (the home hero does the same). That existed before this round; not changed.
+
+## 2026-12-12 Mobile polish after go-live: form rotation and countdown width
+
+Done: on feature/mobile-polish-2027, cut from main at 6994b6f after the
+go-live merge. Two fixes, each its own commit. RegistrationForm rebuilds the
+JotForm embed when its mount element's width settles at a new value (a
+ResizeObserver with a 400ms settle), so the form measures itself again after
+a phone rotation. Height-only changes leave it alone. The design-system
+Countdown is scaled with zoom 0.65 at 440px and below by two app-layer rules
+(app/home.css, app/year-page.css), with no design-system edit and no new prop.
+
+Red first, against the post-go-live build, in 320 to 844px same-origin frames
+(real viewports for the media queries; the browser window would not resize).
+Form: loaded at 390px (1595px tall), then narrowed to 320px, the height stayed
+1595px and Team member 3 and Submit were cut off. Countdown: 315px wide,
+overflowing the 2027 page by 43px at 320px and clipped by the home hero.
+After: the form re-sized to 1960px at 320, 1402px at 844, and back to 1960 at
+320, one frame each time, Submit visible; a height-only change kept the same
+frame. The countdown fits at 320, 360, 390, and 440px on both pages, and is
+unchanged at 441, 860, and 1280px. Desktop form: 1652px, one frame.
+
+Gates: ESLint, typecheck, Prettier (full), and build green with no warnings.
+No dashes or banned words in the round diff. Built output against the
+post-go-live build, with the build ID and the three changed chunk names
+mapped: all 417 files identical. The two CSS chunks differ only by the two new
+media rules; the one JS chunk carries the RegistrationForm change.
+
+Left: found while checking, not fixed, already live: the 2027 page countdown
+digits are white on the white page at every width (HeroCountdown always
+passes dark). Raised in the handoff. A rebuild clears anything typed into the
+form. Not pushed.
