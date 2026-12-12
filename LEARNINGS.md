@@ -1199,3 +1199,14 @@ cleanly. The declared props are only visible in the component source under
 components/design-system/brand and core. Read that source before passing or
 omitting a prop, and check the result in a browser, since the typecheck gate
 cannot catch it.
+
+## 2026-12-12 Removing a conditional child changes every page's payload
+
+A `{flag ? <X /> : null}` child is serialized into the React payload on every
+page that renders the component, as a literal null, even where the flag is
+false and nothing shows. Removing the condition changed the payload of all 13
+past-edition pages (a two-item children array became one), while their
+rendered HTML stayed identical. A "past editions byte-identical" gate cannot
+hold for a change to a shared component like that. The gate that can hold is
+rendered markup with scripts removed, plus a tally of payload hunks to show
+they are only that.

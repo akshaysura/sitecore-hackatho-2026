@@ -1760,3 +1760,36 @@ wrapper div and the `dark` prop are taken out. The home CSS chunk differs only
 in the rule's selector.
 
 Left: nothing from this round. Not pushed.
+
+## 2026-12-12 Kickoff countdown removed from home and the year page
+
+Done: on feature/remove-countdown, cut from main at d6675cd (the round-7
+go-live). Three commits. Home: the countdown block leaves HomeHero, with its
+startsAt prop, the home page's readYear lookup that only fed it, the fragment
+that wrapped the CTAs and countdown, and the 440px zoom rule in app/home.css.
+Year page: EventDetails drops the countdown and its showCountdown prop,
+YearPage stops passing it, app/year-page.css loses .year-countdown and its
+zoom rule, and HeroCountdown.tsx is deleted (no other importer). The
+new-edition runbook no longer mentions a countdown. The design-system
+Countdown stays in the library, unused.
+
+Verified in a browser against the built output, desktop and 320px: home and
+the 2027 page show no countdown and no horizontal overflow; the 2027 details
+panel still reads "Kickoff: Fri, Mar 5, 2027, 8:00 PM EST", with the usual
+page gap before the registration form.
+
+Gates: ESLint, typecheck, Prettier (full), and build green with no warnings.
+No dashes or banned words in the round diff. Built output against main, with
+the build ID and renamed chunks mapped: 356 of 417 files identical, including
+About, official rules, and every winners page. The 61 that differ: home (5
+files, the countdown and its wrapper gone), 2027 (4, the countdown gone), and
+the 13 past editions (4 files each). Past-edition rendered markup is
+identical; their only change is in the embedded React payload, where the
+details wrapper had two children (the panel and the null left by the
+countdown condition) and now has one. The home CSS chunk is back to the exact
+file it was before the round-6 zoom rule.
+
+Left: on home, the CTAs keep their 48px bottom margin, so on mobile there is
+96px between the buttons and the terminal; raised in the handoff. EventDetails
+keeps its outer div, now a plain wrapper, so past-edition markup stays
+identical. Not pushed.
