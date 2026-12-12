@@ -29,3 +29,6 @@ next-env.d.ts
 # Migration HTML fetch cache
 scratch/html/
 scratch
+
+# Claude Code session history, never committed.
+ai-history/
