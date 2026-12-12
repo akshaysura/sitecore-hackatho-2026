@@ -8,6 +8,7 @@ import { YearPage } from "@/components/year/YearPage";
 import { winnersContentByYear } from "@/components/winners/content";
 import { WinnersPage } from "@/components/winners/WinnersPage";
 import {
+  editionScale,
   editionScaleSentence,
   hasWinners,
   readWinners,
@@ -66,9 +67,13 @@ export async function generateMetadata({
   const yearMatch = /^sitecore-hackathon-(\d{4})$/.exec(slug);
   if (yearMatch) {
     const year = Number(yearMatch[1]);
+    // An empty roster has no teams to meet yet, so the closing invitation is
+    // dropped until the first team lands. Populated editions are unchanged.
+    const invitation =
+      editionScale(year).teamCount > 0 ? " Meet the teams and the judges." : "";
     return pageMetadata({
       title: `Sitecore Hackathon ${year}`,
-      description: `The ${year} Sitecore Hackathon: ${editionScaleSentence(year)} Meet the teams and the judges.`,
+      description: `The ${year} Sitecore Hackathon: ${editionScaleSentence(year)}${invitation}`,
       path: yearHref(year),
     });
   }
