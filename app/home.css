@@ -421,16 +421,6 @@
   }
 }
 
-/* The design-system Countdown sizes itself with inline styles and is about
-   315px wide with a four-digit hour count. Below 440px it no longer fits the
-   hero gutters, so it is scaled down as a whole. The same rule is in
-   year-page.css. */
-@media (max-width: 440px) {
-  .home-hero-countdown > div {
-    zoom: 0.65;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .home-cta {
     transition: none;

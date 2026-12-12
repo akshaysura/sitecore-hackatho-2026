@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Badge } from "@/components/design-system";
 import type { Phase } from "@/models/Phase";
-import { HeroCountdown } from "./HeroCountdown";
 
 type HomeHeroProps = {
   phase: Phase;
@@ -9,7 +8,6 @@ type HomeHeroProps = {
   registerHref: string;
   teamsHref: string;
   winnersHref: string;
-  startsAt: string | null;
 };
 
 export function HomeHero({
@@ -18,7 +16,6 @@ export function HomeHero({
   registerHref,
   teamsHref,
   winnersHref,
-  startsAt,
 }: HomeHeroProps) {
   const isPre = phase === "pre";
   const badge = isPre
@@ -45,19 +42,14 @@ export function HomeHero({
           </h1>
           <p className="home-hero-sub">{sub}</p>
           {isPre ? (
-            <>
-              <div className="home-hero-ctas">
-                <Link href={registerHref} className="home-cta home-cta-primary">
-                  Register your team
-                </Link>
-                <Link href={teamsHref} className="home-cta home-cta-dark">
-                  See who&apos;s competing
-                </Link>
-              </div>
-              <div className="home-hero-countdown">
-                <HeroCountdown startsAt={startsAt} dark />
-              </div>
-            </>
+            <div className="home-hero-ctas">
+              <Link href={registerHref} className="home-cta home-cta-primary">
+                Register your team
+              </Link>
+              <Link href={teamsHref} className="home-cta home-cta-dark">
+                See who&apos;s competing
+              </Link>
+            </div>
           ) : (
             <div className="home-hero-ctas">
               <Link href={winnersHref} className="home-cta home-cta-primary">

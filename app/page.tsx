@@ -7,7 +7,6 @@ import { StatsBand } from "@/components/home/StatsBand";
 import {
   editionScale,
   hasWinners,
-  readYear,
   statsYear,
   teamsAnchor,
   winnersHref,
@@ -37,7 +36,6 @@ export default function HomePage() {
   const currentWinnersHref = hasWinners(currentYear)
     ? winnersHref(currentYear)
     : yearHref(currentYear);
-  const startsAt = readYear(currentYear).startsAt;
 
   // Lead with the scale story: the window, the team-size cap, then the computed
   // roster and country counts. The country stat is absent, not zero: if the scale
@@ -66,7 +64,6 @@ export default function HomePage() {
         registerHref={registerHref}
         teamsHref={teamsHref}
         winnersHref={currentWinnersHref}
-        startsAt={startsAt}
       />
       <StatsBand stats={stats} />
       <CommunityStrip aboutHref="/about/" />
