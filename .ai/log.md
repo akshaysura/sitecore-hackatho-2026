@@ -10,3 +10,5 @@
 2026-12-12 15:21:29 -0800 | review | round 6 | feature/mobile-polish-2027 | b629f25
 2026-12-12 15:30:36 -0800 | handoff | round 7 | feature/mobile-polish-2027 | 83a22cb
 2026-12-12 15:39:57 -0800 | review | round 7 | feature/mobile-polish-2027 | 83a22cb
+2026-12-12 15:56:07 -0800 | handoff | round 8 | feature/remove-countdown | ada52d0
+2026-12-12 15:59:51 -0800 | review | round 8 | feature/remove-countdown | ada52d0
